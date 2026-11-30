@@ -1,0 +1,332 @@
+[
+  {
+    "title": "Digital twin-enabled battery management systems: A review from state estimation to decision-level evidence",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Renewable and Sustainable Energy Reviews",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1364032126010051?dgcid=rss_sd_all",
+    "source_id": "rss:20:Renewable and Sustainable Energy Reviews",
+    "score": 110.0,
+    "level": "B",
+    "title_zh": "Digital twin-enabled battery management systems: A review from state estimation to decision-level evidence",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 110.0，推荐等级 B；期刊优先级第 17 位。"
+  },
+  {
+    "title": "Joint prediction of lithium-ion battery state of health and remaining useful life via a multi-stage large-small collaborative network with charging data and historical health information",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26055945?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 115.0,
+    "level": "B",
+    "title_zh": "Joint prediction of lithium-ion battery state of health and remaining useful life via a multi-stage large-small collaborative network with charging data and historical health information",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 115.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Joint prediction of lithium-ion battery state of health and remaining useful life via a multi-stage large-small collaborative network with charging data and historical health information",
+    "abstract": "",
+    "authors": [
+      "Jianghua Nie",
+      "Weiguo Feng",
+      "Yuchen Cai",
+      "雷喻义",
+      "Nian Cai",
+      "Yinghong Zhou"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-11-28",
+    "doi": "10.1016/j.est.2026.125930",
+    "url": "https://doi.org/10.1016/j.est.2026.125930",
+    "source_id": "",
+    "score": 97.0,
+    "level": "B",
+    "title_zh": "Joint prediction of lithium-ion battery state of health and remaining useful life via a multi-stage large-small collaborative network with charging data and historical health information",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 97.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Electrochemical and statistical insights into aging mechanisms and cell performance variations governed by cycle depth and voltage limits in lithium-ion cells",
+    "abstract": "To ensure reliable and durable battery systems, it is essential to understand not only how usage profiles influence the average degradation rate but also how they affect the uniformity of aging across individual cells. In this study, more than 130 commercial 18650 lithium-ion cells of a single cell type, featuring a graphite anode and a nickel cobalt aluminum cathode, were systematically cycled under 32 distinct state-of-charge and depth-of-discharge conditions for up to 700 full-cycle equivalents. Comprehensive electrochemical and statistical analyses are conducted to elucidate the effects of cycle depth and voltage limits on degradation mechanisms and cell-to-cell performance variability. Differential voltage and open-circuit voltage analyses are employed to identify dominant aging pathways, while the evolution of heterogeneity in key performance indicators is quantified through standard deviation analysis. The results demonstrate that variability in state of health is strongly governed by aging progression and operating conditions, with a particular sensitivity to the upper voltage limit. In contrast, variability in direct current internal resistance exhibits no consistent dependence on either aging progression or operating conditions, suggesting that resistance heterogeneity may primarily arise from intrinsic cell-to-cell differences introduced during manufacturing. These findings provide valuable guidelines for cell and system design: capacity consistency can be enhanced through optimized operating strategies, whereas resistance consistency requires improvements at the manufacturing level.",
+    "authors": [
+      "Fariba Karimi",
+      "Mechthild Lübke",
+      "Dominik Steckermeier",
+      "Jhenkar Ranganatha",
+      "Arno Kwade"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-11-28",
+    "doi": "10.1016/j.est.2026.125414",
+    "url": "https://doi.org/10.1016/j.est.2026.125414",
+    "source_id": "",
+    "score": 77.0,
+    "level": "B",
+    "title_zh": "Electrochemical and statistical insights into aging mechanisms and cell performance variations governed by cycle depth and voltage limits in lithium-ion cells",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 77.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Core temperature informed anisotropic thermal conductivity inversion of prismatic lithium-ion batteries using an empirically constrained physics-informed neural networks",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26056537?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 71.0,
+    "level": "B",
+    "title_zh": "Core temperature informed anisotropic thermal conductivity inversion of prismatic lithium-ion batteries using an empirically constrained physics-informed neural networks",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 71.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "State of charge estimation for lithium-ion batteries based on adaptive electrochemical-circuit model fusion and residual compensation",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26056574?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 71.0,
+    "level": "B",
+    "title_zh": "State of charge estimation for lithium-ion batteries based on adaptive electrochemical-circuit model fusion and residual compensation",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 71.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "A contextual deep reinforcement learning framework for battery energy storage operation optimization in home energy management systems with photovoltaics generation",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26055775?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 69.0,
+    "level": "B",
+    "title_zh": "A contextual deep reinforcement learning framework for battery energy storage operation optimization in home energy management systems with photovoltaics generation",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 69.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "State of charge estimation for lithium-ion batteries based on adaptive electrochemical-circuit model fusion and residual compensation",
+    "abstract": "",
+    "authors": [
+      "Xing Shu",
+      "Haojie Zhang",
+      "Renhua Feng",
+      "Aihua Tang",
+      "Jiangwei Shen",
+      "Zheng Chen",
+      "Dong Guo"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-11-28",
+    "doi": "10.1016/j.est.2026.125993",
+    "url": "https://doi.org/10.1016/j.est.2026.125993",
+    "source_id": "",
+    "score": 53.0,
+    "level": "B",
+    "title_zh": "State of charge estimation for lithium-ion batteries based on adaptive electrochemical-circuit model fusion and residual compensation",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 53.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Core temperature informed anisotropic thermal conductivity inversion of prismatic lithium-ion batteries using an empirically constrained physics-informed neural networks",
+    "abstract": "",
+    "authors": [
+      "Bowen Yang",
+      "Weixiong Wu",
+      "Taotao Li",
+      "Haitao Li",
+      "Yangyang Deng"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-11-28",
+    "doi": "10.1016/j.est.2026.125989",
+    "url": "https://doi.org/10.1016/j.est.2026.125989",
+    "source_id": "",
+    "score": 53.0,
+    "level": "B",
+    "title_zh": "Core temperature informed anisotropic thermal conductivity inversion of prismatic lithium-ion batteries using an empirically constrained physics-informed neural networks",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 53.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "A contextual deep reinforcement learning framework for battery energy storage operation optimization in home energy management systems with photovoltaics generation",
+    "abstract": "",
+    "authors": [
+      "Razieh Rastgoo",
+      "Daming Zhou",
+      "Nima Amjady",
+      "S.M. Muyeen"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-11-28",
+    "doi": "10.1016/j.est.2026.125913",
+    "url": "https://doi.org/10.1016/j.est.2026.125913",
+    "source_id": "",
+    "score": 51.0,
+    "level": "B",
+    "title_zh": "A contextual deep reinforcement learning framework for battery energy storage operation optimization in home energy management systems with photovoltaics generation",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 51.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Battery Management System for EV’s Using Microcontroller",
+    "abstract": "The increasing adoption of Electric Vehicles (EVs) has created a demand for efficient and reliable Battery Management Systems (BMS) to ensure battery safety, performance, and lifespan. This paper presents a microcontroller-based BMS using PIC16F877A as the main controller and ESP32 for Wi-Fi communication. The system monitors battery voltage using a voltage divider circuit and temperature and humidity using a DHT11 sensor. It uses two external loads which is controlled by relay for battery discharge monitoring. The system estimates the State of Charge (SOC) and State of Health (SOH) and displays battery parameters on a 16×4 LCD. A buzzer provides alerts for low battery, full charge, and high temperature, while an automatic cooling fan helps prevent overheating. Wi-Fi communication enables wireless monitoring of battery information. The proposed system aims to provide an efficient and cost-effective solution for battery monitoring, charging management, and protection in electric vehicles.",
+    "authors": [
+      "Shivani Joshi",
+      "Shravani Jawali",
+      "Sukanya Iddalagi",
+      "Supriya Kotekar",
+      "Sara Anjum"
+    ],
+    "source": "OpenAlex+Crossref",
+    "venue": "International Journal for Research in Applied Science and Engineering Technology",
+    "date": "2026-11-30",
+    "doi": "10.22214/ijraset.2026.85944",
+    "url": "https://doi.org/10.22214/ijraset.2026.85944",
+    "source_id": "",
+    "score": 124.0,
+    "level": "B",
+    "title_zh": "Battery Management System for EV’s Using Microcontroller",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 124.0，推荐等级 B。"
+  },
+  {
+    "title": "Uncertainty Quantification in Lithium-Ion Battery State-of-Charge Estimation for Electric Vehicles: A Systematic Review",
+    "abstract": "State of charge (SOC) estimates in electric vehicles are usually reported as single numbers, although the battery management system needs to know how far each estimate can be trusted. This systematic review, reported under PRISMA 2020, examines how uncertainty is quantified in lithium-ion SOC estimation. Studies were identified through eleven concept-specific searches across publisher platforms and repositories, and 20 of 32 assessed studies, published from 2013 to 2026, met the eligibility criteria. They fall into five families: probabilistic filtering and uncertainty propagation, Gaussian process regression, Gaussian processes embedded in Bayesian filters, interval observers, and deep-learning methods based on Monte Carlo dropout, quantile loss, conformal calibration, evidential output and model disagreement. Deep-learning approaches account for eight studies, all published from 2023 onward. Model-based methods make parameter and measurement uncertainty explicit, whereas most data-driven intervals capture only data noise. Sixteen studies display an uncertainty output without testing its coverage; one reports near-nominal coverage with interval width and calibration error, and one tests behaviour along realistic ageing paths. No study reports interval coverage per temperature or drive cycle, and none reports cost on embedded hardware. We propose shared benchmarks with condition-stratified calibration metrics, coverage methods suited to autocorrelated and drifting data, separate reporting of aleatoric and epistemic uncertainty, pack-level propagation, and measured embedded performance as priorities for trustworthy SOC estimation.",
+    "authors": [
+      "Swaruop Narain Shukla",
+      "Dileep Kumar",
+      "Ankita Tiwari"
+    ],
+    "source": "Crossref",
+    "venue": "International Journal for Research in Applied Science and Engineering Technology",
+    "date": "2026-11-30",
+    "doi": "10.22214/ijraset.2026.85888",
+    "url": "https://doi.org/10.22214/ijraset.2026.85888",
+    "source_id": "",
+    "score": 110.0,
+    "level": "B",
+    "title_zh": "Uncertainty Quantification in Lithium-Ion Battery State-of-Charge Estimation for Electric Vehicles: A Systematic Review",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 110.0，推荐等级 B。"
+  }
+]
