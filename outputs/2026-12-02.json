@@ -1,0 +1,352 @@
+[
+  {
+    "title": "A training-free semantic cognition framework unlocks interpretable, actionable management for battery energy storage systems",
+    "abstract": "",
+    "authors": [
+      "Jiayang Yang",
+      "Martin Guay",
+      "Zhixing Cao",
+      "Chunhui Zhao"
+    ],
+    "source": "Crossref",
+    "venue": "Cell Reports Physical Science",
+    "date": "2026-12-01",
+    "doi": "10.1016/j.xcrp.2026.103679",
+    "url": "https://doi.org/10.1016/j.xcrp.2026.103679",
+    "source_id": "",
+    "score": 62.25,
+    "level": "B",
+    "title_zh": "A training-free semantic cognition framework unlocks interpretable, actionable management for battery energy storage systems",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 62.25，推荐等级 B；期刊优先级第 16 位。"
+  },
+  {
+    "title": "Physics-based Digital Twin framework for electric vehicle battery health prediction and energy storage lifecycle management with reverse logistics optimization",
+    "abstract": "",
+    "authors": [
+      "Mansour Almuwallad"
+    ],
+    "source": "Crossref",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-01",
+    "doi": "10.1016/j.est.2026.123820",
+    "url": "https://doi.org/10.1016/j.est.2026.123820",
+    "source_id": "",
+    "score": 93.0,
+    "level": "B",
+    "title_zh": "Physics-based Digital Twin framework for electric vehicle battery health prediction and energy storage lifecycle management with reverse logistics optimization",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 93.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "A distribution-aware sparse hybrid architecture for joint state estimation and remaining useful life prediction of lithium-ion batteries",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X2605317X?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 77.0,
+    "level": "B",
+    "title_zh": "A distribution-aware sparse hybrid architecture for joint state estimation and remaining useful life prediction of lithium-ion batteries",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 77.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Protocol-aware and intrinsic mechanistic modeling for generalized battery state of health estimation",
+    "abstract": "",
+    "authors": [
+      "Wending Zhu",
+      "Xiang Li",
+      "Xu Yang",
+      "Zhuoyi Chen",
+      "Jianshe Feng"
+    ],
+    "source": "Crossref",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-01",
+    "doi": "10.1016/j.est.2026.124398",
+    "url": "https://doi.org/10.1016/j.est.2026.124398",
+    "source_id": "",
+    "score": 73.0,
+    "level": "B",
+    "title_zh": "Protocol-aware and intrinsic mechanistic modeling for generalized battery state of health estimation",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 73.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Lithium-ion battery state of health estimation based on a hybrid kernel adaptive selective state-space model",
+    "abstract": "",
+    "authors": [
+      "Hai-Kun Wang",
+      "QinYuan Ran",
+      "YuKai Guo",
+      "ZhiChao Xu"
+    ],
+    "source": "Crossref",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-01",
+    "doi": "10.1016/j.est.2026.124512",
+    "url": "https://doi.org/10.1016/j.est.2026.124512",
+    "source_id": "",
+    "score": 73.0,
+    "level": "B",
+    "title_zh": "Lithium-ion battery state of health estimation based on a hybrid kernel adaptive selective state-space model",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 73.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Interpretable state of health estimation method for lithium-ion batteries via physics-informed neural networks with cross-domain features",
+    "abstract": "",
+    "authors": [
+      "Shenyin Wang",
+      "Heng Zhang",
+      "Qiang Miao"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-11-30",
+    "doi": "10.1016/j.est.2026.125826",
+    "url": "https://doi.org/10.1016/j.est.2026.125826",
+    "source_id": "",
+    "score": 71.0,
+    "level": "B",
+    "title_zh": "Interpretable state of health estimation method for lithium-ion batteries via physics-informed neural networks with cross-domain features",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 71.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Battery prognostics using single-cycle statistical inference and parametric discharge curves",
+    "abstract": "",
+    "authors": [
+      "Anas Karaki",
+      "Ahmed Karaki",
+      "Sertac Bayhan",
+      "Haitham Abu-Rub"
+    ],
+    "source": "Crossref",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-01",
+    "doi": "10.1016/j.est.2026.124158",
+    "url": "https://doi.org/10.1016/j.est.2026.124158",
+    "source_id": "",
+    "score": 69.0,
+    "level": "B",
+    "title_zh": "Battery prognostics using single-cycle statistical inference and parametric discharge curves",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 69.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Physics-informed Transformer for online joint prediction of electric vehicle battery charging-power trajectories and remaining charging time",
+    "abstract": "",
+    "authors": [
+      "Zhen Wang",
+      "Yiding Li",
+      "Jiayi Sun",
+      "Yuening Zhang",
+      "Fengwei Liang",
+      "Di Wu",
+      "Peiwen Yu",
+      "Wenwei Wang"
+    ],
+    "source": "Crossref",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-01",
+    "doi": "10.1016/j.est.2026.124453",
+    "url": "https://doi.org/10.1016/j.est.2026.124453",
+    "source_id": "",
+    "score": 63.0,
+    "level": "B",
+    "title_zh": "Physics-informed Transformer for online joint prediction of electric vehicle battery charging-power trajectories and remaining charging time",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 63.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "A distribution-aware sparse hybrid architecture for joint state estimation and remaining useful life prediction of lithium-ion batteries",
+    "abstract": "",
+    "authors": [
+      "Yunxia Chen",
+      "Yaowen Zhang",
+      "Ren Min",
+      "Hongjie Tang",
+      "Yunxia Chen"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-11-30",
+    "doi": "10.1016/j.est.2026.125653",
+    "url": "https://doi.org/10.1016/j.est.2026.125653",
+    "source_id": "",
+    "score": 59.0,
+    "level": "B",
+    "title_zh": "A distribution-aware sparse hybrid architecture for joint state estimation and remaining useful life prediction of lithium-ion batteries",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 59.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "A state feedback-informed data-driven prognostic framework for modeling coupled nonlinear degradation in lithium-ion battery",
+    "abstract": "",
+    "authors": [
+      "Mengting Chen",
+      "Shumin Chen",
+      "Shixun Xiong",
+      "Xiao Min"
+    ],
+    "source": "Crossref",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-01",
+    "doi": "10.1016/j.est.2026.124311",
+    "url": "https://doi.org/10.1016/j.est.2026.124311",
+    "source_id": "",
+    "score": 59.0,
+    "level": "B",
+    "title_zh": "A state feedback-informed data-driven prognostic framework for modeling coupled nonlinear degradation in lithium-ion battery",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 59.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Uni-Mamba: A unified framework for cross-material and cross-condition battery state-of-health estimation via domain-adaptive state space models",
+    "abstract": "",
+    "authors": [
+      "Tingting Luo",
+      "Zhe Zheng",
+      "Jiahao Nie",
+      "Zhengyi Bao",
+      "Zhiwei He",
+      "Mingyu Gao",
+      "Jianwei Li",
+      "Xiang Wang"
+    ],
+    "source": "Crossref",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-01",
+    "doi": "10.1016/j.est.2026.125033",
+    "url": "https://doi.org/10.1016/j.est.2026.125033",
+    "source_id": "",
+    "score": 59.0,
+    "level": "B",
+    "title_zh": "Uni-Mamba: A unified framework for cross-material and cross-condition battery state-of-health estimation via domain-adaptive state space models",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 59.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Assessing cross-dataset transferability in lithium-ion battery health diagnosis from partial charging data",
+    "abstract": "",
+    "authors": [
+      "Son Thanh Le",
+      "Tuyen Nguyen-Duc",
+      "Phi Le Nguyen",
+      "Ali Moradi Amani",
+      "S.M. Nawazish Ali"
+    ],
+    "source": "Crossref",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-01",
+    "doi": "10.1016/j.est.2026.124669",
+    "url": "https://doi.org/10.1016/j.est.2026.124669",
+    "source_id": "",
+    "score": 59.0,
+    "level": "B",
+    "title_zh": "Assessing cross-dataset transferability in lithium-ion battery health diagnosis from partial charging data",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 59.0，推荐等级 B；期刊优先级第 21 位。"
+  }
+]
