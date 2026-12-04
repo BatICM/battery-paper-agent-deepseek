@@ -1,0 +1,332 @@
+[
+  {
+    "title": "Adaptive transfer learning for online battery health prediction under varying operating conditions",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26056598?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 75.0,
+    "level": "B",
+    "title_zh": "Adaptive transfer learning for online battery health prediction under varying operating conditions",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 75.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Sodium-ion battery technology: Securing and accelerating the electrification of global society",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26054307?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 71.0,
+    "level": "B",
+    "title_zh": "Sodium-ion battery technology: Securing and accelerating the electrification of global society",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 71.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Adaptive transfer learning for online battery health prediction under varying operating conditions",
+    "abstract": "",
+    "authors": [
+      "王金元",
+      "Yuzhen Xu",
+      "Wentao Lyu",
+      "Qing Guo",
+      "Chengqun Wang"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-02",
+    "doi": "10.1016/j.est.2026.125995",
+    "url": "https://doi.org/10.1016/j.est.2026.125995",
+    "source_id": "",
+    "score": 57.0,
+    "level": "B",
+    "title_zh": "Adaptive transfer learning for online battery health prediction under varying operating conditions",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 57.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Explainable Machine Learning for Battery Health Prediction and Early Fault Diagnosis in Renewable Energy Storage Systems",
+    "abstract": "Reliable estimation of battery State of Health (SOH) and prediction of Remaining Useful Life (RUL) are essential for ensuring the safety and operational stability of grid level Battery Energy Storage Systems (BESS) in renewable energy applications. However, conventional data-driven models function predominantly as black box estimators, lacking the operational transparency required for safety critical Battery Management Systems (BMS). This paper presents an explainable machine learning framework for battery health prognostics and early fault diagnosis across standardized and dynamic loading conditions. Utilizing public benchmark data from the NASA Li-ion Battery Aging collection, the NASA Randomized and Recommissioned repository, and the CALCE Battery archive, indirect Health Indicators (HIs) including Constant Current charging duration, peak temperature rise, and voltage decay rate were engineered from cycling records. Extreme Gradient Boosting (XGBoost) and Long Short-Term Memory (LSTM) models were trained and benchmarked for SOH and RUL estimation, with SHapley Additive explanations (SHAP) integrated to provide global feature attribution and local instance-level interpretability. Experimental results demonstrate that LSTM achieves superior predictive accuracy (SOH RMSE of 0.54% and RUL error of 3.1 cycles), whereas XGBoost provides ultra-fast inference (1.2 ms) suitable for edge embedded deployment. SHAP feature analysis identifies Constant Current charging duration and peak temperature rise as the primary drivers of capacity fade, while local SHAP waterfall decompositions successfully isolate physical root-cause anomalies under randomized loading, enabling transparent early fault warning decisions prior to failure.",
+    "authors": [
+      "A S M Shoaib",
+      "Denesh Das",
+      "Shahriar Tasnim",
+      "Md Baharul Islam",
+      "Tasmina Imam"
+    ],
+    "source": "OpenAlex",
+    "venue": "Iconic Research and Engineering Journals",
+    "date": "2026-12-02",
+    "doi": "10.64388/ire1726034",
+    "url": "https://doi.org/10.64388/ire1726034",
+    "source_id": "",
+    "score": 210.0,
+    "level": "B",
+    "title_zh": "Explainable Machine Learning for Battery Health Prediction and Early Fault Diagnosis in Renewable Energy Storage Systems",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 210.0，推荐等级 B。"
+  },
+  {
+    "title": "SOH-Aware Energy Management of Li-Ion Battery Storage in Off-Grid Microgrids Using a Hybrid Physics-Data Framework",
+    "abstract": "Off-grid microgrids are an attractive solution for rural electrification in southern Africa, where grid extension is costly and supply unreliable. The high capital cost and short lifespan of battery energy storage systems (BESSs) remain a financial barrier, and because replacement is a major lifecycle cost, extending battery life improves viability. This paper proposes a SOH-aware energy management system (EMS) combining a hybrid physics–data battery degradation model with model predictive control (MPC). The state-of-health (SOH) estimate schedules a charging C-rate limit enforced as a hard constraint, so the permitted rate tightens as the pack ages. With the SOH prescribed, the EMS reduces modelled capacity fade by 67% and 61% at 100% and 82% SOH against a conventional rule-based EMS and by 11% and 12% against one with a tuned SOC ceiling, while serving the full load. With the estimator in the loop over an accelerated trajectory, across which the pack falls from 99.1% to 81.6% SOH and the limit is rewritten at each update, the final-day reductions are 61.4% and 11.6%; a root-mean-square SOH error of 2.09 percentage points moves the limit by up to 0.0423C. The EMS is validated in real time by hardware-in-the-loop (HIL) simulation on an OPAL-RT OP4512.",
+    "authors": [
+      "Edwin T. Madzinga",
+      "Mwana Wa Kalaga Mbukani"
+    ],
+    "source": "OpenAlex+Crossref",
+    "venue": "Energies",
+    "date": "2026-12-02",
+    "doi": "10.3390/en19235845",
+    "url": "https://doi.org/10.3390/en19235845",
+    "source_id": "",
+    "score": 122.0,
+    "level": "B",
+    "title_zh": "SOH-Aware Energy Management of Li-Ion Battery Storage in Off-Grid Microgrids Using a Hybrid Physics-Data Framework",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 122.0，推荐等级 B。"
+  },
+  {
+    "title": "Identification of Failure Mechanisms Initiating Thermal Runaway in Lithium-Ion Battery Systems by Fuzzy Fault Tree Analysis and Integration of Electrochemical Degradation Mechanisms",
+    "abstract": "Ensuring safety of lithium-ion batteries (LIBs) requires accounting for complex degradation mechanisms and uncertain failure conditions that can lead to thermal runaway. This study developed an integrated risk assessment methodology combining Fault Tree Analysis (FTA) with fuzzy logic to identify the main failure pathways and to estimate the likelihood of thermal runaway initiation conditions for a generic Li-ion battery system. The fault tree incorporated abuse conditions (mechanical, electrical, thermal) and cooling system faults, including accelerating mechanisms such as ageing and other stress conditions, which are often neglected in other studies. Expert judgments were translated into fuzzy sets, aggregated using the Similarity Aggregation Method, and converted into probabilistic values for top event evaluation. The importance analysis identified BTMS failure, cycling ageing, cooling system fouling, and high ambient temperature as the most influential modeled base events. Comparison with previously published studies showed agreement within order of magnitude for the comparable base events. The methodology provided a robust and general framework for LIB safety assessment under uncertainty data conditions, independently on specific cell chemistry or application, and the framework is directly transferable to battery packs and battery management systems of electric vehicles, ships, and aircraft.",
+    "authors": [
+      "Silvia Paradiso",
+      "Milad Tulabi",
+      "Roberto Bubbico"
+    ],
+    "source": "Crossref",
+    "venue": "Batteries",
+    "date": "2026-12-03",
+    "doi": "10.3390/batteries12120526",
+    "url": "https://doi.org/10.3390/batteries12120526",
+    "source_id": "",
+    "score": 100.0,
+    "level": "B",
+    "title_zh": "Identification of Failure Mechanisms Initiating Thermal Runaway in Lithium-Ion Battery Systems by Fuzzy Fault Tree Analysis and Integration of Electrochemical Degradation Mechanisms",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 100.0，推荐等级 B。"
+  },
+  {
+    "title": "DESIGN AND IMPLEMENTATION OF A SMART ENERGY MANAGEMENT SYSTEM FOR SOLAR PHOTOVOLTAIC BATTERY SYSTEMS",
+    "abstract": "A rule based smart energy management system has been developed for a stand-alone photovoltaic and battery energy storage system. An EMS can regulate photovoltaic (PV) energy, manage battery charge and discharge and control the demand profile through real-time energy balance and battery state of charge. A deterministic daily energy balance has been formulated for a 3kWp PV system and 48V 200Ah (nominal 9.6kWh) battery. The batteries are restricted to operating within a 20-95% SOC range. Initial battery SOC is set to 60%. Charge and discharge efficiencies are assumed to be 95%. The maximum battery power is 2.5kW. Priority is given to PV energy. Excess PV energy is then stored in the battery. Where PV energy is insufficient, the EMS will draw energy from the battery. If SOC reaches 35% or below, the EMS will switch off secondary demand. Simulation data shows that 22.79 and 23.31kWh of PV and demand energy is processed per day respectively. With both the standard and smart EMS, the minimum and final battery SOCs are both 20%. However, there is no demonstrable improvement in system performance with the smart EMS. Model generated data has been used and is not derived from actual measurements. This work offers a clear approach to higher-level energy control. Furthermore, it highlights the importance of having full simulation data along with energy balance confirmation and physical experimentation.",
+    "authors": [
+      "Frances Nkemdirim Evwodere"
+    ],
+    "source": "Crossref",
+    "venue": "GSC Biological and Pharmaceutical Sciences",
+    "date": "2026-12-02",
+    "doi": "10.30574/gscbps.2026.37.3.0423",
+    "url": "https://doi.org/10.30574/gscbps.2026.37.3.0423",
+    "source_id": "",
+    "score": 96.0,
+    "level": "B",
+    "title_zh": "DESIGN AND IMPLEMENTATION OF A SMART ENERGY MANAGEMENT SYSTEM FOR SOLAR PHOTOVOLTAIC BATTERY SYSTEMS",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 96.0，推荐等级 B。"
+  },
+  {
+    "title": "A Physics-Informed Generalizable Estimator for Cross-Chemistry State-of-Health and Remaining-Useful-Life Prognostics of Heterogeneous Lithium-Ion Cells",
+    "abstract": "Reliable state-of-health (SOH) estimation for unfamiliar lithium-ion chemistries requires evaluation on independent cells. We present the Sustainable Ageing-aware Generalizable Estimator (SAGE), a 5160-parameter recurrent network with charge-phase indicators and soft monotonicity and smoothness penalties. Seven datasets comprise 267 cells from five cathode families. Pretraining excludes the target family; adaptation uses one to three reference cells, and testing uses disjoint cells. With references observed until 10% capacity fade, no method was best on every target; SAGE had the lowest root-mean-square error on two of seven targets, the best mean rank and the second-lowest mean error (0.05653 versus 0.05646 for the Transformer, within seed-to-seed variation). The penalties reduced increasing estimates from 28% to 15% of steps on average, with target-dependent accuracy effects. Without early-life reference values or cycle counts, mean error rose from 0.057 to 0.087. Empirical calibration improved coverage of nominal 90% intervals from 20–51% to 46–74%, still below nominal. With references observed until SOH 0.85, the rate-normalized remaining-useful-life (RUL) learner achieved a pooled median relative error of 21% among cases with observed threshold crossings at SOH 0.80, versus 63% for linear extrapolation and 20% for target-only training. Transfer benefits were conditional, and calibration and deployment without early-life information remain limited.",
+    "authors": [
+      "Mohad Tanveer",
+      "Heung Soo Kim"
+    ],
+    "source": "Crossref",
+    "venue": "Mathematics",
+    "date": "2026-12-02",
+    "doi": "10.3390/math14234424",
+    "url": "https://doi.org/10.3390/math14234424",
+    "source_id": "",
+    "score": 88.0,
+    "level": "B",
+    "title_zh": "A Physics-Informed Generalizable Estimator for Cross-Chemistry State-of-Health and Remaining-Useful-Life Prognostics of Heterogeneous Lithium-Ion Cells",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 88.0，推荐等级 B。"
+  },
+  {
+    "title": "Thermodynamic Analysis of Water–Ethylene Glycol-Based Nanofluids in an R134a Auxiliary Cooling Circuit for Heavy-Duty EV Battery Thermal Management",
+    "abstract": "As the global community strives to combat climate change and reduce carbon emissions, transition to heavy-duty electric vehicles, has become a strategic priority for sustainable transport. Operational efficiency and safety of these vehicles are constrained by battery thermal management under rising ambient temperatures. In ‘hot country’ regions, maintaining the battery within an ideal temperature frame is critical to prevent degradation and ensure fleet reliability. In this theoretical study, firstly, the influence of ethylene glycol ratio in the water-ethylene glycol mixture is evaluated to establish a base fluid. While pure water offers a higher thermal performance, the 50/50 water-ethylene glycol mixture was selected as the base case to obtain a balance between cooling performance, essential anti-freeze, and corrosion protection. Subsequently, impact of dispersing Al2O3, CuO, and TiO2 nanoparticles with concentration of 0.5% to 2.5% by 0.5 increment in mass into the base mixture is examined. Addition of the nanoparticles leads to a decrease in the heat transfer rate due to the coolant’s effective specific heat decreased although increases mass flow rate of coolant via increase in density. This study performs thermodynamic analysis of an auxiliary cooling circuit (ACC) for heavy-duty battery packs, utilizing R134a as refrigerant. The system operates under the fixed coolant volumetric flow rate of 40 L/min and evaporation temperature of 15 °C. A dual-stage parametric investigation is conducted under three compressor compression ratios of 2.0, 2.5, and 3.0 at a constant compressor power of 1 200 W. To ensure battery safety, the system is designed to maintain a fixed coolant outlet temperature of 25 °C across all scenarios. At the end of the study, it is determined that the system remains thermodynamically feasible across all scenarios related to the usage of the most effective nanofluid, 2.5% CuO-based coolant, except for the highest ambient temperature, Ta = 48.05 °C, and the highest battery thermal load, Q ̇_b = 6 933 W, highlighting a specific thermodynamic boundary for real-world heavy-duty electric vehicle integration.",
+    "authors": [
+      "Muhammet Yasin KABA",
+      "Kemal Bilen"
+    ],
+    "source": "OpenAlex+Crossref",
+    "venue": "International Journal of Automotive Science And Technology",
+    "date": "2026-12-02",
+    "doi": "10.30939/ijastech..2013904",
+    "url": "https://doi.org/10.30939/ijastech..2013904",
+    "source_id": "",
+    "score": 86.0,
+    "level": "B",
+    "title_zh": "Thermodynamic Analysis of Water–Ethylene Glycol-Based Nanofluids in an R134a Auxiliary Cooling Circuit for Heavy-Duty EV Battery Thermal Management",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 86.0，推荐等级 B。"
+  },
+  {
+    "title": "Unveiling Ghost Features in Battery Safety AI: Generalization Auditing for Sim-to-Real Thermal Runaway Prediction",
+    "abstract": "Reliable early warning of lithium-ion battery thermal runaway (TR) requires predictive models that remain robust under abuse-condition variations and simulation-to-reality (Sim-to-Real) domain shifts. This study proposes a Generalization Audit Framework (GAF) that converts cross-domain disparities into feature-resolved diagnostics. GAF integrates Feature Fingerprint Distance (FFD) to quantify shifts in model attribution topology and a Ghost Feature Vulnerability Index (GFVI) to rank feature-level coupling distortions between synthetic and real-world domains. Validation using Doyle–Fuller–Newman (DFN)-based synthetic scenarios and experimental overcharge data from NCM622 18 650 cells shows that thermal-domain features dominate model attribution (55.3%–76.3%), while voltage- and current-dependent descriptors exhibit concentrated cross-domain instability. A Type-I/Type-II taxonomy further distinguishes refinable kinetic mismatches from structural discrepancies associated with unmodeled discrete device states. Guided by these diagnostics, pruning the four highest-GFVI features together with binary risk reformulation improves Patch-Transformer zero-shot cross-abuse Macro-F1 from 0.821 ± 0.012–0.888 ± 0.009. With 10% target-domain data for adaptation, the lightweight model (110 820 parameters) achieves F1 = 0.951. GAF therefore provides a diagnosis-to-mitigation workflow for identifying and reducing cross-domain vulnerabilities in battery safety prediction.",
+    "authors": [
+      "Yuanjin Zhang",
+      "Huawei Wu"
+    ],
+    "source": "Crossref",
+    "venue": "Journal of The Electrochemical Society",
+    "date": "2026-12-03",
+    "doi": "10.1149/1945-7111/aec598",
+    "url": "https://doi.org/10.1149/1945-7111/aec598",
+    "source_id": "",
+    "score": 84.0,
+    "level": "B",
+    "title_zh": "Unveiling Ghost Features in Battery Safety AI: Generalization Auditing for Sim-to-Real Thermal Runaway Prediction",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 84.0，推荐等级 B。"
+  },
+  {
+    "title": "Explainable machine learning for lithium-ion battery state-of-health estimation using physically interpretable features extracted from electrochemical impedance spectroscopy",
+    "abstract": "This study develops an explainable machine learning framework for lithium-ion battery state-of-health (SOH) estimation using electrochemical impedance spectroscopy (EIS). A graphical, non-parametric procedure extracted four EIS features: ohmic resistance (Rohmic), a charge-transfer resistance proxy (Rct), a low-frequency Nyquist slope (σ), and characteristic frequency (fϕ). State of charge (SOC) served as a fifth input. The dataset comprised 500 spectra from 100 aging states, each measured at five SOC levels. Six models, including a deep feedforward neural network (DFNN) and a ridge regression baseline, were tuned by Bayesian optimization with five-fold aging-state-grouped cross-validation to prevent within-state leakage. The DFNN had the lowest cross-validation RMSE (1.729%). On 20 held-out aging states, it reached an R2 of 0.9354, an RMSE of 1.5959%, and an MAE of 1.0017%. Permutation feature importance (PFI), SHAP, and partial dependence plots (PDP) ranked Rct highest and fϕ lowest, although their rankings of SOC and σ differed. Accumulated local effects (ALE) profiles broadly agreed with PDP, with differences for Rct and fϕ. Cluster-bootstrap resampling showed that SHAP and PFI rankings agreed most closely. These findings describe predictive associations for unseen aging states of the investigated cells, not degradation mechanisms or generalization to unseen cells.",
+    "authors": [
+      "Trong-Minh Nguyen"
+    ],
+    "source": "OpenAlex+Crossref",
+    "venue": "International Journal of Green Energy",
+    "date": "2026-12-02",
+    "doi": "10.1080/15435075.2026.2769076",
+    "url": "https://doi.org/10.1080/15435075.2026.2769076",
+    "source_id": "",
+    "score": 76.0,
+    "level": "B",
+    "title_zh": "Explainable machine learning for lithium-ion battery state-of-health estimation using physically interpretable features extracted from electrochemical impedance spectroscopy",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 76.0，推荐等级 B。"
+  },
+  {
+    "title": "Multi-Fault Detection Method for Lithium-Ion Batteries Using a Dual-Branch Feature Fusion Network",
+    "abstract": "To ensure the safe service of electric vehicles, accurate diagnosis of low state-of-charge (SOC) and micro internal short-circuit (ISC) faults in power batteries under real-world conditions is essential. This paper proposes a dual-branch feature extraction and classification decision-based multi-fault diagnosis method that integrates fused features of microscopic and macroscopic. Firstly, time series features and macroscopic statistical features that can reflect battery faults are extracted preliminarily. The dual branch feature extraction model with raw time-series data and statistical features as inputs to further explore potential fault features is constructed. Then, automatic recognition of normal, low-SOC faults, and ISC faults through feature fusion and classification decision-making. Finally, compared with the four classic models, the dual-branch fusion model proposed in this study achieves the best overall performance: accuracy, balanced accuracy, and macro-average F 1 are 92.86%, 96.67%, and 93.481%, respectively.",
+    "authors": [
+      "Dongdong Qiao",
+      "Ye Kong",
+      "Tao Sun",
+      "Xueyuan Wang",
+      "Dawei Li",
+      "Xiangjun Li",
+      "Zhiwei Zhao",
+      "Xin Lai",
+      "Yuejiu Zheng"
+    ],
+    "source": "Crossref",
+    "venue": "Journal of The Electrochemical Society",
+    "date": "2026-12-03",
+    "doi": "10.1149/1945-7111/aec59b",
+    "url": "https://doi.org/10.1149/1945-7111/aec59b",
+    "source_id": "",
+    "score": 74.0,
+    "level": "B",
+    "title_zh": "Multi-Fault Detection Method for Lithium-Ion Batteries Using a Dual-Branch Feature Fusion Network",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 74.0，推荐等级 B。"
+  }
+]
