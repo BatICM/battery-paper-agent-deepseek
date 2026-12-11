@@ -1,0 +1,327 @@
+[
+  {
+    "title": "Capacity-based state of health cannot resolve a failing cell in series-connected battery packs: an outcome-validated comparison of per-cell indicators from production BMS measurements",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Applied Energy",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0306261926020404?dgcid=rss_sd_all",
+    "source_id": "rss:9:Applied Energy",
+    "score": 132.25,
+    "level": "A",
+    "title_zh": "Capacity-based state of health cannot resolve a failing cell in series-connected battery packs: an outcome-validated comparison of per-cell indicators from production BMS measurements",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "高：与 BMS 核心任务直接相关，且来源或潜力较高，建议精读。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 132.25，推荐等级 A；期刊优先级第 8 位。"
+  },
+  {
+    "title": "A linear parameter-varying framework for joint parameter and open-circuit voltage identification of lithium-ion batteries in electric vehicles",
+    "abstract": "Accurate identification of equivalent circuit model (ECM) parameters and open-circuit voltage (OCV) is crucial for the safe and efficient operation of lithium-ion batteries in electric vehicles. The ECM parameters and the OCV depend on the state of charge (SOC), and the OCV and the overpotential are inherently merged in the measured terminal voltage, which makes their joint identification challenging. Experimental methods measure the parameters and the OCV separately through time-consuming tests, online recursive methods yield biased and oscillating parameter-SOC relationships, and linear parameter-varying (LPV) approaches mostly require an offline-measured OCV–SOC relationship. In this work, we propose an LPV identification framework that jointly identifies the SOC-dependent ECM parameters and the OCV–SOC relationship from dynamic driving data without offline OCV tests. The OCV and the overpotential are decoupled by a lumped variable in a two-stage constrained least-squares algorithm, and cubic B-splines with L1 regularization capture the SOC dependence with smooth explicit functions. On simulated batteries of four chemistries, the parameter and OCV errors of the proposed method are below 0.5%, compared with up to 38% for existing joint identification methods. For voltage prediction on unseen data, the proposed method achieves root-mean-square errors of 6.1–70.2 mV (0.2–1.9% of the 3.6 V cell nominal voltage) on laboratory cell datasets and 0.9–2.0 V (0.14–0.31% of the 653.4 V pack nominal voltage) on field pack datasets. On an aging dataset, the identified OCV agrees with reference tests as the state of health decreases to 92%. The identification takes 1.81 s on a PC with an Apple M1 Pro chip.",
+    "authors": [
+      "Yang Wang",
+      "Pedro Dias Longhitano",
+      "Marta Zagórowska",
+      "Riccardo Ferrari"
+    ],
+    "source": "OpenAlex",
+    "venue": "Applied Energy",
+    "date": "2026-12-10",
+    "doi": "10.1016/j.apenergy.2026.129424",
+    "url": "https://doi.org/10.1016/j.apenergy.2026.129424",
+    "source_id": "",
+    "score": 106.25,
+    "level": "A",
+    "title_zh": "A linear parameter-varying framework for joint parameter and open-circuit voltage identification of lithium-ion batteries in electric vehicles",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "高：与 BMS 核心任务直接相关，且来源或潜力较高，建议精读。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 106.25，推荐等级 A；期刊优先级第 8 位。"
+  },
+  {
+    "title": "Fleet-scale estimation of effective equivalent circuit descriptors from field slow-charging data: Hierarchical Bayesian uncertainty quantification and end-to-end differentiable bilevel calibration",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Applied Energy",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0306261926020398?dgcid=rss_sd_all",
+    "source_id": "rss:9:Applied Energy",
+    "score": 100.25,
+    "level": "A",
+    "title_zh": "Fleet-scale estimation of effective equivalent circuit descriptors from field slow-charging data: Hierarchical Bayesian uncertainty quantification and end-to-end differentiable bilevel calibration",
+    "one_sentence": "关注 pack 或车队级电池管理问题。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "高：与 BMS 核心任务直接相关，且来源或潜力较高，建议精读。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 100.25，推荐等级 A；期刊优先级第 8 位。"
+  },
+  {
+    "title": "Accurate Battery Health Estimation with Uncertainty Awareness",
+    "abstract": "Lithium-ion batteries are central to the electrification of transportation, making reliable State-of-Health (SOH) monitoring an economic and safety imperative for electric-vehicle Battery Management Systems (BMS). However, SOH estimation remains challenging due to limited validation on heterogeneous data, difficulty capturing both local patterns and long-term degradation dependencies, and the lack of reliable uncertainty estimates. We propose BEM-SOH, a bidirectional evidential Mamba network that combines multi-scale convolutions, a bidirectional Mamba encoder, attention pooling, and an evidential regression head to estimate SOH together with aleatoric and epistemic uncertainty. Post-hoc isotonic calibration improves the reliability of the resulting prediction intervals. On the MIT- Stanford dataset, BEM-SOH achieves 0.0917% MAE and an R-squared of 0.9986, while calibration reduces interval width by 77% at 0.9109 PICP. With 1.12M parameters and millisecond batched inference, BEM-SOH provides an accurate, efficient, and uncertainty-aware solution for cloud-side and BMS-gateway applications.",
+    "authors": [
+      "Amira Bellali",
+      "Mamadou Keita",
+      "Abdessamad AitElCadi",
+      "Mohamed Amine Boudia",
+      "Smail Niar",
+      "Hamza Ouarnoughi"
+    ],
+    "source": "arXiv",
+    "venue": "arXiv [cs.AI, eess.SP]",
+    "date": "2026-12-10",
+    "doi": "",
+    "url": "http://arxiv.org/abs/2612.17076v1",
+    "source_id": "",
+    "score": 123.0,
+    "level": "A",
+    "title_zh": "Accurate Battery Health Estimation with Uncertainty Awareness",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "高：与 BMS 核心任务直接相关，且来源或潜力较高，建议精读。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 123.0，推荐等级 A。"
+  },
+  {
+    "title": "Long short-term memory networks for lithium-ion battery state-of-health estimation: Feature engineering, physics-guided fusion, and BMS-oriented deployment",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Renewable and Sustainable Energy Reviews",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1364032126010956?dgcid=rss_sd_all",
+    "source_id": "rss:20:Renewable and Sustainable Energy Reviews",
+    "score": 80.0,
+    "level": "B",
+    "title_zh": "Long short-term memory networks for lithium-ion battery state-of-health estimation: Feature engineering, physics-guided fusion, and BMS-oriented deployment",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 80.0，推荐等级 B；期刊优先级第 17 位。"
+  },
+  {
+    "title": "Real-time prediction and reconstruction of battery temperature: A digital twin driven by reduced-order modeling and residual attention",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26058068?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 81.0,
+    "level": "B",
+    "title_zh": "Real-time prediction and reconstruction of battery temperature: A digital twin driven by reduced-order modeling and residual attention",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 81.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Accelerated state of charge reference data generation through adaptive open-circuit voltage relaxation in lithium-ion batteries",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X2605958X?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 71.0,
+    "level": "B",
+    "title_zh": "Accelerated state of charge reference data generation through adaptive open-circuit voltage relaxation in lithium-ion batteries",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 71.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Digital twin enabling control technologies in electric vehicles: A sustainable transformation and framework",
+    "abstract": "",
+    "authors": [
+      "Shaheer Ansari",
+      "M. A. Hannan",
+      "M.F. Roslan",
+      "Pin Jern Ker",
+      "R.A. Begum",
+      "Aini Hussain"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-09",
+    "doi": "10.1016/j.est.2026.126235",
+    "url": "https://doi.org/10.1016/j.est.2026.126235",
+    "source_id": "",
+    "score": 65.0,
+    "level": "B",
+    "title_zh": "Digital twin enabling control technologies in electric vehicles: A sustainable transformation and framework",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 65.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Real-time prediction and reconstruction of battery temperature: A digital twin driven by reduced-order modeling and residual attention",
+    "abstract": "",
+    "authors": [
+      "Hang Yu",
+      "Tianyi Zhang",
+      "Boxi Chen",
+      "Zhengyan Li",
+      "Yulong Yu",
+      "Lei Chen",
+      "Wen‐Quan Tao"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-10",
+    "doi": "10.1016/j.est.2026.126142",
+    "url": "https://doi.org/10.1016/j.est.2026.126142",
+    "source_id": "",
+    "score": 63.0,
+    "level": "B",
+    "title_zh": "Real-time prediction and reconstruction of battery temperature: A digital twin driven by reduced-order modeling and residual attention",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 63.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "A correction factor for the mineral resource scarcity of spodumene-based lithium extraction in ecoinvent for lithium-ion battery production LCAs",
+    "abstract": "Many battery life cycle assessment (LCA) studies rely on the ecoinvent database, and the Mineral Resource Scarcity (MRS, ReCiPe 2016) midpoint is widely used to quantify resource use in battery production. In most such studies the upstream burdens of lithium carbonate (Li 2 CO 3 ) and lithium hydroxide (LiOH), the dominant precursors for LFP and nickel-rich layered-oxide cathodes, dominate that impact. However, up to the current ecoinvent version (3.12), the MRS characterization factor applied to the spodumene resource flow equals that of elemental lithium, i.e. one kilogram of spodumene is scored as one kilogram of lithium. Since spodumene (LiAlSi 2 O 6 ) contains only about 3.7 wt.-% lithium, this overstates the MRS burden of spodumene-based lithium supply by roughly a factor of 27. The error lies in the characterization of the resource flow, not in the inventories, and affects studies that used the relevant ecoinvent versions and method without correction. We derive a stoichiometric correction factor and quantify its effect on cradle-to-gate MRS results for LFP and NMC811 cells, showing that the correction reduces the cell-level MRS result by 60 to 64% and cuts lithium’s apparent share of NMC811 cell MRS from about 64% to about 10%. We reported the issue to ecoinvent, who confirmed it and announced a correction for version 3.13. We provide a citable, quantified reference for correcting affected results and interpreting earlier studies.",
+    "authors": [
+      "Florian Hölting",
+      "Melanie Golomb",
+      "Mark D. Junker",
+      "Dirk Uwe Sauer"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-09",
+    "doi": "10.1016/j.est.2026.126148",
+    "url": "https://doi.org/10.1016/j.est.2026.126148",
+    "source_id": "",
+    "score": 51.0,
+    "level": "B",
+    "title_zh": "A correction factor for the mineral resource scarcity of spodumene-based lithium extraction in ecoinvent for lithium-ion battery production LCAs",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 51.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Impedance-based battery monitoring: Improving Li-ion battery management",
+    "abstract": "Impedance-based battery monitoring: Improving Li-ion battery management A recent research project funded by the Research Council of Finland aims to deploy the latest technological developments in real-time impedance measurement methods for new-generation BMS condition monitoring algorithms that can improve battery management and consequently the lifetime of Li-ion batteries and applications. Throughout recent years, many of us must have noticed the increasing number of Li-ion battery-powered applications in our surroundings that we can notice in our daily life. Besides traditional portable electronic devices, new applications ranging from e-bikes to e-scooters have filled the traffic on pedestrian pathways, while electric vehicles have revolutionised the car industry during the current decade. Electrified heavy-duty and working machines have radically changed the operational environment in various industrial applications, while grid-connected battery energy storage is increasingly adopted to support the power grid. The main reason behind this battery revolution is not only the breakthroughs in battery chemistries and materials that allow the making of better batteries, but also the manufacturing that has allowed the reduction of the costs of traditional battery chemistries.¹ While research on new battery materials and architectures is still highly necessary, it is equally an important target for research to harness the best possible safety, performance and lifetime of the prevailing traditional battery technologies. In this regard, the battery management system (BMS) is the main functionality, including its safety, management, and monitoring features, that is needed for every Li-ion battery-powered application. Being the brain of the battery pack, the BMS typically monitors the states and conditions of the battery not only to communicate this information to the application and the user, but also to prevent the battery from being exposed to extreme conditions. The more energy, power levels, and the number of cells in applications increase, the more complex and more critical becomes the role of the BMS to guarantee reliable performance of batteries and battery-powered applications throughout their lifetime.² While BMS technologies have matured and are quite well developed, some challenges are still yet to be overcome. In particular, this applies to defining the health of the battery, which has been an actively updated research topic for many years.3,4 The battery health is often expressed as two main parameters: the state-of-health (SOH) is often defined as the remaining capacity of the battery. In addition, the remaining useful life (RUL) aims to predict the future evolution of the SOH and when the battery reaches its end-of-life (EOL) conditions for retirement. Accessing these parameters is highly critical for the BMS algorithms in general, as they dictate the estimation of other state parameters such as the state-of-charge (SOC).⁵ As the battery degrades, the internal ageing mechanisms cause the battery SOH and power capabilities to degrade.⁶ Despite recent advances in AI-based algorithms, the ageing mechanisms are not easily accessible by the prevailing BMS monitoring capabilities, making it extremely difficult to estimate SOH and RUL correctly and reliably. Consequently, this can lead to premature malfunction of the battery or, conversely, retirement of a fully functional battery. Adequate SOH and RUL could, thus, enable full lifetime extraction of the battery during its first-life, not to mention in second-life, battery applications which preserve significant lifetime extension potential.⁷ Therefore, new BMS monitoring innovations that can better capture the battery ageing mechanisms are required to improve SOH and RUL monitoring and, consequently, to harness full lifetime, performance and sustainability potential of the current battery technologies.",
+    "authors": [
+      "Jussi Sihvo"
+    ],
+    "source": "Crossref",
+    "venue": "The Innovation Platform",
+    "date": "2026-12-10",
+    "doi": "10.66233/innp-028-30446",
+    "url": "https://doi.org/10.66233/innp-028-30446",
+    "source_id": "",
+    "score": 202.0,
+    "level": "B",
+    "title_zh": "Impedance-based battery monitoring: Improving Li-ion battery management",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 202.0，推荐等级 B。"
+  },
+  {
+    "title": "Toward battery intelligence: a multi-output benchmark of seven machine learning architectures and a shared-trunk multi-task network for retired lithium-ion cells under constant load discharge",
+    "abstract": "Introduction Reliable state estimation remains a major challenge for secondary-life energy storage systems built from retired lithium-ion cells with unknown ageing histories. Existing physics-based and physics-informed methods often require cell-specific electrochemical parameters and prior knowledge that may not be available for aged cells with different degradation histories. This study evaluates machine learning methods for estimating battery health and discharge characteristics using early-stage discharge measurements. Methods Seven machine learning architectures, including Random Forest, Gradient Boosting, Extra Trees, Ridge Regression, Support Vector Regression, Multi-Layer Perceptron, and a Ridge-stacked ensemble, were benchmarked alongside a shared-trunk multi-task neural network. The models predict state of health (SoH), remaining discharge time (RDT), peak temperature (Tmax), and applied load resistance using 120 constant-load discharges from six retired 18650 cells (SoH 22–85%, 1.0–3.0 Ω). A feature audit examined 73 original full-discharge descriptors for target-derived and future-derived information. Leave-one-cell-out (LOCO) validation was used as the primary evaluation protocol, with models trained using 54 causal features extracted from the first 300 s of discharge. Results The feature audit identified target-derived and future-derived information in the original descriptors, while row-level random splitting also introduced cell-identity leakage. Using identical features, random-split R 2 values of 0.88-0.98 decreased to 0.65–0.83 under LOCO validation. Using only the first 300 s of discharge (112 discharges longer than 300 s), the best LOCO models achieved R 2 = 0.933 (MAE 0.050, equivalent to 5.0 SoH percentage points) for SoH, 0.946 (MAE 236 s; weighted absolute percentage error 10.3%) for RDT, and 0.876 (MAE 1.1 °C) for Tmax. The corresponding cell-level bootstrap 95% confidence intervals for R 2 were [0.61, 0.98], [0.90, 0.97], and [0.72, 0.91], respectively. Differences between architectures were not statistically significant for SoH and Tmax (Friedman p = 0.33 and 0.49). The shared multi-task network also did not significantly outperform single-task networks (Wilcoxon p = 0.44). RDT errors were heteroscedastic (Breusch-Pagan p &lt; 0.001), and nested leave-one-cell-out conformal intervals covered 94% of RDT outcomes at a nominal 90% level, although the intervals remained wide. Discussion and conclusion The results demonstrate the feasibility of early-window estimation of battery health and discharge characteristics using the first 300 s of discharge data from retired lithium-ion cells. However, the findings are based on six cells of one chemistry tested at a single ambient temperature and represent offline regression results. Further validation is required before applying these models to real-time battery management systems.",
+    "authors": [
+      "N. Subramanian",
+      "Albert Alexander Stonier"
+    ],
+    "source": "Crossref",
+    "venue": "Frontiers in Artificial Intelligence",
+    "date": "2026-12-11",
+    "doi": "10.3389/frai.2026.1963531",
+    "url": "https://doi.org/10.3389/frai.2026.1963531",
+    "source_id": "",
+    "score": 130.0,
+    "level": "B",
+    "title_zh": "Toward battery intelligence: a multi-output benchmark of seven machine learning architectures and a shared-trunk multi-task network for retired lithium-ion cells under constant load discharge",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 130.0，推荐等级 B。"
+  }
+]
