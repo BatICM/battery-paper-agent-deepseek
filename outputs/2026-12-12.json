@@ -1,0 +1,330 @@
+[
+  {
+    "title": "Ground-Truth Benchmarking of Local Small Language Models for Mobile Robot Task Planning in a Dynamic Digital Twin",
+    "abstract": "Most robot planning benchmarks consider any error-free run of the plan a success, so a misinterpreted command by a language model gets a free pass. This study presents a benchmark that detects such false positives. The testbed is a LiDAR digital twin of an actual university floor with 19 boxes and six deterministic pedestrians. With 33 commands and five repetitions each for eight semantic classes, that is 6600 runs of 38 local small language models against a rule-based reference, an oracle, and up to 9B parameters. Success is measured by comparing the final world state and event trace to the ground-truth meaning of the command, and all planners share the same interpreter that does not read the command text. The models could execute 73.8% of plans and only 46.0% of tasks, with 27.8% of runs also being false positives. The top eight models (up to 87.9% success) were not statistically different. The models required clarification on only 79 of 760 runs. The rule-assisted interpreter achieved a rank (Spearman) difference of 0.45 from the last version to this one. This benchmark thus measures to what extent the language model deserves credit for the success.",
+    "authors": [
+      "Ahmet Çağdaş Seçkin"
+    ],
+    "source": "OpenAlex",
+    "venue": "Sci",
+    "date": "2026-12-10",
+    "doi": "10.3390/sci8120416",
+    "url": "https://doi.org/10.3390/sci8120416",
+    "source_id": "",
+    "score": 95.0,
+    "level": "A",
+    "title_zh": "Ground-Truth Benchmarking of Local Small Language Models for Mobile Robot Task Planning in a Dynamic Digital Twin",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "高：与 BMS 核心任务直接相关，且来源或潜力较高，建议精读。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 95.0，推荐等级 A；期刊优先级第 5 位。"
+  },
+  {
+    "title": "Capacity-based state of health cannot resolve a failing cell in series-connected battery packs: an outcome-validated comparison of per-cell indicators from production BMS measurements",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Applied Energy",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0306261926020404?dgcid=rss_sd_all",
+    "source_id": "rss:9:Applied Energy",
+    "score": 132.25,
+    "level": "A",
+    "title_zh": "Capacity-based state of health cannot resolve a failing cell in series-connected battery packs: an outcome-validated comparison of per-cell indicators from production BMS measurements",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "高：与 BMS 核心任务直接相关，且来源或潜力较高，建议精读。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 132.25，推荐等级 A；期刊优先级第 8 位。"
+  },
+  {
+    "title": "Closing the Loop on Spent Lithium-Ion Batteries: Recycling Pathways, Economics, and Future Perspectives",
+    "abstract": "The rapid expansion of the global electric vehicle and stationary energy storage markets has heightened the urgency for sustainable end-of-life (EoL) lithium-ion battery (LIB) management. Establishing a resilient circular economy for LIBs is critical to mitigating severe supply chain concentration and environmental risks associated with critical raw materials, including lithium, cobalt, nickel, and manganese. This review provides a comprehensive analysis of the technological pathways, economic drivers, and future strategic perspectives required to close the loop on spent LIBs. We examine the entire circular value chain, beginning with early-stage drivers, regulatory dynamics, and second-life applications. We critically evaluate EoL recovery techniques, detailing advances in digitalization, automated disassembly, and mechanical pretreatment alongside industrial recovery processing pathways: pyrometallurgy, hydrometallurgy, and direct cathode regeneration. Moving beyond conventional metal extraction, we explore value-retention strategies and chemical upcycling paradigms that transform spent battery components into high-value functional materials, including electrocatalysts and advanced energy storage systems. Finally, we discuss techno-economic considerations and strategic outlooks to guide the development of scalable, sustainable, and economically viable battery-recycling ecosystems.",
+    "authors": [
+      "Yanzhuo Li",
+      "Ziwei Chen",
+      "Raya Kamleh",
+      "Leong Wang",
+      "Feng Wang",
+      "Thomas Samuel Miller",
+      "Yang Xu",
+      "Catalina Spataru",
+      "Georgios Nikiforidis"
+    ],
+    "source": "OpenAlex",
+    "venue": "ACS Applied Energy Materials",
+    "date": "2026-12-10",
+    "doi": "10.1021/acsaem.6c03188",
+    "url": "https://doi.org/10.1021/acsaem.6c03188",
+    "source_id": "",
+    "score": 104.25,
+    "level": "A",
+    "title_zh": "Closing the Loop on Spent Lithium-Ion Batteries: Recycling Pathways, Economics, and Future Perspectives",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "高：与 BMS 核心任务直接相关，且来源或潜力较高，建议精读。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 104.25，推荐等级 A；期刊优先级第 8 位。"
+  },
+  {
+    "title": "Fleet-scale estimation of effective equivalent circuit descriptors from field slow-charging data: Hierarchical Bayesian uncertainty quantification and end-to-end differentiable bilevel calibration",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Applied Energy",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0306261926020398?dgcid=rss_sd_all",
+    "source_id": "rss:9:Applied Energy",
+    "score": 100.25,
+    "level": "A",
+    "title_zh": "Fleet-scale estimation of effective equivalent circuit descriptors from field slow-charging data: Hierarchical Bayesian uncertainty quantification and end-to-end differentiable bilevel calibration",
+    "one_sentence": "关注 pack 或车队级电池管理问题。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "高：与 BMS 核心任务直接相关，且来源或潜力较高，建议精读。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 100.25，推荐等级 A；期刊优先级第 8 位。"
+  },
+  {
+    "title": "Accurate Battery Health Estimation with Uncertainty Awareness",
+    "abstract": "Lithium-ion batteries are central to the electrification of transportation, making reliable State-of-Health (SOH) monitoring an economic and safety imperative for electric-vehicle Battery Management Systems (BMS). However, SOH estimation remains challenging due to limited validation on heterogeneous data, difficulty capturing both local patterns and long-term degradation dependencies, and the lack of reliable uncertainty estimates. We propose BEM-SOH, a bidirectional evidential Mamba network that combines multi-scale convolutions, a bidirectional Mamba encoder, attention pooling, and an evidential regression head to estimate SOH together with aleatoric and epistemic uncertainty. Post-hoc isotonic calibration improves the reliability of the resulting prediction intervals. On the MIT- Stanford dataset, BEM-SOH achieves 0.0917% MAE and an R-squared of 0.9986, while calibration reduces interval width by 77% at 0.9109 PICP. With 1.12M parameters and millisecond batched inference, BEM-SOH provides an accurate, efficient, and uncertainty-aware solution for cloud-side and BMS-gateway applications.",
+    "authors": [
+      "Amira Bellali",
+      "Mamadou Keita",
+      "Abdessamad AitElCadi",
+      "Mohamed Amine Boudia",
+      "Smail Niar",
+      "Hamza Ouarnoughi"
+    ],
+    "source": "arXiv",
+    "venue": "arXiv [cs.AI, eess.SP]",
+    "date": "2026-12-10",
+    "doi": "",
+    "url": "http://arxiv.org/abs/2612.17076v1",
+    "source_id": "",
+    "score": 123.0,
+    "level": "A",
+    "title_zh": "Accurate Battery Health Estimation with Uncertainty Awareness",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "高：与 BMS 核心任务直接相关，且来源或潜力较高，建议精读。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 123.0，推荐等级 A。"
+  },
+  {
+    "title": "Long short-term memory networks for lithium-ion battery state-of-health estimation: Feature engineering, physics-guided fusion, and BMS-oriented deployment",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Renewable and Sustainable Energy Reviews",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1364032126010956?dgcid=rss_sd_all",
+    "source_id": "rss:20:Renewable and Sustainable Energy Reviews",
+    "score": 80.0,
+    "level": "B",
+    "title_zh": "Long short-term memory networks for lithium-ion battery state-of-health estimation: Feature engineering, physics-guided fusion, and BMS-oriented deployment",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 80.0，推荐等级 B；期刊优先级第 17 位。"
+  },
+  {
+    "title": "Accelerated state of charge reference data generation through adaptive open-circuit voltage relaxation in lithium-ion batteries",
+    "abstract": "Open-circuit voltage (OCV)-based characterization is widely used to generate state-of-charge (SOC) ground-truth datasets and calibrate battery management algorithms. However, fixed relaxation durations increase testing time. This study investigates relaxation duration, voltage error, and SOC deviation in two nominally identical 113.5 Ah NMC811 lithium-ion cells, with Cell A tested at 0 °C, 10 °C, 25 °C, and 40 °C and Cell B used for cross-cell validation at 10 °C, 25 °C, and 40 °C. A stepwise C/2 discharge protocol with 7-hour rests established near-equilibrium OCV-SOC references. Required relaxation times varied non-monotonically with SOC and temperature. An adaptive framework was therefore developed to determine rest durations for specified voltage-error thresholds. Relative to the fixed 7-hour protocol, cumulative relaxation time decreased by 60.2%, 75.1%, and 89.3% for 1, 2, and 5 mV thresholds, respectively, while mean SOC deviations remained below 0.12%, 0.23%, and 0.61%. Cross-cell validation on a second nominally identical cell yielded relaxation-time savings of 74.2–83.5%, with 90.9–100% of evaluated SOC points meeting a 2 mV criterion. These results demonstrate substantial relaxation-time reductions and provide preliminary evidence that the derived schedule can transfer between nominally identical fresh cells.",
+    "authors": [
+      "Saeid Jorkesh",
+      "Amirhossein Akbari",
+      "Ryan Ahmed",
+      "Saeid R. Habibi"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-10",
+    "doi": "10.1016/j.est.2026.126294",
+    "url": "https://doi.org/10.1016/j.est.2026.126294",
+    "source_id": "",
+    "score": 97.0,
+    "level": "B",
+    "title_zh": "Accelerated state of charge reference data generation through adaptive open-circuit voltage relaxation in lithium-ion batteries",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 97.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Real-time prediction and reconstruction of battery temperature: A digital twin driven by reduced-order modeling and residual attention",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26058068?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 81.0,
+    "level": "B",
+    "title_zh": "Real-time prediction and reconstruction of battery temperature: A digital twin driven by reduced-order modeling and residual attention",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 81.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "From diagnostic measurements to onboard estimation: A deployment-oriented review of Lithium-ion battery state-of-health estimation",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26058172?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 77.0,
+    "level": "B",
+    "title_zh": "From diagnostic measurements to onboard estimation: A deployment-oriented review of Lithium-ion battery state-of-health estimation",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 77.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Experimental assessment of gravity- and capillary-driven cylindrical heat pipes for thermal management of Li-ion batteries",
+    "abstract": "This study experimentally investigates the thermal performance of a capillary-driven heat pipe (CDHP) and a gravity-driven heat pipe (GDHP) developed for cylindrical Li-ion battery thermal management. Experiments were conducted at seven fluid volumes ranging from 5 to 35 mL and heat inputs from 10 to 90 W. The thermal performance was evaluated using axial temperature distributions, thermal resistance, effectiveness, maximum source temperature, source-temperature non-uniformity, and the source-to-vapor and vapor-to-sink temperature differences, and the roles of gravity and capillarity were interpreted using Bond numbers and a capillary-to-gravity pressure-scale ratio. The results showed that thermal resistance decreased and effectiveness increased with increasing heat input for both heat pipes. Under most operating conditions, the CDHP exhibited lower thermal resistance and higher effectiveness than the GDHP. The optimum fluid volume was found to depend strongly on the applied heat input. While higher fluid volumes provided superior performance at low heat inputs, lower fluid volumes became more favorable as the heat input increased. The CDHP also limited the source-temperature difference to below 12 °C under all operating conditions, compared with up to 27 °C for the GDHP. Analysis of the temperature differences revealed that the performance differences between the two heat pipes were primarily associated with the source-to-vapor temperature difference. The improved performance of the CDHP was attributed to the capillary-assisted liquid return provided by the groove structures, which reduced the temperature driving force required for evaporation. An order-of-magnitude scaling analysis indicated that gravity governs the bulk liquid return, whereas surface tension dominates locally at the groove scale. The findings demonstrate that capillary-driven cylindrical heat pipes represent a promising passive cooling solution for Li-ion battery thermal management applications.",
+    "authors": [
+      "Vahit Çorumlu",
+      "Tolga Tutar",
+      "Deniz Akis",
+      "Barbaros Çetin"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-10",
+    "doi": "10.1016/j.est.2026.126223",
+    "url": "https://doi.org/10.1016/j.est.2026.126223",
+    "source_id": "",
+    "score": 65.0,
+    "level": "B",
+    "title_zh": "Experimental assessment of gravity- and capillary-driven cylindrical heat pipes for thermal management of Li-ion batteries",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 65.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Real-time prediction and reconstruction of battery temperature: A digital twin driven by reduced-order modeling and residual attention",
+    "abstract": "",
+    "authors": [
+      "Hang Yu",
+      "Tianyi Zhang",
+      "Boxi Chen",
+      "Zhengyan Li",
+      "Yulong Yu",
+      "Lei Chen",
+      "Wen‐Quan Tao"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-10",
+    "doi": "10.1016/j.est.2026.126142",
+    "url": "https://doi.org/10.1016/j.est.2026.126142",
+    "source_id": "",
+    "score": 63.0,
+    "level": "B",
+    "title_zh": "Real-time prediction and reconstruction of battery temperature: A digital twin driven by reduced-order modeling and residual attention",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 63.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "From diagnostic measurements to onboard estimation: A deployment-oriented review of Lithium-ion battery state-of-health estimation",
+    "abstract": "",
+    "authors": [
+      "Onur Kadem",
+      "Ahmet Metin"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-11",
+    "doi": "10.1016/j.est.2026.126153",
+    "url": "https://doi.org/10.1016/j.est.2026.126153",
+    "source_id": "",
+    "score": 59.0,
+    "level": "B",
+    "title_zh": "From diagnostic measurements to onboard estimation: A deployment-oriented review of Lithium-ion battery state-of-health estimation",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 59.0，推荐等级 B；期刊优先级第 21 位。"
+  }
+]
