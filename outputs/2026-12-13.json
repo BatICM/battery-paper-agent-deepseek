@@ -1,0 +1,326 @@
+[
+  {
+    "title": "CommunicationAware-MEC: An Energy-Harvesting-Aware Framework for IoT Service Coordination in Edge Computing Systems",
+    "abstract": "This paper presents CommunicationAware-MEC, a mobile edge computing (MEC) framework that combines Internet of Things (IoT) service requests with reported harvested power, battery energy, and supplementary power to determine whether individual requests are energy-feasible. The framework provides an application-layer transaction workflow for energy-aware appliance coordination. The MEC node evaluates each request using the latest usable energy state and returns the corresponding feasibility decision. The Socket.IO implementation uses explicit acknowledgments, stable request identifiers, bounded retransmissions, duplicate detection, and cached-decision replay. Controlled tests showed that changes in reported battery energy or harvested power could change the feasibility decision for identical service requirements. The framework was evaluated using three physical Raspberry Pi clients and up to 200 emulated clients. In the physical deployment, all 15 transactions (five per Raspberry Pi client) completed without application-level retransmission. In the emulation, all 1000 transactions across five synchronized burst runs, each with 200 clients, also completed without application-level retransmission. In the matched 200-client Socket.IO experiment, the mean service-response times were 191.575 ms for CommunicationAware-MEC and 188.429 ms for the basic Socket.IO baseline. Sustained-load tests further evaluated repeated requests from 200 clients at scheduled send intervals of 1 s and 2 s; all initiated transactions completed. Controlled reliability tests demonstrated completion without an acknowledgment, suppression of repeated feasibility evaluation for a duplicate request, and recovery from a withheld initial response through retransmission and cached-decision replay. The results show that, under the tested conditions, the framework can assess appliance service requests using the reported energy state and reliably deliver the corresponding feasibility decisions.",
+    "authors": [
+      "Rana Riad K. Al-Taie",
+      "Xavier Hesselbach",
+      "Haythem Bany Salameh"
+    ],
+    "source": "OpenAlex",
+    "venue": "Electronics",
+    "date": "2026-12-11",
+    "doi": "10.3390/electronics15245819",
+    "url": "https://doi.org/10.3390/electronics15245819",
+    "source_id": "",
+    "score": 73.5,
+    "level": "A",
+    "title_zh": "CommunicationAware-MEC: An Energy-Harvesting-Aware Framework for IoT Service Coordination in Edge Computing Systems",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "高：与 BMS 核心任务直接相关，且来源或潜力较高，建议精读。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 73.5，推荐等级 A；期刊优先级第 11 位。"
+  },
+  {
+    "title": "Long short-term memory networks for lithium-ion battery state-of-health estimation: Feature engineering, physics-guided fusion, and BMS-oriented deployment",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Renewable and Sustainable Energy Reviews",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1364032126010956?dgcid=rss_sd_all",
+    "source_id": "rss:20:Renewable and Sustainable Energy Reviews",
+    "score": 80.0,
+    "level": "B",
+    "title_zh": "Long short-term memory networks for lithium-ion battery state-of-health estimation: Feature engineering, physics-guided fusion, and BMS-oriented deployment",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 80.0，推荐等级 B；期刊优先级第 17 位。"
+  },
+  {
+    "title": "Real-time prediction and reconstruction of battery temperature: A digital twin driven by reduced-order modeling and residual attention",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26058068?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 81.0,
+    "level": "B",
+    "title_zh": "Real-time prediction and reconstruction of battery temperature: A digital twin driven by reduced-order modeling and residual attention",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 81.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "From diagnostic measurements to onboard estimation: A deployment-oriented review of Lithium-ion battery state-of-health estimation",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26058172?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 77.0,
+    "level": "B",
+    "title_zh": "From diagnostic measurements to onboard estimation: A deployment-oriented review of Lithium-ion battery state-of-health estimation",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 77.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Generalizable battery health prognostics under distribution shifts",
+    "abstract": "",
+    "authors": [
+      "Jing Wang",
+      "Shiwei Guo",
+      "Tan Yang",
+      "Qixing Zhang"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-12",
+    "doi": "10.1016/j.est.2026.126136",
+    "url": "https://doi.org/10.1016/j.est.2026.126136",
+    "source_id": "",
+    "score": 71.0,
+    "level": "B",
+    "title_zh": "Generalizable battery health prognostics under distribution shifts",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 71.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "From diagnostic measurements to onboard estimation: A deployment-oriented review of Lithium-ion battery state-of-health estimation",
+    "abstract": "",
+    "authors": [
+      "Onur Kadem",
+      "Ahmet Metin"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-11",
+    "doi": "10.1016/j.est.2026.126153",
+    "url": "https://doi.org/10.1016/j.est.2026.126153",
+    "source_id": "",
+    "score": 59.0,
+    "level": "B",
+    "title_zh": "From diagnostic measurements to onboard estimation: A deployment-oriented review of Lithium-ion battery state-of-health estimation",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 59.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "IoT-Based Predictive Maintenance and Real-Time Health Monitoring System for Electric Vehicles Using ESP32: A Review",
+    "abstract": "Electric vehicles (EVs) replace the oil-based service routine of combustion vehicles with a different set of weak points: the lithium-ion battery pack, the traction motor and the power electronic converter. Faults in these parts develop slowly and are often invisible to the driver until range drops, the vehicle derates, or in the worst case the pack goes into thermal runaway. Predictive maintenance (PdM) uses measured data to estimate the health of a component and its remaining useful life (RUL), so that service is planned before failure. This paper reviews the literature on Internet of Things (IoT) based PdM and real-time health monitoring for EVs, with a focus on systems that can be built around the low-cost ESP32 microcontroller. We cover EV failure modes and their measurable indicators, battery state of charge (SOC), state of health (SOH) and RUL estimation, condition monitoring of motors and inverters, sensing hardware, communication protocols such as MQTT, BLE and LoRa, edge and cloud computing, TinyML, machine learning and deep learning models, public datasets, and security and safety standards. Representative works are compared in tabular form. Based on this review we propose a five-layer reference architecture and firmware flow for an ESP32-based monitoring node, and we list the open problems, including ADC accuracy, lack of labelled field data, on-device model size, explainability and cybersecurity, that remain before such low-cost systems can be trusted in service.",
+    "authors": [
+      "Priyanka Vyankatesh Aken"
+    ],
+    "source": "OpenAlex",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "date": "2026-12-12",
+    "doi": "10.5281/zenodo.25099255",
+    "url": "https://doi.org/10.5281/zenodo.25099255",
+    "source_id": "",
+    "score": 208.0,
+    "level": "B",
+    "title_zh": "IoT-Based Predictive Maintenance and Real-Time Health Monitoring System for Electric Vehicles Using ESP32: A Review",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 208.0，推荐等级 B。"
+  },
+  {
+    "title": "Performance Assessment of AI-Based Methods For Accurate Estimation of Battery SOC, SOH, and RUL in Electric Vehicles",
+    "abstract": "Purpose: This research aims to develop an Artificial Intelligence (AI)-enabled Battery Management System for intelligent battery condition monitoring and fault diagnosis. The objectives include developing an AI-based framework to detect battery energy loss, experimentally investigating SOC and SOH estimation with and without AI integration, and evaluating the feasibility and effectiveness of the proposed intelligent BMS under real operating conditions. Design/Methodology/Approach: The proposed methodology combines experimental battery testing with AI-based predictive modelling. Real-time battery parameters, including voltage, current, temperature, internal resistance, and charging–discharging cycles, are collected using a dedicated battery test bench integrated with sensors, a programmable BMS, and a data acquisition system. The collected data are pre-processed and used to train AI models for accurate SOC and SOH prediction and battery fault identification. Experimental results demonstrate that the AI-enabled BMS significantly improves SOC and SOH estimation accuracy compared to conventional BMS approaches while enabling early detection of battery degradation and energy loss. The intelligent system enhances battery reliability, charging efficiency, energy utilisation, and operational safety under varying load and environmental conditions. Research Limitation: The analysis relies on macro-level data and does not examine enterprise-level differences. Future research should incorporate firm-level indicators and institutional factors. Findings: The major contribution of this work is the development and experimental validation of an adaptive AI-integrated Battery Management System capable of real-time battery health prediction, intelligent fault diagnosis, and improved energy management. The proposed framework offers a practical solution for next-generation electric vehicles by extending battery life, reducing maintenance requirements, and supporting reliable and sustainable EV operation. Practical Implication: The results support evidence-based workforce development and energy-efficient technologies. and energy-efficient technologies. Social Implication: Innovation strengthens energy-efficient BMS models with appropriate utilisation of battery energy. Utilisation of battery energy-efficient BMS models with appropriate utilisation of battery energy. Originality/Value: The novelty of this research lies in the development of an Artificial Intelligence-embedded intelligent Battery Management System capable of simultaneously estimating battery State of Charge (SOC), State of Health (SOH), battery degradation, and energy loss using experimentally acquired real-time battery data.",
+    "authors": [
+      "M. S. Chavhan",
+      "R. J. Patil"
+    ],
+    "source": "OpenAlex+Crossref",
+    "venue": "African Journal Of Applied Research",
+    "date": "2026-12-11",
+    "doi": "10.26437/zweab867",
+    "url": "https://doi.org/10.26437/zweab867",
+    "source_id": "",
+    "score": 190.0,
+    "level": "B",
+    "title_zh": "Performance Assessment of AI-Based Methods For Accurate Estimation of Battery SOC, SOH, and RUL in Electric Vehicles",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 190.0，推荐等级 B。"
+  },
+  {
+    "title": "A Causal-Generative Electro-Thermal Battery Digital Twin for Minimum-Degradation EV Fleet Management",
+    "abstract": "The participation in vehicle-to-grid (V2G) systems may contribute to an increased rate of aging of electric-vehicle batteries because they may be subjected to repetitive bidirectional cycling, thermal fluctuations, high state-of-charge dwell times, and high charge/discharge rates. This paper introduces CauGen-LifeTwinV2G, a new type of causal generative electro-thermal battery digital twin that is specifically designed to reduce one objective: the rate at which the capacity of the battery fades due to aging process. CauGen-LifeTwinV2G is based on five main components: a Causal Electro-Thermal Latent Degradation Twin; an Intervention-Conditioned Lifetime Diffusion; a Pathwise Causal Aging Factorization; a Risk-Calibrated Minimum Fade Trajectory Optimization; and a Shadow-Counterfactual Fleet Validation In process. Experiments were conducted using NASA, CALCE, and Oxford aging datasets combined with regulatory style bidirectional power trajectories using cell disjoint validation. The developed model achieved a Mean Absolute Error (MAE) of 0.38 % State of Health (SOH), a Mean Average Percentage Error (MAPE) of 2.9% lifetime fade, 95.2% uncertainty coverage, and a capacity fade rate of 0.029%/SOH/EFC. In addition, this model demonstrated 85.5% capacity retention after 500 Equivalent Full Cycles (EFC), outperforming degradation aware V2G baseline models while satisfying all relevant constraints including SOC, temperature, charger power and mobility. These results represent the first demonstration of a causal control paradigm for degradation alone within commercial EV fleets. Additionally, counterfactual attribution was also used to identify specific aging pathways associated with thermal effects, high SOC, DOD, C-rate and frequency of reversals.",
+    "authors": [
+      "Shilpa Dnyaneshwar Ghode",
+      "Sushma GhodeZade"
+    ],
+    "source": "OpenAlex+Crossref",
+    "venue": "International Journal of Science and Research (IJSR)",
+    "date": "2026-12-11",
+    "doi": "10.21275/sr261208105828",
+    "url": "https://doi.org/10.21275/sr261208105828",
+    "source_id": "",
+    "score": 138.0,
+    "level": "B",
+    "title_zh": "A Causal-Generative Electro-Thermal Battery Digital Twin for Minimum-Degradation EV Fleet Management",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 138.0，推荐等级 B。"
+  },
+  {
+    "title": "Toward battery intelligence: a multi-output benchmark of seven machine learning architectures and a shared-trunk multi-task network for retired lithium-ion cells under constant load discharge",
+    "abstract": "Introduction Reliable state estimation remains a major challenge for secondary-life energy storage systems built from retired lithium-ion cells with unknown ageing histories. Existing physics-based and physics-informed methods often require cell-specific electrochemical parameters and prior knowledge that may not be available for aged cells with different degradation histories. This study evaluates machine learning methods for estimating battery health and discharge characteristics using early-stage discharge measurements. Methods Seven machine learning architectures, including Random Forest, Gradient Boosting, Extra Trees, Ridge Regression, Support Vector Regression, Multi-Layer Perceptron, and a Ridge-stacked ensemble, were benchmarked alongside a shared-trunk multi-task neural network. The models predict state of health (SoH), remaining discharge time (RDT), peak temperature (Tmax), and applied load resistance using 120 constant-load discharges from six retired 18650 cells (SoH 22–85%, 1.0–3.0 Ω). A feature audit examined 73 original full-discharge descriptors for target-derived and future-derived information. Leave-one-cell-out (LOCO) validation was used as the primary evaluation protocol, with models trained using 54 causal features extracted from the first 300 s of discharge. Results The feature audit identified target-derived and future-derived information in the original descriptors, while row-level random splitting also introduced cell-identity leakage. Using identical features, random-split R 2 values of 0.88-0.98 decreased to 0.65–0.83 under LOCO validation. Using only the first 300 s of discharge (112 discharges longer than 300 s), the best LOCO models achieved R 2 = 0.933 (MAE 0.050, equivalent to 5.0 SoH percentage points) for SoH, 0.946 (MAE 236 s; weighted absolute percentage error 10.3%) for RDT, and 0.876 (MAE 1.1 °C) for Tmax. The corresponding cell-level bootstrap 95% confidence intervals for R 2 were [0.61, 0.98], [0.90, 0.97], and [0.72, 0.91], respectively. Differences between architectures were not statistically significant for SoH and Tmax (Friedman p = 0.33 and 0.49). The shared multi-task network also did not significantly outperform single-task networks (Wilcoxon p = 0.44). RDT errors were heteroscedastic (Breusch-Pagan p &lt; 0.001), and nested leave-one-cell-out conformal intervals covered 94% of RDT outcomes at a nominal 90% level, although the intervals remained wide. Discussion and conclusion The results demonstrate the feasibility of early-window estimation of battery health and discharge characteristics using the first 300 s of discharge data from retired lithium-ion cells. However, the findings are based on six cells of one chemistry tested at a single ambient temperature and represent offline regression results. Further validation is required before applying these models to real-time battery management systems.",
+    "authors": [
+      "N. Subramanian",
+      "Albert Alexander Stonier"
+    ],
+    "source": "OpenAlex+Crossref",
+    "venue": "Frontiers in Artificial Intelligence",
+    "date": "2026-12-11",
+    "doi": "10.3389/frai.2026.1963531",
+    "url": "https://doi.org/10.3389/frai.2026.1963531",
+    "source_id": "",
+    "score": 130.0,
+    "level": "B",
+    "title_zh": "Toward battery intelligence: a multi-output benchmark of seven machine learning architectures and a shared-trunk multi-task network for retired lithium-ion cells under constant load discharge",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 130.0，推荐等级 B。"
+  },
+  {
+    "title": "An Explainable Cross‐Domain Diagnostics Framework for Onboard Railway Predictive Maintenance and False‐Positive Elimination",
+    "abstract": "ABSTRACT Continuous on‐board condition monitoring of railway vehicles is critical for transitioning from reactive to predictive maintenance. However, the fleet‐wide deployment of these systems is hindered by high costs and the opacity of machine learning models, which often require Global Positioning System (GPS) alignment and struggle to explain the root causes of anomalies. To address these limitations, we propose a low‐cost, transparent, and physics‐based cross‐domain diagnostics framework utilizing a single bogie‐mounted MEMS (micro‐electro‐mechanical systems) accelerometer. Unlike data‐driven methods, the proposed system introduces a Global Positioning System (GPS)‐independent “virtual motion estimator” to autonomously categorize vehicle kinematics and employs an adaptive thresholding strategy to dynamically normalize for varying track conditions. The core of the architecture lies in a deterministic cross‐domain validation logic, which correlates time‐domain statistical suspicions with frequency‐domain harmonic confirmations. Evaluated through a 7‐day field measurement campaign on the in‐service İzmir Metro network, the framework achieved a 63.4% cross‐domain consistency rate, effectively eliminating false‐positive alarms triggered by transient track artifacts such as switch crossings. Furthermore, the system successfully isolated early‐stage inner race bearing faults in 22.2% of the dynamic measurements prior to macroscopic mechanical degradation. The results demonstrate that integrating cost‐effective hardware with explainable, rule‐based signal processing yields a highly reliable, scalable decision‐support tool for nondestructive evaluation and fault diagnosis of railway systems. Ultimately, this framework establishes robust incipient fault detection as a fundamental step towards predictive maintenance and remaining useful life estimation in operational railway fleets.",
+    "authors": [
+      "Özgür Tamer",
+      "Alihan Tap"
+    ],
+    "source": "Crossref",
+    "venue": "Journal of Nondestructive Evaluation, Diagnostics and Prognostics of Engineering Systems",
+    "date": "2026-12-11",
+    "doi": "10.1002/jned.70013",
+    "url": "https://doi.org/10.1002/jned.70013",
+    "source_id": "",
+    "score": 122.0,
+    "level": "B",
+    "title_zh": "An Explainable Cross‐Domain Diagnostics Framework for Onboard Railway Predictive Maintenance and False‐Positive Elimination",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 122.0，推荐等级 B。"
+  },
+  {
+    "title": "A novel AI-driven hybrid thermal management model for electric vehicle integrated smart grids",
+    "abstract": "Electric vehicles (EVs) are rapidly becoming central to modern power systems, yet their integration with smart grids remains constrained by a persistent bottleneck: battery thermal management. Existing battery thermal controllers are largely reactive, acting only after temperatures have approached critical levels, which is poorly suited to the dynamic demands of bidirectional charging and vehicle-to-grid (V2G) operation. To address this gap, this study proposes ThermoEV-Grid, a predictive thermal management framework that combines a hybrid convolutional neural network–long short-term memory (CNN-LSTM) predictor with a distributed edge–cloud architecture to forecast battery temperatures and schedule thermal actions before violations occur. The framework was trained and evaluated on 3.2 million time-series measurements from 45 lithium-ion battery packs operated at charge rates of 0.5C–4 C, ambient temperatures of −30 °C to 60 °C and realistic V2G cycling profiles. ThermoEV-Grid achieved a five-minute-ahead temperature prediction mean absolute error (MAE) of 0.68 °C, 28.4% lower than that of the best baseline, reduced the maximum surface temperature gradient by 54.2% (from 0.72 to 0.33 °C/mm) and lowered the cooling power ratio by 25.4% relative to conventional rule-based control. On the grid side, the Grid Responsiveness Index increased from 0.60 to 0.86 while battery temperatures remained within safe operating limits. Fleet-scale tests with 500 simulated vehicles maintained coordination accuracy above 92% with response times below 65 ms, and accelerated-ageing experiments project a 15.5% extension in battery cycle life. Condition-level paired statistical tests confirmed that the improvements were consistent across all operating scenarios. Unlike existing approaches that treat thermal management and grid integration as separate problems, ThermoEV-Grid co-optimizes both within a single predictive control framework.",
+    "authors": [
+      "Muhammad Aurangzeb",
+      "Junchen Li",
+      "Xiong Shusheng",
+      "Sheeraz Iqbal",
+      "Md Shafiullah",
+      "Hasan Saeed Qazi",
+      "Ahmed Mohmed Dafalla",
+      "Shahzad Anwar",
+      "Izaz Ur Rahman"
+    ],
+    "source": "OpenAlex",
+    "venue": "Energy Reports",
+    "date": "2026-12-12",
+    "doi": "10.1016/j.egyr.2026.109941",
+    "url": "https://doi.org/10.1016/j.egyr.2026.109941",
+    "source_id": "",
+    "score": 98.0,
+    "level": "B",
+    "title_zh": "A novel AI-driven hybrid thermal management model for electric vehicle integrated smart grids",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 98.0，推荐等级 B。"
+  }
+]
