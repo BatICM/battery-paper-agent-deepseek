@@ -1,0 +1,293 @@
+[
+  {
+    "title": "Long short-term memory networks for lithium-ion battery state-of-health estimation: Feature engineering, physics-guided fusion, and BMS-oriented deployment",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Renewable and Sustainable Energy Reviews",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1364032126010956?dgcid=rss_sd_all",
+    "source_id": "rss:20:Renewable and Sustainable Energy Reviews",
+    "score": 80.0,
+    "level": "A",
+    "title_zh": "面向锂离子电池SOH估计的LSTM网络：特征工程、物理引导融合与面向BMS的部署",
+    "one_sentence": "系统综述LSTM用于SOH估计的特征工程、物理引导融合建模与面向BMS的工程化部署路径。",
+    "problem": "LSTM类SOH估计方法在特征构造、物理可解释性与车载BMS算力/存储约束之间缺乏统一的梳理与落地指引。",
+    "contributions": [
+      "梳理SOH估计中电压/容量/IC-DV等特征工程的构建与筛选流程",
+      "归纳physics-guided fusion的混合建模范式（物理模型/等效电路与数据驱动耦合方式）",
+      "给出面向BMS嵌入式部署的模型压缩、推理开销与在线实施挑战清单"
+    ],
+    "bms_relevance": "直接相关：SOH估计是BMS核心功能，且论文明确以BMS在线部署为落点，覆盖特征工程到工程实现的完整链条。",
+    "insight_for_group": "可作为课题组SOH/RUL方向的综述基线：直接复用其物理引导融合分类学设计field data下的混合模型；部署视角可支撑我们评估cloud-edge分工与嵌入式推理成本，并迁移到pack-level一致性分析中的逐cell SOH估计。",
+    "reason": "A级。来源 Renewable and Sustainable Energy Reviews 位于优先列表第17位，是能源领域顶级综述期刊；主题同时覆盖SOH、physics-guided learning与BMS部署三大关注点，与课题组方向高度重合，属于必须读的综述性参考。"
+  },
+  {
+    "title": "Generalizable battery health prognostics under distribution shifts",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26058007?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 89.0,
+    "level": "B",
+    "title_zh": "分布偏移条件下的可泛化电池健康预后",
+    "one_sentence": "研究训练/部署数据分布不一致时电池健康预后模型的泛化问题。",
+    "problem": "真实车队与不同电芯、工况下存在分布偏移，导致基于单一数据集训练的SOH/RUL模型跨域性能显著退化。",
+    "contributions": [
+      "形式化电池健康预后的分布偏移场景（跨电芯、跨工况、跨使用模式）",
+      "提出面向分布偏移的预后建模/域适应策略以提升跨域泛化",
+      "在跨条件数据上验证泛化性能优于常规单域训练基线"
+    ],
+    "bms_relevance": "直接相关：健康预后（SOH/RUL）是BMS核心任务，泛化能力是field/fleet数据落地的主要瓶颈。",
+    "insight_for_group": "与课题组field data和RUL方向高度契合：可借鉴其分布偏移划分方式，在我们自有车队数据上构建跨车辆/跨工况验证协议，避免实验室数据训练的模型在实际部署中失效。",
+    "reason": "B级。来源 Journal of Energy Storage 位于优先列表第10位，相关性很强但期刊层级与证据强度中等；RSS与OpenAlex两条记录为同一论文，已合并为一条，建议浏览全文确认验证数据规模与实车覆盖度。"
+  },
+  {
+    "title": "Human-in-the-loop large language model mining of battery thermal runaway literature: Structured database, safety patterns, and trigger-temperature prediction",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26059505?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 79.0,
+    "level": "B",
+    "title_zh": "人在回路的大语言模型热失控文献挖掘：结构化数据库、安全模式与触发温度预测",
+    "one_sentence": "用人在回路的LLM从热失控文献中抽取结构化数据，归纳安全模式并实现触发温度预测。",
+    "problem": "热失控文献数据分散、格式异构，难以支撑系统级安全预警建模与触发温度定量预测。",
+    "contributions": [
+      "构建人在回路LLM抽取流程，生成可机读的热失控结构化数据库",
+      "归纳容量、SOC、化学体系、加热方式等维度的安全模式与触发规律",
+      "基于结构化数据库训练触发温度预测模型并评估预测能力"
+    ],
+    "bms_relevance": "相关：服务于热失控早期预警与安全运维，属于安全预警知识底座与触发阈值建模，不涉及材料制备。",
+    "insight_for_group": "对课题组安全预警方向有方法学启发：可复用其人机协同抽取范式建设自有热失控/故障案例库，为预警模型提供先验分布；注意其结论依赖文献数据质量与LLM抽取一致性，不宜直接作为阈值使用。",
+    "reason": "B级。来源 Journal of Energy Storage（优先列表第10位）；主题与安全预警直接相关且方法新颖，但数据来自文献抽取而非实车/实验原始数据，证据强度有限，建议浏览并评估其数据库可用性。"
+  },
+  {
+    "title": "From diagnostic measurements to onboard estimation: A deployment-oriented review of Lithium-ion battery state-of-health estimation",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26058172?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 77.0,
+    "level": "B",
+    "title_zh": "从诊断测量到车载估计：面向部署的锂离子电池SOH估计综述",
+    "one_sentence": "从部署视角综述如何把实验室诊断测量转化为车载在线SOH估计能力。",
+    "problem": "大量高精度SOH诊断方法依赖实验室级测量（长静置、完整充放电、EIS等），难以在车载受限条件下实现。",
+    "contributions": [
+      "构建从诊断级测量到车载可获取信号的映射与取舍框架",
+      "对比不同SOH估计路线在数据需求、算力与标定成本上的部署代价",
+      "总结车载SOH估计的工程瓶颈与验证缺口"
+    ],
+    "bms_relevance": "直接相关：聚焦BMS在线SOH估计的工程可实施性，是状态估计落地的核心议题。",
+    "insight_for_group": "与课题组“field data + 在线估计”方向互补：可用于梳理我们在实车数据上可用的信号子集（短时充电片段、静置片段），并据此选择可部署的SOH建模路线；与其第1篇RSER综述配合阅读效果更好。",
+    "reason": "B级。来源 Journal of Energy Storage（优先列表第10位），主题相关性强但为综述、无新增实验证据，创新性一般，建议浏览并与A级RSER综述交叉比对。"
+  },
+  {
+    "title": "Generalizable battery health prognostics under distribution shifts",
+    "abstract": "",
+    "authors": [
+      "Jing Wang",
+      "Shiwei Guo",
+      "Tan Yang",
+      "Qixing Zhang"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-12",
+    "doi": "10.1016/j.est.2026.126136",
+    "url": "https://doi.org/10.1016/j.est.2026.126136",
+    "source_id": "",
+    "score": 71.0,
+    "level": "B",
+    "title_zh": "分布偏移条件下的可泛化电池健康预后",
+    "one_sentence": "研究训练/部署数据分布不一致时电池健康预后模型的泛化问题。",
+    "problem": "真实车队与不同电芯、工况下存在分布偏移，导致基于单一数据集训练的SOH/RUL模型跨域性能显著退化。",
+    "contributions": [
+      "形式化电池健康预后的分布偏移场景（跨电芯、跨工况、跨使用模式）",
+      "提出面向分布偏移的预后建模/域适应策略以提升跨域泛化",
+      "在跨条件数据上验证泛化性能优于常规单域训练基线"
+    ],
+    "bms_relevance": "直接相关：健康预后（SOH/RUL）是BMS核心任务，泛化能力是field/fleet数据落地的主要瓶颈。",
+    "insight_for_group": "与课题组field data和RUL方向高度契合：可借鉴其分布偏移划分方式，在我们自有车队数据上构建跨车辆/跨工况验证协议，避免实验室数据训练的模型在实际部署中失效。",
+    "reason": "B级。来源 Journal of Energy Storage 位于优先列表第10位，相关性很强但期刊层级与证据强度中等；RSS与OpenAlex两条记录为同一论文，已合并为一条，建议浏览全文确认验证数据规模与实车覆盖度。"
+  },
+  {
+    "title": "Order-driven dynamic energy management and operation optimization of battery swapping stations",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26059918?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 69.0,
+    "level": "C",
+    "title_zh": "面向订单驱动的换电站动态能量管理与运行优化",
+    "one_sentence": "以换电订单为驱动，优化换电站的动态能量管理与运行调度。",
+    "problem": "换电站内电池充电调度与订单需求波动耦合，如何在满足换电可用性的同时优化能量成本。",
+    "contributions": [
+      "建立订单驱动的换电站动态能量管理模型",
+      "提出兼顾换电需求与充电成本的运行优化策略",
+      "通过算例评估调度策略对站级运行经济性的改善"
+    ],
+    "bms_relevance": "边缘相关：属于站级/系统级运营调度，未涉及SOC/SOH估计、故障诊断或pack级安全预警，仅与电池资产运维间接相关。",
+    "insight_for_group": "可作为pack/站级系统优化的应用场景参考（换电站电池资产调度），但对课题组SOH/RUL与不一致性核心方向贡献有限，暂列备选。",
+    "reason": "C级。来源 Journal of Energy Storage（优先列表第10位），但研究落点是站级能量调度而非电池状态估计与安全管理，按边缘相关处理；RSS与OpenAlex两条为同一论文，已合并。"
+  },
+  {
+    "title": "Order-driven dynamic energy management and operation optimization of battery swapping stations",
+    "abstract": "",
+    "authors": [
+      "Cheng Yongwei",
+      "Zhou Li",
+      "Li Shuliang"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-13",
+    "doi": "10.1016/j.est.2026.126327",
+    "url": "https://doi.org/10.1016/j.est.2026.126327",
+    "source_id": "",
+    "score": 51.0,
+    "level": "C",
+    "title_zh": "面向订单驱动的换电站动态能量管理与运行优化",
+    "one_sentence": "以换电订单为驱动，优化换电站的动态能量管理与运行调度。",
+    "problem": "换电站内电池充电调度与订单需求波动耦合，如何在满足换电可用性的同时优化能量成本。",
+    "contributions": [
+      "建立订单驱动的换电站动态能量管理模型",
+      "提出兼顾换电需求与充电成本的运行优化策略",
+      "通过算例评估调度策略对站级运行经济性的改善"
+    ],
+    "bms_relevance": "边缘相关：属于站级/系统级运营调度，未涉及SOC/SOH估计、故障诊断或pack级安全预警，仅与电池资产运维间接相关。",
+    "insight_for_group": "可作为pack/站级系统优化的应用场景参考（换电站电池资产调度），但对课题组SOH/RUL与不一致性核心方向贡献有限，暂列备选。",
+    "reason": "C级。来源 Journal of Energy Storage（优先列表第10位），但研究落点是站级能量调度而非电池状态估计与安全管理，按边缘相关处理；RSS与OpenAlex两条为同一论文，已合并。"
+  },
+  {
+    "title": "IoT-Based Predictive Maintenance and Real-Time Health Monitoring System for Electric Vehicles Using ESP32: A Review",
+    "abstract": "Electric vehicles (EVs) replace the oil-based service routine of combustion vehicles with a different set of weak points: the lithium-ion battery pack, the traction motor and the power electronic converter. Faults in these parts develop slowly and are often invisible to the driver until range drops, the vehicle derates, or in the worst case the pack goes into thermal runaway. Predictive maintenance (PdM) uses measured data to estimate the health of a component and its remaining useful life (RUL), so that service is planned before failure. This paper reviews the literature on Internet of Things (IoT) based PdM and real-time health monitoring for EVs, with a focus on systems that can be built around the low-cost ESP32 microcontroller. We cover EV failure modes and their measurable indicators, battery state of charge (SOC), state of health (SOH) and RUL estimation, condition monitoring of motors and inverters, sensing hardware, communication protocols such as MQTT, BLE and LoRa, edge and cloud computing, TinyML, machine learning and deep learning models, public datasets, and security and safety standards. Representative works are compared in tabular form. Based on this review we propose a five-layer reference architecture and firmware flow for an ESP32-based monitoring node, and we list the open problems, including ADC accuracy, lack of labelled field data, on-device model size, explainability and cybersecurity, that remain before such low-cost systems can be trusted in service.",
+    "authors": [
+      "Priyanka Vyankatesh Aken"
+    ],
+    "source": "OpenAlex",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "date": "2026-12-12",
+    "doi": "10.5281/zenodo.25099255",
+    "url": "https://doi.org/10.5281/zenodo.25099255",
+    "source_id": "",
+    "score": 208.0,
+    "level": "C",
+    "title_zh": "基于ESP32的电动汽车物联网预测性维护与实时健康监测系统综述",
+    "one_sentence": "综述低成本ESP32节点的EV IoT预测性维护与电池/电机健康监测方案，并提出五层参考架构。",
+    "problem": "如何用低成本微控制器与边缘-云架构实现EV关键部件（电池组、电机、变流器）的实时健康监测与预测性维护。",
+    "contributions": [
+      "梳理EV失效模式与可测指标，覆盖SOC/SOH/RUL估计与电机、逆变器状态监测",
+      "提出ESP32监测节点的五层参考架构与固件流程，覆盖MQTT/BLE/LoRa通信与TinyML",
+      "列出ADC精度、缺乏标注现场数据、端侧模型体积、可解释性与网络安全等开放问题"
+    ],
+    "bms_relevance": "相关但偏工程综述：涉及BMS边缘-云监测架构与SOH/RUL估计，但无新方法或数据贡献。",
+    "insight_for_group": "对cloud/edge BMS的低成本硬件选型与通信链路设计有参考价值，其“缺乏标注现场数据”等开放问题可作为课题组field data采集方案的佐证；方法层面创新不足。",
+    "reason": "C级。来源为 Zenodo 预印本，非同行评议期刊、非优先列表来源，且为综述性质、缺实验与数据支撑，证据强度弱，仅作为低成本监测架构备选。"
+  },
+  {
+    "title": "A novel AI-driven hybrid thermal management model for electric vehicle integrated smart grids",
+    "abstract": "Electric vehicles (EVs) are rapidly becoming central to modern power systems, yet their integration with smart grids remains constrained by a persistent bottleneck: battery thermal management. Existing battery thermal controllers are largely reactive, acting only after temperatures have approached critical levels, which is poorly suited to the dynamic demands of bidirectional charging and vehicle-to-grid (V2G) operation. To address this gap, this study proposes ThermoEV-Grid, a predictive thermal management framework that combines a hybrid convolutional neural network–long short-term memory (CNN-LSTM) predictor with a distributed edge–cloud architecture to forecast battery temperatures and schedule thermal actions before violations occur. The framework was trained and evaluated on 3.2 million time-series measurements from 45 lithium-ion battery packs operated at charge rates of 0.5C–4 C, ambient temperatures of −30 °C to 60 °C and realistic V2G cycling profiles. ThermoEV-Grid achieved a five-minute-ahead temperature prediction mean absolute error (MAE) of 0.68 °C, 28.4% lower than that of the best baseline, reduced the maximum surface temperature gradient by 54.2% (from 0.72 to 0.33 °C/mm) and lowered the cooling power ratio by 25.4% relative to conventional rule-based control. On the grid side, the Grid Responsiveness Index increased from 0.60 to 0.86 while battery temperatures remained within safe operating limits. Fleet-scale tests with 500 simulated vehicles maintained coordination accuracy above 92% with response times below 65 ms, and accelerated-ageing experiments project a 15.5% extension in battery cycle life. Condition-level paired statistical tests confirmed that the improvements were consistent across all operating scenarios. Unlike existing approaches that treat thermal management and grid integration as separate problems, ThermoEV-Grid co-optimizes both within a single predictive control framework.",
+    "authors": [
+      "Muhammad Aurangzeb",
+      "Junchen Li",
+      "Xiong Shusheng",
+      "Sheeraz Iqbal",
+      "Md Shafiullah",
+      "Hasan Saeed Qazi",
+      "Ahmed Mohmed Dafalla",
+      "Shahzad Anwar",
+      "Izaz Ur Rahman"
+    ],
+    "source": "OpenAlex",
+    "venue": "Energy Reports",
+    "date": "2026-12-12",
+    "doi": "10.1016/j.egyr.2026.109941",
+    "url": "https://doi.org/10.1016/j.egyr.2026.109941",
+    "source_id": "",
+    "score": 98.0,
+    "level": "B",
+    "title_zh": "面向电动汽车接入智能电网的AI驱动混合热管理模型",
+    "one_sentence": "提出ThermoEV-Grid：CNN-LSTM预测器+边云协同的预测式电池热管理框架，并在多pack与车队规模上验证。",
+    "problem": "现有电池热管理多为“温度越限后响应”的被动控制，难以适应V2G双向充放电与宽温域动态工况。",
+    "contributions": [
+      "构建CNN-LSTM温度预测器，实现提前5分钟温度预测（MAE 0.68°C，较最优基线降低28.4%）",
+      "提出分布式边-云架构，在温度越限前调度热管理动作，降低最大表面温度梯度54.2%、冷却功率比25.4%",
+      "在45个电池包、320万条时序测量与500车仿真车队上验证，并给出15.5%循环寿命延长预估"
+    ],
+    "bms_relevance": "直接相关：属于BMS热管理与安全运行控制的云端-边缘协同，覆盖pack级温度梯度（一致性）与寿命影响，并涉及车队规模部署。",
+    "insight_for_group": "三点可迁移：一是以温度梯度作为pack一致性/安全代理指标的思路；二是边云分工与实时性指标（响应<65ms、协调准确率>92%）可作为我们cloud BMS架构设计参照；三是V2G工况下的宽温域数据设置可用于构建课题组工况库。寿命延长数据来自加速老化外推，需谨慎引用。",
+    "reason": "B级。相关性很强、数据规模大且含车队级验证，但来源 Energy Reports 不在优先期刊列表内，且部分结论（15.5%寿命延长）依赖仿真与外推，证据强度中等，建议浏览。"
+  },
+  {
+    "title": "Electrochemical Impedance and DRT Analysis of Cell-to-Pack Series and Parallel Configurations of Lithium Iron Phosphate (LFP) and Sodium-Ion Batteries",
+    "abstract": "The rapid global transition toward electrification has intensified demand for battery chemistries that are cost-effective, abundant, and electrochemically well characterized at the pack level. Sodium-ion batteries have emerged as a compelling alternative to lithium iron phosphate, yet their behavior under realistic pack configurations and operating conditions remains insufficiently understood. This study presents a comparative electrochemical impedance investigation of LFP 21700 and SIB 18650 cells assembled into 4S and 4P pack configurations, tested from 0 °C to 45 °C and −10 °C to 45 °C respectively, over 20%–100% state of charge. Spectra were analyzed using an inductance-corrected distribution of relaxation times (DRT) combined with a fractional-order equivalent circuit model (FOECM), with the DRT-resolved time constants seeding a multi-start FOECM optimization. Cross-method parity analysis shows that the two extraction routes agree on the ohmic resistance with a mean absolute percentage deviation (MAPD) of 3.1%, and that both reproduce the measured band-limited polarization resistance across every pack group and operating condition, with MAPD of 3.9% for the fractional-order route and 7.7% for the distribution of relaxation times. The sodium packs present approximately four to five times the capacity-normalized polarization resistance of the lithium packs at matched conditions, with the contrast widening sharply toward the discharged state. At pack level, the polarization resistance scales with cell count as the series–parallel topology predicts, whereas the ohmic resistance and inductance do not, identifying interconnect and contact geometry as their dominant contribution. Cell-resolved DRT within the 4S configuration identifies a single highest-impedance cell that limits pack power capability and thermal stability, a deviation diluted by the cell count at the pack terminals and therefore not detectable from pack-level impedance alone. The fractional-order exponents show the sodium interface to be sustainedly sub-diffusive across the measured conditions, necessitating the full fractional-order parameterization, while the lithium system departs less markedly from ideal behavior and remains amenable to reduced-order battery management models. These findings provide quantitative benchmarks for series–parallel deployment of SIB and LFP packs and establish impedance-based diagnostics as a viable route to pack-level inhomogeneity detection without disassembly.",
+    "authors": [
+      "Razia Sultana",
+      "Paul L. Bergstrom"
+    ],
+    "source": "Crossref",
+    "venue": "Journal of The Electrochemical Society",
+    "date": "2026-12-14",
+    "doi": "10.1149/1945-7111/aec813",
+    "url": "https://doi.org/10.1149/1945-7111/aec813",
+    "source_id": "",
+    "score": 78.0,
+    "level": "C",
+    "title_zh": "LFP与钠离子电池串/并联成组构型的电化学阻抗与DRT分析",
+    "one_sentence": "对比LFP与钠电在4S/4P成组构型下的EIS与DRT特性，识别pack级阻抗尺度规律与单体不一致。",
+    "problem": "真实串并联成组条件下电芯阻抗行为与pack级阻抗耦合规律认识不足，尤其是连接件与接触几何的贡献。",
+    "contributions": [
+      "在0–45°C、20%–100% SOC范围内对4S与4P成组样件开展EIS测量，对比LFP与钠电体系",
+      "提出电感校正DRT与分数阶等效电路模型联合提取路线，欧姆电阻MAPD为3.1%",
+      "指出pack级极化电阻随串并联拓扑缩放，而欧姆电阻与电感由互连与接触几何主导；4S内可定位单一最高阻抗单体"
+    ],
+    "bms_relevance": "部分相关：属于pack级阻抗建模与单体不一致性诊断，可支撑一致性评估与成组诊断，但主体是电化学表征与等效电路建模，未涉及状态估计算法或BMS实现。",
+    "insight_for_group": "对pack inconsistency方向有间接价值：其“连接件/接触阻抗主导欧姆电阻与电感”的结论提示我们做pack级SOH与不一致性诊断时应先剥离互连与接触贡献；cell-resolved DRT定位高阻单体的做法可作为不一致性诊断的特征来源。",
+    "reason": "C级。来源 Journal of The Electrochemical Society 不在优先列表且偏电化学表征，方法面向实验诊断测量而非BMS在线运行，按边缘相关列入备选。"
+  },
+  {
+    "title": "Оценка тока разбалансировки в параллельных группах аккумуляторных батарей систем накопления энергии",
+    "abstract": "Развитие технологий хранения энергии связано с применением аккумуляторных батарей. Для повышения мощности систем накопления электроэнергии входящие в их состав аккумуляторные батареи соединяют в несколько параллельных ветвей. Из-за различия параметров аккумуляторов, включенных параллельно, токи в параллельных ветвях батарей могут существенно отличаться. Это становится причиной ускорения потери емкости при разряде в условиях возникновения циркулирующих токов, приводит к деградации емкости аккумуляторов и к другим негативным последствиям. В статье рассматривается математическая модель аккумуляторной батареи, позволяющая оценить токи разбалансировки для параллельно включенных аккумуляторов при отклонении одного из влияющих на их уровень параметров. Полученные результаты могут найти применение для систем контроля и управления, исследования и оценки деградации и остаточного ресурса аккумуляторных батарей и разработки их цифровых двойников. The development of energy storage technologies is linked to the use of rechargeable batteries. To increase the capacity of energy storage systems, the batteries included in them are connected in several parallel branches. Due to differences in the parameters of batteries connected in parallel, the currents in the parallel battery branches can differ significantly, which leads to accelerated capacity loss during discharge under conditions of circulating currents, degradation of battery capacity, and the development of other negative consequences. The article examines a mathematical model of a rechargeable battery that allows estimating the imbalance currents for batteries connected in parallel when one of the parameters affecting their level deviates. The obtained results can be applied to control and management systems, as well as to the study and assessment of battery degradation and residual life, and to the development of their digital twins.",
+    "authors": [
+      "Е.И. Баканова",
+      "В.Л. Незевак"
+    ],
+    "source": "Crossref",
+    "venue": "Transport of the Urals",
+    "date": "2026-12-14",
+    "doi": "10.20291/1815-9400-2026-3-92-98",
+    "url": "https://doi.org/10.20291/1815-9400-2026-3-92-98",
+    "source_id": "",
+    "score": 68.0,
+    "level": "C",
+    "title_zh": "储能系统并联电池组中失配（不平衡）电流的评估",
+    "one_sentence": "建立电池并联支路失配电流数学模型，评估参数偏差引起的环流及其对容量衰减与剩余寿命的影响。",
+    "problem": "储能系统采用多并联支路扩容时，电池参数差异导致支路电流分配显著不均与环流，加速容量损失与退化。",
+    "contributions": [
+      "建立可估算并联电池支路失配电流的电池数学模型",
+      "分析单一影响参数偏差对支路间电流不均衡程度的作用规律",
+      "指出结果可用于BMS控制与管理、退化与剩余寿命评估及数字孪生开发"
+    ],
+    "bms_relevance": "相关：直接面向pack级并联不一致性与环流（inconsistency）问题，并明确对接管理系统与剩余寿命评估。",
+    "insight_for_group": "契合课题组pack inconsistency与数字孪生方向：模型可作为并联支路一致性建模的简化起点，用于设定失配电流/环流预警阈值；但模型阶次与验证条件需核实，且无实车/现场数据支撑。",
+    "reason": "C级。选题与pack不一致性高度契合，但来源 Transport of the Urals 为地区性期刊，不在优先列表、证据强度弱（无实验/现场数据验证），仅列备选。"
+  }
+]

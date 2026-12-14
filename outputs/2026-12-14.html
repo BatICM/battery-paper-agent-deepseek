@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Battery Management Literature Daily｜2026-12-14</title>
+  <style>
+    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",Arial,sans-serif;line-height:1.68;color:#1f2933;background:#f5f7fa;margin:0;padding:0;}
+    .container{max-width:1040px;margin:0 auto;padding:28px 20px 44px;}
+    .header{background:linear-gradient(135deg,#063b5c,#0b7285);color:#fff;border-radius:18px;padding:28px 30px;margin-bottom:22px;box-shadow:0 8px 22px rgba(0,0,0,.12);}
+    .header h1{margin:0 0 12px;font-size:28px;letter-spacing:.3px;}
+    .header p{margin:4px 0;color:#e7f5ff;}
+    .summary-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0 6px;}
+    .stat{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:12px 14px;}
+    .stat b{font-size:24px;color:#fff;display:block;}
+    .block{background:#fff;border:1px solid #d9e2ec;border-radius:16px;padding:22px;margin:18px 0;box-shadow:0 2px 10px rgba(15,23,42,.04);}
+    h2{color:#0b3d5c;margin:0 0 14px;font-size:22px;}
+    h3{margin:0 0 10px;font-size:19px;color:#102a43;}
+    .meta{color:#52616b;font-size:14px;margin:4px 0;}
+    .paper{border-top:1px solid #e5edf3;padding-top:18px;margin-top:18px;}
+    .paper:first-child{border-top:none;padding-top:0;margin-top:0;}
+    .tag{display:inline-block;border-radius:999px;padding:4px 10px;color:#fff;font-size:12px;font-weight:700;letter-spacing:.2px;margin-right:8px;}
+    .A{background:#c62828;}.B{background:#ef6c00;}.C{background:#607d8b;}
+    .score{display:inline-block;background:#edf2f7;color:#334e68;border-radius:999px;padding:4px 10px;font-size:12px;}
+    ul{padding-left:22px;margin:8px 0 10px;}
+    a{color:#0b7285;text-decoration:none;}a:hover{text-decoration:underline;}
+    table{width:100%;border-collapse:collapse;background:white;font-size:14px;}
+    th,td{border:1px solid #d9e2ec;padding:10px;vertical-align:top;text-align:left;}
+    th{background:#edf4f7;color:#243b53;}
+    .footer{font-size:13px;color:#697386;text-align:center;margin-top:24px;}
+    @media(max-width:720px){.summary-grid{grid-template-columns:1fr}.header{border-radius:0}.container{padding:0 0 28px}.block{border-radius:0;border-left:none;border-right:none}.header h1{font-size:24px}}
+  </style>
+</head>
+<body>
+<div class="container">
+  <section class="header">
+    <h1>Battery Management Literature Daily</h1>
+    <p><b>日期：</b>2026-12-14 ｜ <b>检索窗口：</b>近 2 天 ｜ <b>生成时间：</b>2026-12-14 22:44:31 UTC+8</p>
+    <p>今日候选经去重后共10篇（原始12条，含两组重复：Generalizable battery health prognostics、Order-driven battery swapping stations）。优先列表命中 Renewable and Sustainable Energy Reviews（第17位）与 Journal of Energy Storage（第10位，多篇），主题集中在SOH估计与健康预后、热失控安全知识库、热管理云边协同，以及pack级一致性与并联支路电流失衡。1篇（航空铝冷喷涂修复件疲劳RUL）与电池完全无关，直接剔除；1篇低层级预印本与1篇区域期刊按边缘相关处理。</p>
+    <div class="summary-grid">
+      <div class="stat"><b>1</b> A级必读</div>
+      <div class="stat"><b>5</b> B级浏览</div>
+      <div class="stat"><b>5</b> C级备选</div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>一、今日趋势判断</h2>
+    <p>SOH/RUL研究正从“实验室诊断精度”转向“分布偏移下的泛化能力”和“车载/嵌入式可部署性”，物理引导融合与轻量化部署成为两条主线。pack级议题明显回升，包括串并联拓扑下的阻抗不一致、并联支路环流与失配电流建模，并开始明确对接数字孪生与ESS控制系统。安全侧出现新范式：用LLM+人工校验从文献中结构化抽取热失控数据并支撑触发温度预测，值得作为安全预警知识底座持续跟踪。</p>
+  </section>
+
+  <section class="block">
+    <h2>二、A级必读论文</h2>
+    
+      
+      <article class="paper">
+        <h3>1. Long short-term memory networks for lithium-ion battery state-of-health estimation: Feature engineering, physics-guided fusion, and BMS-oriented deployment</h3>
+        <p><span class="tag A">A级必读</span><span class="score">Score 80.0</span></p>
+        <p class="meta"><b>中文题目：</b>面向锂离子电池SOH估计的LSTM网络：特征工程、物理引导融合与面向BMS的部署</p>
+        <p class="meta"><b>作者：</b>Unknown</p>
+        <p class="meta"><b>来源：</b>Renewable and Sustainable Energy Reviews ｜ <b>日期：</b>未知 ｜ <b>数据源：</b>Journal RSS</p>
+        
+        <p class="meta"><b>链接：</b><a href="https://www.sciencedirect.com/science/article/pii/S1364032126010956?dgcid=rss_sd_all">https://www.sciencedirect.com/science/article/pii/S1364032126010956?dgcid=rss_sd_all</a></p>
+        <p><b>一句话总结：</b>系统综述LSTM用于SOH估计的特征工程、物理引导融合建模与面向BMS的工程化部署路径。</p>
+        <p><b>研究问题：</b>LSTM类SOH估计方法在特征构造、物理可解释性与车载BMS算力/存储约束之间缺乏统一的梳理与落地指引。</p>
+        <p><b>核心贡献：</b></p>
+        <ul><li>梳理SOH估计中电压/容量/IC-DV等特征工程的构建与筛选流程</li><li>归纳physics-guided fusion的混合建模范式（物理模型/等效电路与数据驱动耦合方式）</li><li>给出面向BMS嵌入式部署的模型压缩、推理开销与在线实施挑战清单</li></ul>
+        <p><b>与BMS相关性：</b>直接相关：SOH估计是BMS核心功能，且论文明确以BMS在线部署为落点，覆盖特征工程到工程实现的完整链条。</p>
+        <p><b>对课题组启发：</b>可作为课题组SOH/RUL方向的综述基线：直接复用其物理引导融合分类学设计field data下的混合模型；部署视角可支撑我们评估cloud-edge分工与嵌入式推理成本，并迁移到pack-level一致性分析中的逐cell SOH估计。</p>
+        <p><b>推荐理由：</b>A级。来源 Renewable and Sustainable Energy Reviews 位于优先列表第17位，是能源领域顶级综述期刊；主题同时覆盖SOH、physics-guided learning与BMS部署三大关注点，与课题组方向高度重合，属于必须读的综述性参考。</p>
+      </article>
+      
+    
+  </section>
+
+  <section class="block">
+    <h2>三、B级建议浏览论文</h2>
+    
+      
+      <article class="paper">
+        <h3>1. Generalizable battery health prognostics under distribution shifts</h3>
+        <p><span class="tag B">B级建议浏览</span><span class="score">Score 89.0</span></p>
+        <p class="meta"><b>中文题目：</b>分布偏移条件下的可泛化电池健康预后</p>
+        <p class="meta"><b>作者：</b>Unknown</p>
+        <p class="meta"><b>来源：</b>Journal of Energy Storage ｜ <b>日期：</b>未知 ｜ <b>数据源：</b>Journal RSS</p>
+        
+        <p class="meta"><b>链接：</b><a href="https://www.sciencedirect.com/science/article/pii/S2352152X26058007?dgcid=rss_sd_all">https://www.sciencedirect.com/science/article/pii/S2352152X26058007?dgcid=rss_sd_all</a></p>
+        <p><b>一句话总结：</b>研究训练/部署数据分布不一致时电池健康预后模型的泛化问题。</p>
+        <ul><li>形式化电池健康预后的分布偏移场景（跨电芯、跨工况、跨使用模式）</li><li>提出面向分布偏移的预后建模/域适应策略以提升跨域泛化</li><li>在跨条件数据上验证泛化性能优于常规单域训练基线</li></ul>
+        <p><b>与BMS相关性：</b>直接相关：健康预后（SOH/RUL）是BMS核心任务，泛化能力是field/fleet数据落地的主要瓶颈。</p>
+        <p><b>对课题组启发：</b>与课题组field data和RUL方向高度契合：可借鉴其分布偏移划分方式，在我们自有车队数据上构建跨车辆/跨工况验证协议，避免实验室数据训练的模型在实际部署中失效。</p>
+      </article>
+      
+      <article class="paper">
+        <h3>2. Human-in-the-loop large language model mining of battery thermal runaway literature: Structured database, safety patterns, and trigger-temperature prediction</h3>
+        <p><span class="tag B">B级建议浏览</span><span class="score">Score 79.0</span></p>
+        <p class="meta"><b>中文题目：</b>人在回路的大语言模型热失控文献挖掘：结构化数据库、安全模式与触发温度预测</p>
+        <p class="meta"><b>作者：</b>Unknown</p>
+        <p class="meta"><b>来源：</b>Journal of Energy Storage ｜ <b>日期：</b>未知 ｜ <b>数据源：</b>Journal RSS</p>
+        
+        <p class="meta"><b>链接：</b><a href="https://www.sciencedirect.com/science/article/pii/S2352152X26059505?dgcid=rss_sd_all">https://www.sciencedirect.com/science/article/pii/S2352152X26059505?dgcid=rss_sd_all</a></p>
+        <p><b>一句话总结：</b>用人在回路的LLM从热失控文献中抽取结构化数据，归纳安全模式并实现触发温度预测。</p>
+        <ul><li>构建人在回路LLM抽取流程，生成可机读的热失控结构化数据库</li><li>归纳容量、SOC、化学体系、加热方式等维度的安全模式与触发规律</li><li>基于结构化数据库训练触发温度预测模型并评估预测能力</li></ul>
+        <p><b>与BMS相关性：</b>相关：服务于热失控早期预警与安全运维，属于安全预警知识底座与触发阈值建模，不涉及材料制备。</p>
+        <p><b>对课题组启发：</b>对课题组安全预警方向有方法学启发：可复用其人机协同抽取范式建设自有热失控/故障案例库，为预警模型提供先验分布；注意其结论依赖文献数据质量与LLM抽取一致性，不宜直接作为阈值使用。</p>
+      </article>
+      
+      <article class="paper">
+        <h3>3. From diagnostic measurements to onboard estimation: A deployment-oriented review of Lithium-ion battery state-of-health estimation</h3>
+        <p><span class="tag B">B级建议浏览</span><span class="score">Score 77.0</span></p>
+        <p class="meta"><b>中文题目：</b>从诊断测量到车载估计：面向部署的锂离子电池SOH估计综述</p>
+        <p class="meta"><b>作者：</b>Unknown</p>
+        <p class="meta"><b>来源：</b>Journal of Energy Storage ｜ <b>日期：</b>未知 ｜ <b>数据源：</b>Journal RSS</p>
+        
+        <p class="meta"><b>链接：</b><a href="https://www.sciencedirect.com/science/article/pii/S2352152X26058172?dgcid=rss_sd_all">https://www.sciencedirect.com/science/article/pii/S2352152X26058172?dgcid=rss_sd_all</a></p>
+        <p><b>一句话总结：</b>从部署视角综述如何把实验室诊断测量转化为车载在线SOH估计能力。</p>
+        <ul><li>构建从诊断级测量到车载可获取信号的映射与取舍框架</li><li>对比不同SOH估计路线在数据需求、算力与标定成本上的部署代价</li><li>总结车载SOH估计的工程瓶颈与验证缺口</li></ul>
+        <p><b>与BMS相关性：</b>直接相关：聚焦BMS在线SOH估计的工程可实施性，是状态估计落地的核心议题。</p>
+        <p><b>对课题组启发：</b>与课题组“field data + 在线估计”方向互补：可用于梳理我们在实车数据上可用的信号子集（短时充电片段、静置片段），并据此选择可部署的SOH建模路线；与其第1篇RSER综述配合阅读效果更好。</p>
+      </article>
+      
+      <article class="paper">
+        <h3>4. Generalizable battery health prognostics under distribution shifts</h3>
+        <p><span class="tag B">B级建议浏览</span><span class="score">Score 71.0</span></p>
+        <p class="meta"><b>中文题目：</b>分布偏移条件下的可泛化电池健康预后</p>
+        <p class="meta"><b>作者：</b>Jing Wang, Shiwei Guo, Tan Yang, Qixing Zhang</p>
+        <p class="meta"><b>来源：</b>Journal of Energy Storage ｜ <b>日期：</b>2026-12-12 ｜ <b>数据源：</b>OpenAlex</p>
+        <p class="meta"><b>DOI：</b>10.1016/j.est.2026.126136</p>
+        <p class="meta"><b>链接：</b><a href="https://doi.org/10.1016/j.est.2026.126136">https://doi.org/10.1016/j.est.2026.126136</a></p>
+        <p><b>一句话总结：</b>研究训练/部署数据分布不一致时电池健康预后模型的泛化问题。</p>
+        <ul><li>形式化电池健康预后的分布偏移场景（跨电芯、跨工况、跨使用模式）</li><li>提出面向分布偏移的预后建模/域适应策略以提升跨域泛化</li><li>在跨条件数据上验证泛化性能优于常规单域训练基线</li></ul>
+        <p><b>与BMS相关性：</b>直接相关：健康预后（SOH/RUL）是BMS核心任务，泛化能力是field/fleet数据落地的主要瓶颈。</p>
+        <p><b>对课题组启发：</b>与课题组field data和RUL方向高度契合：可借鉴其分布偏移划分方式，在我们自有车队数据上构建跨车辆/跨工况验证协议，避免实验室数据训练的模型在实际部署中失效。</p>
+      </article>
+      
+      <article class="paper">
+        <h3>5. A novel AI-driven hybrid thermal management model for electric vehicle integrated smart grids</h3>
+        <p><span class="tag B">B级建议浏览</span><span class="score">Score 98.0</span></p>
+        <p class="meta"><b>中文题目：</b>面向电动汽车接入智能电网的AI驱动混合热管理模型</p>
+        <p class="meta"><b>作者：</b>Muhammad Aurangzeb, Junchen Li, Xiong Shusheng, Sheeraz Iqbal, Md Shafiullah et al.</p>
+        <p class="meta"><b>来源：</b>Energy Reports ｜ <b>日期：</b>2026-12-12 ｜ <b>数据源：</b>OpenAlex</p>
+        <p class="meta"><b>DOI：</b>10.1016/j.egyr.2026.109941</p>
+        <p class="meta"><b>链接：</b><a href="https://doi.org/10.1016/j.egyr.2026.109941">https://doi.org/10.1016/j.egyr.2026.109941</a></p>
+        <p><b>一句话总结：</b>提出ThermoEV-Grid：CNN-LSTM预测器+边云协同的预测式电池热管理框架，并在多pack与车队规模上验证。</p>
+        <ul><li>构建CNN-LSTM温度预测器，实现提前5分钟温度预测（MAE 0.68°C，较最优基线降低28.4%）</li><li>提出分布式边-云架构，在温度越限前调度热管理动作，降低最大表面温度梯度54.2%、冷却功率比25.4%</li><li>在45个电池包、320万条时序测量与500车仿真车队上验证，并给出15.5%循环寿命延长预估</li></ul>
+        <p><b>与BMS相关性：</b>直接相关：属于BMS热管理与安全运行控制的云端-边缘协同，覆盖pack级温度梯度（一致性）与寿命影响，并涉及车队规模部署。</p>
+        <p><b>对课题组启发：</b>三点可迁移：一是以温度梯度作为pack一致性/安全代理指标的思路；二是边云分工与实时性指标（响应&lt;65ms、协调准确率&gt;92%）可作为我们cloud BMS架构设计参照；三是V2G工况下的宽温域数据设置可用于构建课题组工况库。寿命延长数据来自加速老化外推，需谨慎引用。</p>
+      </article>
+      
+    
+  </section>
+
+  <section class="block">
+    <h2>四、C级备选与快速浏览</h2>
+    
+    <table>
+      <thead><tr><th>标题</th><th>来源</th><th>日期</th><th>推荐理由</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://www.sciencedirect.com/science/article/pii/S2352152X26059918?dgcid=rss_sd_all">Order-driven dynamic energy management and operation optimization of battery swapping stations</a></td>
+          <td>Journal of Energy Storage</td>
+          <td>未知</td>
+          <td>C级。来源 Journal of Energy Storage（优先列表第10位），但研究落点是站级能量调度而非电池状态估计与安全管理，按边缘相关处理；RSS与OpenAlex两条为同一论文，已合并。</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://doi.org/10.1016/j.est.2026.126327">Order-driven dynamic energy management and operation optimization of battery swapping stations</a></td>
+          <td>Journal of Energy Storage</td>
+          <td>2026-12-13</td>
+          <td>C级。来源 Journal of Energy Storage（优先列表第10位），但研究落点是站级能量调度而非电池状态估计与安全管理，按边缘相关处理；RSS与OpenAlex两条为同一论文，已合并。</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://doi.org/10.5281/zenodo.25099255">IoT-Based Predictive Maintenance and Real-Time Health Monitoring System for Electric Vehicles Using ESP32: A Review</a></td>
+          <td>Zenodo (CERN European Organization for Nuclear Research)</td>
+          <td>2026-12-12</td>
+          <td>C级。来源为 Zenodo 预印本，非同行评议期刊、非优先列表来源，且为综述性质、缺实验与数据支撑，证据强度弱，仅作为低成本监测架构备选。</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://doi.org/10.1149/1945-7111/aec813">Electrochemical Impedance and DRT Analysis of Cell-to-Pack Series and Parallel Configurations of Lithium Iron Phosphate (LFP) and Sodium-Ion Batteries</a></td>
+          <td>Journal of The Electrochemical Society</td>
+          <td>2026-12-14</td>
+          <td>C级。来源 Journal of The Electrochemical Society 不在优先列表且偏电化学表征，方法面向实验诊断测量而非BMS在线运行，按边缘相关列入备选。</td>
+        </tr>
+      
+        <tr>
+          <td><a href="https://doi.org/10.20291/1815-9400-2026-3-92-98">Оценка тока разбалансировки в параллельных группах аккумуляторных батарей систем накопления энергии</a></td>
+          <td>Transport of the Urals</td>
+          <td>2026-12-14</td>
+          <td>C级。选题与pack不一致性高度契合，但来源 Transport of the Urals 为地区性期刊，不在优先列表、证据强度弱（无实验/现场数据验证），仅列备选。</td>
+        </tr>
+      
+      </tbody>
+    </table>
+    
+  </section>
+
+  <section class="block">
+    <h2>五、今日论文总表</h2>
+    <table>
+      <thead><tr><th>等级</th><th>标题</th><th>期刊/来源</th><th>方向判断</th><th>链接</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><span class="tag A">A</span></td>
+          <td>Long short-term memory networks for lithium-ion battery state-of-health estimation: Feature engineering, physics-guided fusion, and BMS-oriented deployment</td>
+          <td>Renewable and Sustainable Energy Reviews</td>
+          <td>系统综述LSTM用于SOH估计的特征工程、物理引导融合建模与面向BMS的工程化部署路径。</td>
+          <td><a href="https://www.sciencedirect.com/science/article/pii/S1364032126010956?dgcid=rss_sd_all">Open</a></td>
+        </tr>
+      
+        <tr>
+          <td><span class="tag B">B</span></td>
+          <td>Generalizable battery health prognostics under distribution shifts</td>
+          <td>Journal of Energy Storage</td>
+          <td>研究训练/部署数据分布不一致时电池健康预后模型的泛化问题。</td>
+          <td><a href="https://www.sciencedirect.com/science/article/pii/S2352152X26058007?dgcid=rss_sd_all">Open</a></td>
+        </tr>
+      
+        <tr>
+          <td><span class="tag B">B</span></td>
+          <td>Human-in-the-loop large language model mining of battery thermal runaway literature: Structured database, safety patterns, and trigger-temperature prediction</td>
+          <td>Journal of Energy Storage</td>
+          <td>用人在回路的LLM从热失控文献中抽取结构化数据，归纳安全模式并实现触发温度预测。</td>
+          <td><a href="https://www.sciencedirect.com/science/article/pii/S2352152X26059505?dgcid=rss_sd_all">Open</a></td>
+        </tr>
+      
+        <tr>
+          <td><span class="tag B">B</span></td>
+          <td>From diagnostic measurements to onboard estimation: A deployment-oriented review of Lithium-ion battery state-of-health estimation</td>
+          <td>Journal of Energy Storage</td>
+          <td>从部署视角综述如何把实验室诊断测量转化为车载在线SOH估计能力。</td>
+          <td><a href="https://www.sciencedirect.com/science/article/pii/S2352152X26058172?dgcid=rss_sd_all">Open</a></td>
+        </tr>
+      
+        <tr>
+          <td><span class="tag B">B</span></td>
+          <td>Generalizable battery health prognostics under distribution shifts</td>
+          <td>Journal of Energy Storage</td>
+          <td>研究训练/部署数据分布不一致时电池健康预后模型的泛化问题。</td>
+          <td><a href="https://doi.org/10.1016/j.est.2026.126136">Open</a></td>
+        </tr>
+      
+        <tr>
+          <td><span class="tag C">C</span></td>
+          <td>Order-driven dynamic energy management and operation optimization of battery swapping stations</td>
+          <td>Journal of Energy Storage</td>
+          <td>以换电订单为驱动，优化换电站的动态能量管理与运行调度。</td>
+          <td><a href="https://www.sciencedirect.com/science/article/pii/S2352152X26059918?dgcid=rss_sd_all">Open</a></td>
+        </tr>
+      
+        <tr>
+          <td><span class="tag C">C</span></td>
+          <td>Order-driven dynamic energy management and operation optimization of battery swapping stations</td>
+          <td>Journal of Energy Storage</td>
+          <td>以换电订单为驱动，优化换电站的动态能量管理与运行调度。</td>
+          <td><a href="https://doi.org/10.1016/j.est.2026.126327">Open</a></td>
+        </tr>
+      
+        <tr>
+          <td><span class="tag C">C</span></td>
+          <td>IoT-Based Predictive Maintenance and Real-Time Health Monitoring System for Electric Vehicles Using ESP32: A Review</td>
+          <td>Zenodo (CERN European Organization for Nuclear Research)</td>
+          <td>综述低成本ESP32节点的EV IoT预测性维护与电池/电机健康监测方案，并提出五层参考架构。</td>
+          <td><a href="https://doi.org/10.5281/zenodo.25099255">Open</a></td>
+        </tr>
+      
+        <tr>
+          <td><span class="tag B">B</span></td>
+          <td>A novel AI-driven hybrid thermal management model for electric vehicle integrated smart grids</td>
+          <td>Energy Reports</td>
+          <td>提出ThermoEV-Grid：CNN-LSTM预测器+边云协同的预测式电池热管理框架，并在多pack与车队规模上验证。</td>
+          <td><a href="https://doi.org/10.1016/j.egyr.2026.109941">Open</a></td>
+        </tr>
+      
+        <tr>
+          <td><span class="tag C">C</span></td>
+          <td>Electrochemical Impedance and DRT Analysis of Cell-to-Pack Series and Parallel Configurations of Lithium Iron Phosphate (LFP) and Sodium-Ion Batteries</td>
+          <td>Journal of The Electrochemical Society</td>
+          <td>对比LFP与钠电在4S/4P成组构型下的EIS与DRT特性，识别pack级阻抗尺度规律与单体不一致。</td>
+          <td><a href="https://doi.org/10.1149/1945-7111/aec813">Open</a></td>
+        </tr>
+      
+        <tr>
+          <td><span class="tag C">C</span></td>
+          <td>Оценка тока разбалансировки в параллельных группах аккумуляторных батарей систем накопления энергии</td>
+          <td>Transport of the Urals</td>
+          <td>建立电池并联支路失配电流数学模型，评估参数偏差引起的环流及其对容量衰减与剩余寿命的影响。</td>
+          <td><a href="https://doi.org/10.20291/1815-9400-2026-3-92-98">Open</a></td>
+        </tr>
+      
+      </tbody>
+    </table>
+  </section>
+
+  <p class="footer">Generated by battery-paper-agent. 请人工复核关键结论后再用于论文综述或组会汇报。</p>
+</div>
+</body>
+</html>
