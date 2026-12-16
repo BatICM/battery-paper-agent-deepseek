@@ -1,0 +1,321 @@
+[
+  {
+    "title": "Generalizable battery health prognostics under distribution shifts",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26058007?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 89.0,
+    "level": "B",
+    "title_zh": "Generalizable battery health prognostics under distribution shifts",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 89.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "A novel dual-time-scale ellipsoid bundle filtering framework integrated with tri-stream long short-term memory for uncertainty-bounded lithium-ion battery state-of-charge estimation",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26059062?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 83.0,
+    "level": "B",
+    "title_zh": "A novel dual-time-scale ellipsoid bundle filtering framework integrated with tri-stream long short-term memory for uncertainty-bounded lithium-ion battery state-of-charge estimation",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 83.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Multiscale safety analysis of thermal runaway in lithium-ion battery energy storage systems: A review from thermal runaway mechanisms to comprehensive risk assessment",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26059360?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 79.0,
+    "level": "B",
+    "title_zh": "Multiscale safety analysis of thermal runaway in lithium-ion battery energy storage systems: A review from thermal runaway mechanisms to comprehensive risk assessment",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 79.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "From diagnostic measurements to onboard estimation: A deployment-oriented review of Lithium-ion battery state-of-health estimation",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26058172?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 77.0,
+    "level": "B",
+    "title_zh": "From diagnostic measurements to onboard estimation: A deployment-oriented review of Lithium-ion battery state-of-health estimation",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 77.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Demand-responsive energy management system for a standalone photovoltaic-integrated battery energy storage system for electric vehicle charging stations",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26059669?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 75.0,
+    "level": "B",
+    "title_zh": "Demand-responsive energy management system for a standalone photovoltaic-integrated battery energy storage system for electric vehicle charging stations",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 75.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Data-Driven Multi-Resolution Multi-Task Learning for Joint SOC, SOH, and RUL Estimation from Tri-Modal EV Telemetry",
+    "abstract": "In real-world electric vehicle operation, jointly estimating battery state of charge (SOC), state of health (SOH), and remaining useful life (RUL) from field telemetry is challenging, since these states evolve at different temporal scales and depend on heterogeneous operating information. To address this problem, we propose a tri-modal multi-task learning framework that integrates electrical, thermal, and operating state signals through multi-resolution temporal representations and cross-modal information interaction. The framework is evaluated on longitudinal field telemetry from independent EV trajectories. Within each vehicle, segment families are ordered by their earliest valid timestamps and kept intact within a single training, validation, or test partition. Across five random seeds, the proposed model achieves test R2 values of 0.953, 0.926, and 0.873 for SOC, SOH, and RUL, respectively, which are higher than those of the compared baselines for all three targets. The controlled comparisons further indicate that joint learning provides clearer gains for SOH and RUL than for SOC. An information-theoretic analysis further shows that the modality contribution distribution is more concentrated for SOC, whereas SOH and RUL exhibit more similar contribution distributions across the three information sources. In addition, the observed transitions among LHIS intervals exhibit different levels of uncertainty across origin intervals, and the destination interval shows clear statistical dependence on the origin interval. Finally, under complete leave-one-vehicle-out (LOVO) evaluation, the model achieves mean R2 values of 0.927, 0.832, and 0.734 for SOC, SOH, and RUL, respectively. These results provide preliminary evidence of transfer across the evaluated vehicles under the same vehicle and battery configuration. Overall, the results support the feasibility of jointly estimating SOC, SOH, and RUL from longitudinal field telemetry. They also provide additional quantitative insight into the modality dependence of the three prediction tasks and the organization of transitions among the observed LHIS intervals.",
+    "authors": [
+      "Chengcheng Huang",
+      "Pengcheng Liu",
+      "Ziwen Liu",
+      "Liping Wan",
+      "Xiaofei He"
+    ],
+    "source": "OpenAlex",
+    "venue": "Entropy",
+    "date": "2026-12-14",
+    "doi": "10.3390/e28121389",
+    "url": "https://doi.org/10.3390/e28121389",
+    "source_id": "",
+    "score": 158.0,
+    "level": "B",
+    "title_zh": "Data-Driven Multi-Resolution Multi-Task Learning for Joint SOC, SOH, and RUL Estimation from Tri-Modal EV Telemetry",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 158.0，推荐等级 B。"
+  },
+  {
+    "title": "An AI-Driven Digital Twin Framework Integrating Multi-Domain Manufacturing, Operational, and Environmental Data through Physics-Informed Machine Learning (PIML) for Corrosion Prognostics and Remaining Useful Life (RUL) Estimation of Solar Photovoltaic Mou",
+    "abstract": "The increasing deployment of solar photovoltaic (PV) systems has created a growing need for reliable structural health management and long-term durability assessment of mounting and tracking structures. These metallic components are continuously exposed to environmental and operational conditions that may accelerate corrosion, material deterioration, and structural degradation. Conventional inspection and corrosion assessment approaches often face limitations in continuous monitoring, degradation forecasting, and Remaining Useful Life (RUL) estimation. This systematic review investigates the potential integration of artificial intelligence (AI), machine learning (ML), Physics-Informed Machine Learning (PIML), and Digital Twin (DT) technologies for corrosion prognostics in solar PV structural components. The review examines major corrosion mechanisms, including atmospheric, galvanic, pitting, and crevice corrosion, alongside manufacturing, material, operational, and environmental data requirements. Conventional ML and deep learning approaches are evaluated in relation to corrosion prediction, while physics-informed models are explored for incorporating electrochemical principles, corrosion kinetics, and material degradation mechanisms. Furthermore, digital twin architectures are investigated for integrating physical PV structures with virtual representations and intelligent prognostic models. Based on the synthesized literature, an integrated AI-driven digital twin framework is proposed to connect multi-domain data, data-driven prediction, physical degradation modelling, corrosion assessment, and RUL estimation. The review also identifies important research challenges, including limited component-specific datasets, model uncertainty, real-time data synchronization, and insufficient experimental validation. The proposed framework provides a conceptual foundation for advancing intelligent corrosion monitoring, structural health assessment, and predictive maintenance of solar PV mounting and tracking systems.",
+    "authors": [
+      "Ashique Zaman",
+      "Shipon Chandra Barman",
+      "Anwar Hakim Tamim"
+    ],
+    "source": "Crossref",
+    "venue": "Research Journal in Civil, Industrial and Mechanical Engineering",
+    "date": "2026-12-15",
+    "doi": "10.61424/rjcime.v3i2.1185",
+    "url": "https://doi.org/10.61424/rjcime.v3i2.1185",
+    "source_id": "",
+    "score": 128.0,
+    "level": "B",
+    "title_zh": "An AI-Driven Digital Twin Framework Integrating Multi-Domain Manufacturing, Operational, and Environmental Data through Physics-Informed Machine Learning (PIML) for Corrosion Prognostics and Remaining Useful Life (RUL) Estimation of Solar Photovoltaic Mou",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 128.0，推荐等级 B。"
+  },
+  {
+    "title": "Design and Development of a Leakage-Controlled Machine Learning Framework for Battery State-of-Health Estimation and Digital Twin-Oriented Condition Monitoring",
+    "abstract": "Accurate estimation of battery State of Health (SOH) is important for reliable battery monitoring and condition-based maintenance. However, the predictive performance of machine learning models can be affected by target leakage, temporal information leakage, limited cross-battery validation, and insufficient interpretability. This study evaluates a leakage-controlled machine learning framework for battery SOH estimation using the NASA lithium-ion battery-aging dataset and examines its potential role in Digital Twin-oriented condition monitoring. Random Forest, XGBoost, LightGBM, and CatBoost were evaluated using operationally observable voltage-derived features. The experimental protocol incorporated chronological testing, battery-specific evaluation, Leave-One-Battery-Out (LOBO) validation, feature-ablation analysis, and SHAP-based model interpretation. Capacity-derived target proxies were excluded from the principal predictive feature set, while data-dependent preprocessing and feature selection were restricted to training data. Under the reported chronological evaluation, Random Forest achieved an RMSE of 0.0346 ± 0.0001, an MAE of 0.0272 ± 0.0000, a MAPE of 3.95 ± 0.01%, and an R2 of 0.5585 ± 0.0016. The results demonstrate that aggregate chronological performance does not necessarily translate into reliable generalization across battery cells. All four held-out batteries produced negative R2 values in the LOBO evaluation, revealing limitations in transferring the learned relationships to previously unseen cells. Feature-ablation results also showed that performance varied with the selected predictor configuration, while SHAP analysis characterized how the finalized model used voltage-derived information. The resulting estimates were considered within a Digital Twin-oriented condition-monitoring concept that relates estimated SOH trajectories to predefined reference levels. However, continuous physical-to-virtual synchronization, online model updating, and closed-loop maintenance were not experimentally implemented. The findings emphasize the importance of leakage-aware evaluation and battery-level validation and identify cross-battery generalization as a key challenge for future research.",
+    "authors": [
+      "Edet David Kokoette",
+      "Felix Ale",
+      "John A. Momoh",
+      "Abubakar Sadiq Umar",
+      "Olatunbosun Tafa Yufus",
+      "Sanusi Muhammad"
+    ],
+    "source": "Crossref",
+    "venue": "World Electric Vehicle Journal",
+    "date": "2026-12-15",
+    "doi": "10.3390/wevj17120669",
+    "url": "https://doi.org/10.3390/wevj17120669",
+    "source_id": "",
+    "score": 88.0,
+    "level": "B",
+    "title_zh": "Design and Development of a Leakage-Controlled Machine Learning Framework for Battery State-of-Health Estimation and Digital Twin-Oriented Condition Monitoring",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 88.0，推荐等级 B。"
+  },
+  {
+    "title": "Efficient and Explainable Lithium-Ion Battery RUL Prediction Using Tree-Based and Neural Network Models",
+    "abstract": "This study presents a systematic comparison of Machine Learning (ML) and Deep Learning (DL) models for lithium-ion battery Remaining Useful Life (RUL) prediction, focusing on accuracy, computational efficiency, model complexity, and explainability. Eight models, including Linear Regression, Random Forest, Extra Trees, XGBoost, DNN, CNN, Attention-DNN, and PatchTST, were evaluated using identical preprocessing and cell-level Leave-One-Cell-Out Cross-Validation (LOCO-CV). The dataset contained 15,064 cycle-level observations from 14 NMC-LCO 18650 batteries tested under controlled laboratory conditions. Cycle_Index was excluded to avoid potential information leakage, while degradation-related voltage and time features were used as inputs. Model performance was evaluated using MAE, RMSE, and R², together with training and inference time and model complexity. SHAP was used to analyze feature contributions. Tree-based ensemble models provided the strongest overall performance. XGBoost achieved the lowest MAE of 39.53 ± 16.67 cycles, while Random Forest achieved the lowest RMSE of 54.01 ± 17.99 cycles and the highest R² of 0.969 ± 0.021. XGBoost also required only 0.00115 ± 0.00103 s for inference per cell and 0.25914 ± 0.24275 s for training. DL models required higher computational resources without outperforming the tree-based models in the evaluated feature-based setting. SHAP analysis identified Discharge Time and voltage-related features as important inputs for XGBoost. These findings show that XGBoost and Random Forest provide a favorable balance between prediction accuracy and computational efficiency. Further validation under diverse battery chemistries, operating conditions, and BMS hardware is required before practical deployment can be established.",
+    "authors": [
+      "Keerati Maneesai",
+      "Nitipon Pongphaw"
+    ],
+    "source": "OpenAlex",
+    "venue": "ASEAN Journal of Scientific and Technological Reports",
+    "date": "2026-12-13",
+    "doi": "10.55164/ajstr.v30i1.266370",
+    "url": "https://doi.org/10.55164/ajstr.v30i1.266370",
+    "source_id": "",
+    "score": 78.0,
+    "level": "B",
+    "title_zh": "Efficient and Explainable Lithium-Ion Battery RUL Prediction Using Tree-Based and Neural Network Models",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 78.0，推荐等级 B。"
+  },
+  {
+    "title": "Electrochemical Impedance and DRT Analysis of Cell-to-Pack Series and Parallel Configurations of Lithium Iron Phosphate (LFP) and Sodium-Ion Batteries",
+    "abstract": "The rapid global transition toward electrification has intensified demand for battery chemistries that are cost-effective, abundant, and electrochemically well characterized at the pack level. Sodium-ion batteries have emerged as a compelling alternative to lithium iron phosphate, yet their behavior under realistic pack configurations and operating conditions remains insufficiently understood. This study presents a comparative electrochemical impedance investigation of LFP 21700 and SIB 18650 cells assembled into 4S and 4P pack configurations, tested from 0 °C to 45 °C and −10 °C to 45 °C respectively, over 20%–100% state of charge. Spectra were analyzed using an inductance-corrected distribution of relaxation times (DRT) combined with a fractional-order equivalent circuit model (FOECM), with the DRT-resolved time constants seeding a multi-start FOECM optimization. Cross-method parity analysis shows that the two extraction routes agree on the ohmic resistance with a mean absolute percentage deviation (MAPD) of 3.1%, and that both reproduce the measured band-limited polarization resistance across every pack group and operating condition, with MAPD of 3.9% for the fractional-order route and 7.7% for the distribution of relaxation times. The sodium packs present approximately four to five times the capacity-normalized polarization resistance of the lithium packs at matched conditions, with the contrast widening sharply toward the discharged state. At pack level, the polarization resistance scales with cell count as the series–parallel topology predicts, whereas the ohmic resistance and inductance do not, identifying interconnect and contact geometry as their dominant contribution. Cell-resolved DRT within the 4S configuration identifies a single highest-impedance cell that limits pack power capability and thermal stability, a deviation diluted by the cell count at the pack terminals and therefore not detectable from pack-level impedance alone. The fractional-order exponents show the sodium interface to be sustainedly sub-diffusive across the measured conditions, necessitating the full fractional-order parameterization, while the lithium system departs less markedly from ideal behavior and remains amenable to reduced-order battery management models. These findings provide quantitative benchmarks for series–parallel deployment of SIB and LFP packs and establish impedance-based diagnostics as a viable route to pack-level inhomogeneity detection without disassembly.",
+    "authors": [
+      "Razia Sultana",
+      "Paul L. Bergstrom"
+    ],
+    "source": "OpenAlex+Crossref",
+    "venue": "Journal of The Electrochemical Society",
+    "date": "2026-12-14",
+    "doi": "10.1149/1945-7111/aec813",
+    "url": "https://doi.org/10.1149/1945-7111/aec813",
+    "source_id": "",
+    "score": 78.0,
+    "level": "B",
+    "title_zh": "Electrochemical Impedance and DRT Analysis of Cell-to-Pack Series and Parallel Configurations of Lithium Iron Phosphate (LFP) and Sodium-Ion Batteries",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 78.0，推荐等级 B。"
+  },
+  {
+    "title": "A Structured Survey of IMU-Based Electronic Balancing and Motor Control for Self-Balancing Segways",
+    "abstract": "Self-balancing electric Segways combine an inherently unstable two-wheel platform with inertial sensing, embedded computation, electric propulsion and closed-loop control. This paper presents a structured narrative survey of the nine research papers listed in the AAS group preliminary report, with emphasis on electronic balancing and motor-control arrangements. The reviewed studies cover practical Arduino and PID implementations, PI and PD feedback, robust adaptive and trajectory-tracking control, Linear Quadratic Regulator (LQR) methods, remote command interfaces, simulation-based controller comparison and parameter modelling [1]–[9]. The survey maps these themes to the proposed platform, which identifies the MPU6050 as the inertial measurement unit, ESP32 as the proposed microcontroller, PID as the initial feedback method, and a dual BLDC controller for independently driving the left and right motors. Battery packs with Battery Management Systems (BMS), low-voltage regulation, fuse protection and emergency shutdown are considered as part of the electronic architecture. The paper also summarises the mathematical relations used for tilt estimation, feedback control, motor-command mixing and power checks. The evidence set is limited to the nine references already present in the AAS report; it is not a database-verified systematic review. No measured prototype performance, final PID gains, validated payload, range or rider-trial result is claimed. A staged verification framework is proposed for sensor calibration, firmware timing, motor-drive compatibility, electrical protection and supervised testing",
+    "authors": [
+      "S. P. Kamble, Ashish Appaso Dhapate",
+      "Aditya Harishchandra Shelke Suraj Tanaji Yewale"
+    ],
+    "source": "OpenAlex",
+    "venue": "International Journal of Advanced Research in Science Communication and Technology",
+    "date": "2026-12-14",
+    "doi": "10.48175/ijarsct-41859",
+    "url": "https://doi.org/10.48175/ijarsct-41859",
+    "source_id": "",
+    "score": 76.0,
+    "level": "B",
+    "title_zh": "A Structured Survey of IMU-Based Electronic Balancing and Motor Control for Self-Balancing Segways",
+    "one_sentence": "关注 pack 或车队级电池管理问题。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 76.0，推荐等级 B。"
+  },
+  {
+    "title": "Bridging data-driven frequency decomposition and physical constraints: a heterogeneous Seq2Seq-KAN framework for wind direction prediction with implications for wind turbine prognostics",
+    "abstract": "Accurate short-term wind direction forecasting supports intelligent yaw control, wind energy optimization, and, indirectly, wind turbine prognostics: prediction-error-induced yaw misalignment increases mechanical fatigue and degrades condition monitoring and remaining useful life (RUL) estimation. Wind direction signals, however, are nonlinear and non-stationary, and the 0 ° / 360 ° boundary jump causes error accumulation in multi-step forecasting. This paper proposes an adaptive frequency decomposition framework with a heterogeneous Sequence-to-Sequence (Seq2Seq)–Kolmogorov-Arnold Network (KAN) dual-path network. First, sine/cosine encoding eliminates the boundary discontinuity. Second, Fast Fourier Transform (FFT)-based adaptive decomposition separates the signal into low-frequency trend and high-frequency fluctuation components using a joint cumulative energy criterion ( η = 0.95 ) . Third, a Seq2Seq Long Short-Term Memory (LSTM) with temporal attention predicts the low-frequency trend, a KAN with B-spline activations reconstructs the high-frequency dynamics, and four-quadrant arctangent and modulo operations guarantee physically valid angle outputs. All reported metrics use a fully autoregressive decoder (no teacher forcing at inference). On wind farm Supervisory Control and Data Acquisition (SCADA) data (86,370 samples at 1 Hz, one utility-scale turbine, approximately 24 h), the method achieves a Root Mean Squared Error (RMSE) of 1.117 ° , a Mean Absolute Error (MAE) of 0.836 ° , and R 2 of 0.977 for 10-step-ahead prediction, reducing RMSE by 64.4 % relative to Informer, 51.6 % relative to ARIMA, and 68.1 % relative to a single KAN. Against the strongest baseline, a Seq2Seq + Wavelet Neural Network (WNN) ensemble sharing the same decomposition, the proposed model is significantly more accurate ( 1.117 ° versus 1.202 ° ; Diebold–Mariano p < 0.001 ); across five independent retraining seeds it is on average more accurate ( 1.109 ° ± 0.013 ° versus 1.161 ° ± 0.048 ° ) and 3.7 times more stable across seeds, although the seed-averaged gap is not significant at the seed level (paired t -test p = 0.10 , Wilcoxon p = 0.13 , n = 5 ). The learnable KAN branch also provides an inspectable and prunable high-frequency model, and ablation studies confirm the contributions of high-frequency modeling and of the intrinsic physical constraint (Sections 3.6 and 4.4). The study is a methodological feasibility analysis on one turbine over one diurnal cycle; it does not include downstream fault-detection or RUL experiments, and multi-site, multi-season validation is identified as future work.",
+    "authors": [
+      "Shuo Ni",
+      "Siyuan Jing",
+      "Yong Zou",
+      "Haonan Cui"
+    ],
+    "source": "Crossref",
+    "venue": "Frontiers in Energy Research",
+    "date": "2026-12-15",
+    "doi": "10.3389/fenrg.2026.1995258",
+    "url": "https://doi.org/10.3389/fenrg.2026.1995258",
+    "source_id": "",
+    "score": 74.0,
+    "level": "B",
+    "title_zh": "Bridging data-driven frequency decomposition and physical constraints: a heterogeneous Seq2Seq-KAN framework for wind direction prediction with implications for wind turbine prognostics",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 74.0，推荐等级 B。"
+  }
+]
