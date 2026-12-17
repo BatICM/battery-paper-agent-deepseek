@@ -1,0 +1,248 @@
+[
+  {
+    "title": "Generalizable battery health prognostics under distribution shifts",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26058007?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 89.0,
+    "level": "B",
+    "title_zh": "分布偏移条件下的可泛化电池健康预测",
+    "one_sentence": "该文关注电池健康预测模型在分布偏移条件下的泛化能力，与 SOH/RUL 跨工况、跨批次迁移直接相关。",
+    "problem": "电池健康预测模型在训练与部署数据分布不一致时性能退化，如何提升跨工况、跨批次或跨场景泛化能力。",
+    "contributions": [
+      "聚焦电池健康预测中的分布偏移问题（摘要缺失，具体方法待全文确认）",
+      "主题与 SOH/RUL 预测的泛化性和部署可靠性直接相关",
+      "可能为跨车队、跨批次健康评估提供方法参考"
+    ],
+    "bms_relevance": "强相关。电池健康预测是 BMS 云端/边缘 SOH/RUL 管理的核心问题，分布偏移直接对应现场数据跨车辆、跨工况泛化难点。",
+    "insight_for_group": "建议关注其分布偏移定义、训练/测试划分和泛化评价指标，可迁移到课题组 SOH/RUL 模型在真实车队数据上的验证设计。",
+    "reason": "B。来源为 Journal of Energy Storage，在优先列表中排第10；主题强相关，但摘要缺失，证据强度和具体创新性需全文确认，暂不建议直接定为 A。"
+  },
+  {
+    "title": "Multiscale safety analysis of thermal runaway in lithium-ion battery energy storage systems: A review from thermal runaway mechanisms to comprehensive risk assessment",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26059360?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 79.0,
+    "level": "B",
+    "title_zh": "锂离子电池储能系统热失控多尺度安全分析：从热失控机理到综合风险评估综述",
+    "one_sentence": "该综述从热失控机理出发梳理储能系统多尺度安全分析与综合风险评估框架。",
+    "problem": "锂离子电池储能系统热失控风险跨电芯、模组和系统尺度演化，缺乏从机理到系统风险评估的统一梳理。",
+    "contributions": [
+      "梳理锂离子电池热失控的多尺度机理与传播过程",
+      "总结储能系统热失控安全分析与风险评估方法",
+      "为 ESS 级安全预警和风险管控提供综述性参考"
+    ],
+    "bms_relevance": "相关。热失控早期预警和 ESS 安全运维是 BMS 安全预警的重要方向；但综述偏机理与风险评估，需关注其系统级预警和可部署性内容。",
+    "insight_for_group": "可用于补充 pack/ESS 级热失控风险链条和预警指标设计背景；若课题组做安全预警，应重点提取多尺度特征、风险指标和现场验证缺口。",
+    "reason": "B。来源为 Journal of Energy Storage（优先列表第10），主题与 ESS 安全预警相关；综述性质且摘要有限，创新性一般。"
+  },
+  {
+    "title": "From diagnostic measurements to onboard estimation: A deployment-oriented review of Lithium-ion battery state-of-health estimation",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26058172?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 77.0,
+    "level": "B",
+    "title_zh": "从诊断测量到车载估计：面向部署的锂离子电池健康状态估计综述",
+    "one_sentence": "该综述从车载部署角度梳理锂离子电池 SOH 估计从诊断测量到在线应用的方法与约束。",
+    "problem": "SOH 估计方法在实验室诊断测量与车载在线部署之间存在数据、计算和可靠性鸿沟。",
+    "contributions": [
+      "以部署为导向梳理 SOH 估计方法",
+      "连接诊断测量、特征提取与车载在线估计",
+      "讨论 SOH 估计在车载应用中的工程约束和落地问题"
+    ],
+    "bms_relevance": "强相关。SOH 估计是 BMS 健康评估和寿命管理的核心功能，车载部署视角契合 cloud/edge BMS 与现场数据需求。",
+    "insight_for_group": "建议重点阅读其车载可用特征、计算资源约束和验证层级划分，可作为课题组 SOH 算法从实验数据走向 pack/车队部署的框架参考。",
+    "reason": "B。来源为 Journal of Energy Storage（优先列表第10），主题强相关；但为综述且缺少摘要，具体方法和证据强度待全文确认。"
+  },
+  {
+    "title": "A novel dual-time-scale ellipsoid bundle filtering framework integrated with tri-stream long short-term memory for uncertainty-bounded lithium-ion battery state-of-charge estimation",
+    "abstract": "",
+    "authors": [
+      "黄俊波",
+      "Zi-Yun Wang",
+      "Yan Wang",
+      "Zhekang Dong",
+      "Zhenhua Wang"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-15",
+    "doi": "10.1016/j.est.2026.126242",
+    "url": "https://doi.org/10.1016/j.est.2026.126242",
+    "source_id": "",
+    "score": 65.0,
+    "level": "B",
+    "title_zh": "融合三流长短期记忆网络的双时间尺度椭球束滤波框架用于不确定性有界锂离子电池荷电状态估计",
+    "one_sentence": "该文提出双时间尺度椭球束滤波与三流 LSTM 融合的 SOC 估计框架，强调不确定性有界估计。",
+    "problem": "锂离子电池 SOC 估计在模型不确定性和复杂动态下难以给出可靠不确定性边界。",
+    "contributions": [
+      "提出双时间尺度椭球束滤波 SOC 估计框架",
+      "融合三流 LSTM 学习电池动态特征",
+      "实现不确定性有界的 SOC 估计"
+    ],
+    "bms_relevance": "强相关。SOC 估计是 BMS 核心状态估计问题，不确定性有界输出对安全运维和车载部署有直接价值。",
+    "insight_for_group": "可关注其双时间尺度结构、椭球集员滤波与数据驱动模型的耦合方式，对课题组 SOC/SOH 不确定性量化和 physics-informed/数据驱动融合有参考价值。",
+    "reason": "B。来源为 Journal of Energy Storage（优先列表第10），主题强相关且方法有创新点；但期刊层级和验证规模一般，建议浏览全文后判断是否升级。"
+  },
+  {
+    "title": "Multiscale safety analysis of thermal runaway in lithium-ion battery energy storage systems: A review from thermal runaway mechanisms to comprehensive risk assessment",
+    "abstract": "",
+    "authors": [
+      "Zhijing Bi",
+      "Yahao Shen",
+      "Chen Yu",
+      "Cunman Zhang",
+      "Hong Lv"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-15",
+    "doi": "10.1016/j.est.2026.126272",
+    "url": "https://doi.org/10.1016/j.est.2026.126272",
+    "source_id": "",
+    "score": 61.0,
+    "level": "B",
+    "title_zh": "锂离子电池储能系统热失控多尺度安全分析：从热失控机理到综合风险评估综述",
+    "one_sentence": "该综述从热失控机理出发梳理储能系统多尺度安全分析与综合风险评估框架。",
+    "problem": "锂离子电池储能系统热失控风险跨电芯、模组和系统尺度演化，缺乏从机理到系统风险评估的统一梳理。",
+    "contributions": [
+      "梳理锂离子电池热失控的多尺度机理与传播过程",
+      "总结储能系统热失控安全分析与风险评估方法",
+      "为 ESS 级安全预警和风险管控提供综述性参考"
+    ],
+    "bms_relevance": "相关。热失控早期预警和 ESS 安全运维是 BMS 安全预警的重要方向；但综述偏机理与风险评估，需关注其系统级预警和可部署性内容。",
+    "insight_for_group": "可用于补充 pack/ESS 级热失控风险链条和预警指标设计背景；若课题组做安全预警，应重点提取多尺度特征、风险指标和现场验证缺口。",
+    "reason": "B。来源为 Journal of Energy Storage（优先列表第10），主题与 ESS 安全预警相关；综述性质且摘要有限，创新性一般。"
+  },
+  {
+    "title": "Intelligent Evolution and Prospects of Lithium-Ion Battery Fault-Diagnosis Technologies for Real-World EVs: A Review",
+    "abstract": "Reliable lithium-ion battery fault diagnosis in electric vehicles (EVs) remains challenging under variable operating conditions, aging, limited fault labels, sparse measurements, and vehicle-to-vehicle differences. This review critically examines rule-based, statistical, model-based, machine learning, and deep learning diagnostic methods from a real-world deployment perspective. Unlike reviews centered primarily on algorithm categories, it links diagnostic objectives to sensing constraints, data availability, computational requirements, and validation evidence. Representative primary studies are synthesized by battery chemistry, dataset scale, fault type, validation conditions, and reported performance. The comparison highlights why high accuracy in laboratory or simulation settings does not necessarily translate into dependable fleet operation, where false alarms, missed fault events, warning lead time, and cross-vehicle generalization are essential. Emerging approaches, including unsupervised and transfer learning, physics-informed methods, federated learning, foundation models, large language models, and digital twins, are discussed in terms of demonstrated capabilities and remaining limitations. Finally, a four-stage validation pathway is outlined, progressing from cell/module experiments through production-like pack tests and retrospective fleet analysis to prospective operational assessment. This synthesis offers practical criteria for evaluating the reliability and deployability of EV battery fault diagnosis.",
+    "authors": [
+      "Ninghao Wang",
+      "Yifeng Ren",
+      "Songyan Liu",
+      "Da Li",
+      "Jiaxuan Wang",
+      "Yang Qi",
+      "Yu Wu",
+      "Weilin Li"
+    ],
+    "source": "Crossref",
+    "venue": "Energies",
+    "date": "2026-12-16",
+    "doi": "10.3390/en19246154",
+    "url": "https://doi.org/10.3390/en19246154",
+    "source_id": "",
+    "score": 168.0,
+    "level": "B",
+    "title_zh": "真实电动汽车锂离子电池故障诊断技术的智能演进与展望综述",
+    "one_sentence": "该综述从真实车队部署视角系统评估 EV 电池故障诊断方法，强调误报、漏报、预警提前量和跨车泛化。",
+    "problem": "真实 EV 运行中工况多变、老化、故障标签稀缺、测量稀疏且车辆差异大，实验室高精度方法难以直接转化为可靠车队诊断。",
+    "contributions": [
+      "从真实部署视角比较规则、统计、模型、机器学习和深度学习方法",
+      "将诊断目标与传感约束、数据可用性、计算需求和验证证据关联",
+      "讨论无监督/迁移学习、physics-informed、联邦学习、基础模型、LLM 和数字孪生，并提出四阶段验证路径"
+    ],
+    "bms_relevance": "强相关。故障诊断与安全预警是 BMS 核心功能，且该文直接面向真实 EV 车队运行和跨车辆泛化。",
+    "insight_for_group": "对课题组 field/fleet data、故障诊断和 cloud BMS 方向很有参考价值；其四阶段验证路径可用于设计从电芯/模组实验到 pack 测试、车队回溯和前瞻运行评估的验证方案。",
+    "reason": "B。主题与真实车队故障诊断高度契合，内容框架实用；但来源 Energies 不在优先列表，证据以综述为主，故定为 B。"
+  },
+  {
+    "title": "Hardware-in-the-Loop Testing of Battery Management Systems: A Comprehensive Review of Architectures, Modeling, Fault Injection, and Validation",
+    "abstract": "Abstract Batteries in electric vehicles, energy storage, and portable electronics are all packed with Battery Management Systems (BMS) that safeguard and optimize battery performance. As the number of cells, chemistry options, and battery pack functionality increases, the validation load for embedded BMS software has grown as well. Before and after testing with physical cells, Hardware-in-the-Loop (HIL) testing has become a popular approach to validate BMS hardware and software in realistic, repeatable, and safe test scenarios. This review introduces how a BMS works, the development process, and how the HIL test bench is created and used for validation. It includes signal-level HIL, power HIL, battery cell emulation, real-time simulation platforms, governing standards, and validation workflows throughout the V-model development process. Six core models (Eqs.~1--10) for state estimation, circuit behavior, thermal and aging modeling are presented with their assumptions and explained; three illustrative simulation-based examples presented with numerical simulation results illustrate typical evaluation metrics; and open challenges and emerging directions (digital twins, AI-assisted testing, cloud-based HIL, and cross-domain HIL for vehicle-to-grid systems) are discussed.",
+    "authors": [
+      "M Siddharth",
+      "Rammohan A"
+    ],
+    "source": "Crossref",
+    "venue": "Engineering Research Express",
+    "date": "2026-12-16",
+    "doi": "10.1088/2631-8695/aecfe4",
+    "url": "https://doi.org/10.1088/2631-8695/aecfe4",
+    "source_id": "",
+    "score": 144.0,
+    "level": "B",
+    "title_zh": "电池管理系统硬件在环测试：架构、建模、故障注入与验证综合综述",
+    "one_sentence": "该综述系统梳理 BMS 硬件在环测试架构、实时建模、故障注入和 V 模型验证流程。",
+    "problem": "随着电芯数量、化学体系与 pack 功能增加，BMS 嵌入式软件验证负载上升，需要可重复、安全且接近真实工况的 HIL 测试方法。",
+    "contributions": [
+      "梳理信号级 HIL、功率 HIL、电芯模拟、实时仿真平台和相关标准",
+      "总结状态估计、电路、热与老化建模等核心模型及假设",
+      "讨论数字孪生、AI 辅助测试、云端 HIL 和 V2G 跨域 HIL 等方向"
+    ],
+    "bms_relevance": "强相关。BMS 验证与故障注入属于 BMS 工程开发和系统级安全运维的重要环节。",
+    "insight_for_group": "可为课题组 BMS 算法验证平台、故障注入实验和 pack 级 HIL 测试设计提供参考；云端 HIL 与数字孪生部分可结合 cloud BMS 方向思考。",
+    "reason": "B。主题直接面向 BMS 验证，架构和流程参考价值较强；但来源 Engineering Research Express 不在优先列表，期刊层级一般。"
+  },
+  {
+    "title": "INTELLIGENT MANAGEMENT SYSTEM FOR MODERN ELECTRICAL ENERGY STORAGE IN POWER SYSTEMS WITH A HIGH SHARE OF SOLAR GENERATION",
+    "abstract": "This paper examines the intelligent management of Battery Energy Storage Systems (BESS) integrated with solar power plants and electrical grids. A conceptual control model is proposed that combines digital monitoring of battery systems, solar power generation forecasting, and optimization of charging and discharging modes. The interaction between the Battery Management System (BMS), Power Conversion System (PCS), and Energy Management System (EMS) is examined, along with the application of machine learning techniques to forecast energy flows and assess battery state indicators, including State of Charge (SoC) and State of Health (SoH). The proposed approach aims to improve solar energy utilization, reduce peak loads and power losses, and enhance the operational flexibility of power systems.",
+    "authors": [
+      "Natalya Amurova"
+    ],
+    "source": "OpenAlex",
+    "venue": "Techscience.uz",
+    "date": "2026-12-15",
+    "doi": "10.47390/ts-v4i12y2026n25",
+    "url": "https://doi.org/10.47390/ts-v4i12y2026n25",
+    "source_id": "",
+    "score": 142.0,
+    "level": "C",
+    "title_zh": "高比例光伏电力系统中现代电化学储能智能管理系统",
+    "one_sentence": "该文提出面向光伏高渗透场景的 BESS 智能管理概念控制模型，涉及 BMS/PCS/EMS 协同和 SOC/SOH 评估。",
+    "problem": "如何协同 BMS、PCS 和 EMS，结合光伏预测与充放电优化，提高储能系统运行灵活性和光伏消纳。",
+    "contributions": [
+      "提出 BESS 与光伏、电网协同的概念控制模型",
+      "讨论 BMS/PCS/EMS 交互及机器学习用于能量流预测和 SOC/SOH 评估",
+      "以提升光伏利用率、削峰和降低损耗为目标"
+    ],
+    "bms_relevance": "边缘相关。涉及 BMS、SOC/SOH 和 ESS 系统级管理，但偏概念性 EMS 控制，缺少 BMS 核心算法与验证细节。",
+    "insight_for_group": "可作为 BESS 与 EMS 协同场景的背景参考，但对 SOH/RUL、pack inconsistency 或故障诊断的直接启发性有限。",
+    "reason": "C。主题与储能系统管理有关，但来源 Techscience.uz 层级较低、方法概念化且证据强度弱，建议仅作备选。"
+  },
+  {
+    "title": "Intelligent Energy Management System for Coordinated Power Control in a Grid-Tied EV Charging Station",
+    "abstract": "Uncoordinated electric vehicle (EV) charging increases operating costs and feeder loading, particularly at stations integrating photovoltaic (PV) generation. This paper proposes a centralized mixed-integer linear programming (MILP)–based energy management system (EMS) for a grid-tied EV charging station (EVCS) incorporating PV generation, a stationary energy storage system (ESS), and vehicle–to–grid (V2G) capability. The EMS operates over a 24-h scheduling horizon with 15-min intervals, coordinating grid power exchange, PV utilization, ESS operation, and EV charging/discharging while minimizing a composite objective comprising grid energy costs, ESS and EV battery throughput costs, and transformer insulation aging costs. PV availability, EV charging requirements, battery energy states, EV availability, electricity tariffs, and network constraints are all considered. The proposed framework is evaluated against an uncoordinated baseline and two additional operating configurations using 32 EV sessions. For the nominal day, the proposed schedule reduces gross operating cost, daily grid import energy, peak grid import, and PV curtailment by 48.52%, 37.16%, 58.52%, and 51.92%, respectively, while satisfying the 80% departure state of charge (SoC) requirement for all EVs. PV utilization increases from 81.40% to 91.06%, and 110.77 kWh/day of V2G energy is dispatched through eight participating EVs without a predefined minimum discharge energy requirement. Sensitivity analyses examine the effects of maximum power point (MPP) and non-MPP operation, EV charger ratings, and battery degradation cost coefficients. The framework is further tested over seven consecutive days with ESS energy state carryover and against a real-world EV charging workload from the Adaptive Charging Network (ACN) dataset, demonstrating the economic and feeder-level benefits of coordinated PV, ESS, and V2G operation.",
+    "authors": [
+      "Muhammad Adnan",
+      "Oh‐Min Kwon",
+      "Myungchin Kim"
+    ],
+    "source": "OpenAlex",
+    "venue": "Applied Sciences",
+    "date": "2026-12-15",
+    "doi": "10.3390/app162412406",
+    "url": "https://doi.org/10.3390/app162412406",
+    "source_id": "",
+    "score": 100.0,
+    "level": "C",
+    "title_zh": "并网电动汽车充电站协调功率控制的智能能量管理系统",
+    "one_sentence": "该文提出并网 EV 充电站 MILP 能量管理系统，协调光伏、储能 ESS、V2G 与充电负荷。",
+    "problem": "如何在高光伏渗透和 V2G 条件下协调充电站功率交换、储能运行和 EV 充放电，以降低运行成本、峰值负荷和变压器老化。",
+    "contributions": [
+      "构建含 PV、ESS 和 V2G 的 24 小时 MILP 能量管理框架",
+      "在目标函数中考虑电网能量成本、ESS/EV 电池吞吐成本和变压器绝缘老化成本",
+      "使用 32 个 EV 会话和真实充电网络工作负载进行验证与敏感性分析"
+    ],
+    "bms_relevance": "边缘相关。属于充电站/ESS 系统级能量管理，涉及电池吞吐成本和 SOC 约束，但核心不是 BMS 状态估计、故障诊断或安全预警。",
+    "insight_for_group": "可作为 V2G/充电站场景下电池吞吐成本与系统级控制的参考；对课题组电池健康建模的启发主要是降解成本如何进入系统优化目标。",
+    "reason": "C。系统级控制与电池成本有一定关联，但来源 Applied Sciences 不在优先列表，且不直接解决 BMS 核心问题，建议仅作备选。"
+  }
+]
