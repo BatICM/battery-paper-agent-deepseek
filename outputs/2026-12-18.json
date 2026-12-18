@@ -1,0 +1,342 @@
+[
+  {
+    "title": "Resistance- and State-of-Health-Aware Current Limiting for Electric-Vehicle Battery Packs: What It Buys, What It Costs, and When It Fails",
+    "abstract": "Battery management systems usually limit pack current with fixed or tabulated C-rate caps, although capacity fades and resistance rises with age. We ask what two kinds of aging knowledge buy in a current-limit law: state of health (SoH), which scales the C-rate cap, and internal resistance, which defines a voltage-feasibility bound. Controllers with matched tuning protocols are compared on a calibrated 96S22P pack model over 17 scenarios under a constraint on controller-induced power shortfall, and in a closed loop in the Powertrain Blockset reference vehicle. A coarse-grid, scenario-tuned comparison suggested that SoH scaling lowers a semi-empirical aging proxy by a median of 1.8 points, but this is an artefact: with SoH fixed within a scenario, SoH scaling only reparametrises the C-rate cap, and a finer SoH-unaware grid removed the apparent gain in 15 of 17 scenarios. At 0 °C, 70% SoH and 25% initial SoC on US06, the reference BMS and the unaware limiter spent 4.4 and 1.8 s below 3.2 V. SoH scaling alone (aware_S) reduced that time to zero. Adding the age-dependent resistance estimate (aware_RS) raised the minimum from 3.212 to 3.233 V and increased speed-tracking RMSE from 0.576 to 0.629 m/s. At the two edge-tuned reduced-model settings, a 10 mV design margin offset a 2% resistance underestimate, but only one retained the 2% shortfall allowance. These simulation results quantify a voltage–performance trade-off. Physical protection in cold, aged cells and battery lifetime remain unvalidated.",
+    "authors": [
+      "Ruhi Taş",
+      "Mansur Beştaş"
+    ],
+    "source": "Crossref",
+    "venue": "Electronics",
+    "date": "2026-12-17",
+    "doi": "10.3390/electronics15245952",
+    "url": "https://doi.org/10.3390/electronics15245952",
+    "source_id": "",
+    "score": 163.5,
+    "level": "A",
+    "title_zh": "Resistance- and State-of-Health-Aware Current Limiting for Electric-Vehicle Battery Packs: What It Buys, What It Costs, and When It Fails",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "高：与 BMS 核心任务直接相关，且来源或潜力较高，建议精读。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 163.5，推荐等级 A；期刊优先级第 11 位。"
+  },
+  {
+    "title": "Adaptive state-of-charge estimation for lithium-ion batteries using optimised filtering and machine learning",
+    "abstract": "Accurate parameter estimation for Lithium-ion Batteries (LIBs) is essential for efficient Battery Management Systems (BMS), particularly in Electric Vehicle (EV) applications. This paper presents a two-layer framework that optimises the parameters of Adaptive Forgetting Factor Recursive Least Squares (AFFRLS) and Unscented Kalman Filter (UKF) algorithms for real-time State of Charge (SoC) estimation under diverse operating conditions. In the offline layer, Particle Swarm Optimisation (PSO) is employed to determine optimal parameters across multiple drive cycles (DST, US06, FUDS, UDDS, BJDST), temperatures from −10 °C to 45 °C, and five initial SoC error levels (1%, 5%, 8%, 10%, 12%), resulting in 100 distinct operating scenarios. A compact set of five features (Mean, RMS, Kurtosis, Temperature, and Initial SoC Error) describing the expected operating condition is used to train an ensemble machine learning model, enabling lightweight prediction of the initial AFFRLS and UKF parameters from information available before operation, without retraining, while the estimator itself runs in real time. Hardware-in-the-Loop (HIL) validation demonstrates high accuracy and robustness, achieving sub-percent SoC estimation agreement with the MACCOR-recorded reference in post-convergence tracking and voltage prediction errors under 25 mV, with a total per-cycle execution time of approximately 3.5 ms, more than two orders of magnitude below the 1 s sampling period. The proposed approach provides a scalable and adaptive solution for dynamic EV battery management.",
+    "authors": [
+      "Mohamed Ali Abdelgaliel Mohamed",
+      "Tung Fai Yu",
+      "Mo'ath El‐Dalahmeh",
+      "Truong Bui",
+      "Burak Celen",
+      "Mona Faraji Niri",
+      "Thomas R. B. Grandjean"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-16",
+    "doi": "10.1016/j.est.2026.126121",
+    "url": "https://doi.org/10.1016/j.est.2026.126121",
+    "source_id": "",
+    "score": 131.0,
+    "level": "B",
+    "title_zh": "Adaptive state-of-charge estimation for lithium-ion batteries using optimised filtering and machine learning",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 131.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "A hybrid framework for lithium-ion battery state-of-health estimation with conformal prediction-based uncertainty quantification",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26059888?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 91.0,
+    "level": "B",
+    "title_zh": "A hybrid framework for lithium-ion battery state-of-health estimation with conformal prediction-based uncertainty quantification",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 91.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "A hybrid framework for lithium-ion battery state-of-health estimation with conformal prediction-based uncertainty quantification",
+    "abstract": "",
+    "authors": [
+      "Bin Li",
+      "Fan Ma",
+      "Runlong Xiao",
+      "You Wu"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-16",
+    "doi": "10.1016/j.est.2026.126324",
+    "url": "https://doi.org/10.1016/j.est.2026.126324",
+    "source_id": "",
+    "score": 73.0,
+    "level": "B",
+    "title_zh": "A hybrid framework for lithium-ion battery state-of-health estimation with conformal prediction-based uncertainty quantification",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 73.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Optimal planning of off-grid renewable electric vehicle charging stations based on demand side management and smart charging",
+    "abstract": "This paper presents a new planning scheme based on demand side management and smart charging for off-grid renewable based electric vehicle (EV) charging stations. The demand side section is driven by the data of the charging requests that are sent by the EV owners to the EV charging station central system which includes the arrival time, departure time, and requested energy. Also, the smart charging is based on delivering the requested energy to each vehicle in the charging station with minimum deviation from the designated amount of energy requested by each vehicle within the specified charging interval (between arrival and departure time) and by managing the power of each EV charger using open charge point protocol (OCPP). The developed smart charging scheme is able to distribute the available energy generated by the renewables and stored in the battery energy storage systems (BESS) between the available vehicles in the charging station with the goal of charging them in the time interval specified by the EV owners. This research also introduces a penalty policy for cases where the charging station is fined if it fails to deliver the specified energy to any vehicle. According to the demand side management and the smart charging scheme, the charging station central system specifies which vehicles can be admitted for charging according to the charging request they sent. This concept is used for sizing an off-grid renewable based charging station and the problem is formulated as a mixed integer linear programming (MILP) optimisation. In this research two types of chargers including fast chargers (7kW and 22kW) and rapid chargers (45kW and 75kW) are studied. The results illustrate the efficiency of the demand side management and smart charging scheme for managing an off-grid renewable based EV charging station, especially when dealing with low power chargers such as 7 kW chargers[AK4.1]. The results show that for the 7kW and 22kW chargers and preventing incomplete charging of vehicles (by considering high penalty coefficients) 58% and 70% of the requests are accepted[AK5.1]. The results indicate when incomplete charging is allowed (with a penalty of half the charging price per kWh) 67% and 72% of charging requests are accepted and the profit of these charging stations increase 16.8% and 0.9% respectively. For rapid chargers (45kW and 75kW), 85% and 87% of the vehicle requests are accepted respectively and for various penalties, almost all of them are charged completely.",
+    "authors": [
+      "Amirhossein Khazali",
+      "Yazan Al-Wreikat",
+      "Ewan J. Fraser",
+      "Suleiman M. Sharkh",
+      "Richard G. A. Wills",
+      "Andrew J. Cruden"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-17",
+    "doi": "10.1016/j.est.2026.125753",
+    "url": "https://doi.org/10.1016/j.est.2026.125753",
+    "source_id": "",
+    "score": 65.0,
+    "level": "B",
+    "title_zh": "Optimal planning of off-grid renewable electric vehicle charging stations based on demand side management and smart charging",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 65.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Intelligent Evolution and Prospects of Lithium-Ion Battery Fault-Diagnosis Technologies for Real-World EVs: A Review",
+    "abstract": "Reliable lithium-ion battery fault diagnosis in electric vehicles (EVs) remains challenging under variable operating conditions, aging, limited fault labels, sparse measurements, and vehicle-to-vehicle differences. This review critically examines rule-based, statistical, model-based, machine learning, and deep learning diagnostic methods from a real-world deployment perspective. Unlike reviews centered primarily on algorithm categories, it links diagnostic objectives to sensing constraints, data availability, computational requirements, and validation evidence. Representative primary studies are synthesized by battery chemistry, dataset scale, fault type, validation conditions, and reported performance. The comparison highlights why high accuracy in laboratory or simulation settings does not necessarily translate into dependable fleet operation, where false alarms, missed fault events, warning lead time, and cross-vehicle generalization are essential. Emerging approaches, including unsupervised and transfer learning, physics-informed methods, federated learning, foundation models, large language models, and digital twins, are discussed in terms of demonstrated capabilities and remaining limitations. Finally, a four-stage validation pathway is outlined, progressing from cell/module experiments through production-like pack tests and retrospective fleet analysis to prospective operational assessment. This synthesis offers practical criteria for evaluating the reliability and deployability of EV battery fault diagnosis.",
+    "authors": [
+      "Ninghao Wang",
+      "Yifeng Ren",
+      "Songyan Liu",
+      "Da Li",
+      "Jiaxuan Wang",
+      "Yang Qi",
+      "Yu Hou Wu",
+      "Weilin Li"
+    ],
+    "source": "OpenAlex",
+    "venue": "Energies",
+    "date": "2026-12-16",
+    "doi": "10.3390/en19246154",
+    "url": "https://doi.org/10.3390/en19246154",
+    "source_id": "",
+    "score": 168.0,
+    "level": "B",
+    "title_zh": "Intelligent Evolution and Prospects of Lithium-Ion Battery Fault-Diagnosis Technologies for Real-World EVs: A Review",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 168.0，推荐等级 B。"
+  },
+  {
+    "title": "Hardware-in-the-Loop Testing of Battery Management Systems: A Comprehensive Review of Architectures, Modeling, Fault Injection, and Validation",
+    "abstract": "Batteries in electric vehicles, energy storage, and portable electronics are all packed with Battery Management Systems (BMS) that safeguard and optimize battery performance. As the number of cells, chemistry options, and battery pack functionality increases, the validation load for embedded BMS software has grown as well. Before and after testing with physical cells, Hardware-in-the-Loop (HIL) testing has become a popular approach to validate BMS hardware and software in realistic, repeatable, and safe test scenarios. This review introduces how a BMS works, the development process, and how the HIL test bench is created and used for validation. It includes signal-level HIL, power HIL, battery cell emulation, real-time simulation platforms, governing standards, and validation workflows throughout the V-model development process. Six core models (Eqs.~1--10) for state estimation, circuit behavior, thermal and aging modeling are presented with their assumptions and explained; three illustrative simulation-based examples presented with numerical simulation results illustrate typical evaluation metrics; and open challenges and emerging directions (digital twins, AI-assisted testing, cloud-based HIL, and cross-domain HIL for vehicle-to-grid systems) are discussed.",
+    "authors": [
+      "M Siddharth",
+      "A. Rammohan"
+    ],
+    "source": "OpenAlex",
+    "venue": "Engineering Research Express",
+    "date": "2026-12-16",
+    "doi": "10.1088/2631-8695/aecfe4",
+    "url": "https://doi.org/10.1088/2631-8695/aecfe4",
+    "source_id": "",
+    "score": 144.0,
+    "level": "B",
+    "title_zh": "Hardware-in-the-Loop Testing of Battery Management Systems: A Comprehensive Review of Architectures, Modeling, Fault Injection, and Validation",
+    "one_sentence": "关注 pack 或车队级电池管理问题。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 144.0，推荐等级 B。"
+  },
+  {
+    "title": "Physics-Informed Multi-Timescale Impedance Feature Integration for Robust State-of-Health Estimation of Lithium-Ion Batteries",
+    "abstract": "Accurate state-of-health (SOH) estimation under coupled electrochemical degradation and changing temperature is important for battery management systems (BMS). Single-source impedance descriptors either compress the spectrum into a small set of parameters or retain a high-dimensional representation with substantial redundancy. This study develops a physics-informed feature-integration framework that combines three representations derived from the same electrochemical impedance spectroscopy (EIS) measurement: equivalent circuit model (ECM) parameters, distribution of relaxation times (DRT) descriptors, and raw impedance spectra. Permutation importance (PI) is used to remove non-informative and redundant variables while retaining descriptors that contribute to SOH prediction. The framework is evaluated with open-source aging data from four LiCoO2/graphite cells tested at 25 °C and 35 °C using cycle-stratified training and testing within each thermal condition. Among the evaluated feature and regression configurations, the fused Random Forest model gives an RMSE of 0.491% and R^2>0.99, corresponding to a 70.3% reduction in RMSE relative to the ECM-only baseline. The three representations provide complementary information: ECM parameters describe lumped physical processes, DRT descriptors resolve overlapping relaxation processes, and raw spectra preserve continuous frequency-domain changes. Their integration improves SOH tracking over the tested aging and temperature conditions, while zero-shot transfer to unseen cells remains to be established.",
+    "authors": [
+      "Hui Zhou",
+      "Xinlei Xu",
+      "Jie Zhao"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of The Electrochemical Society",
+    "date": "2026-12-16",
+    "doi": "10.1149/1945-7111/aecfb3",
+    "url": "https://doi.org/10.1149/1945-7111/aecfb3",
+    "source_id": "",
+    "score": 122.0,
+    "level": "B",
+    "title_zh": "Physics-Informed Multi-Timescale Impedance Feature Integration for Robust State-of-Health Estimation of Lithium-Ion Batteries",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 122.0，推荐等级 B。"
+  },
+  {
+    "title": "A physics-guided regularised neural network for binary state-of-charge classification of lithium-ion batteries using electrochemical impedance spectroscopy",
+    "abstract": "Accurate state-of-charge (SoC) estimation is essential for battery management systems. Many machine-learning methods treat electrochemical impedance spectroscopy (EIS) data as black-box features. This paper presents a physics-guided regularised neural network (PGNN) for binary SoC classification. Unlike a physics-informed neural network (PINN), it enforces no governing equation; a soft regularisation term encodes a qualitative electrochemical prior. Its inputs are five Randles-motivated EIS features taken over a sliding window of three neighbouring frequencies. A differentiable physics-guided loss term penalises high predicted High-SoC probabilities for high-impedance inputs, following the inverse relationship between charge-transfer resistance and SoC; consistent with Butler–Volmer kinetics, the fitted charge-transfer resistance is U-shaped in SoC, so this relationship holds only below approximately 50% SoC. The prior is therefore treated as a partially valid regulariser, and its predictive benefit is not taken as evidence of its physical validity. On a public dataset of 3,360 EIS measurements from four cells, under the principal split (test cell excluded from training but used for validation) the model attains an accuracy of 79.40%, a macro F1-score of 0.7879, and an AUC-ROC of 0.9033. Multi-seed ablations show significant contributions from the physics-guided loss and Youden-optimal thresholding (p < 0.001) but not from the sliding-window and phase-angle features. Across 10 training seeds the model is competitive with, but not superior to, tree-ensemble baselines (AUC-ROC 0.909 vs. 0.880 and 0.897 for Random Forest and Gradient Boosting; tuned Gradient Boosting attains a higher macro F1-score), and the physics-guided loss raises AUC-ROC by 0.030 over an otherwise identical network (p < 0.001). Under leave-one-cell-out validation, with the held-out cell excluded from all model selection, the mean macro F1-score is 0.729 and the physics-guided loss gives a small but significant gain. On a fully cell-disjoint split with only two training cells, the most conservative estimate for an unseen cell, macro F1 falls to 0.664 and the physics-guided loss does not significantly outperform the unregularised network. Matched control penalties lacking the impedance–SoC link give no improvement, so the benefit of the prior depends on the information it encodes and is conditional on the diversity of cells represented in training.",
+    "authors": [
+      "Amruthamsha Prashant Raju",
+      "Revanasiddappa Bandi",
+      "Gururaj Kudur Jayaprakash",
+      "Ahmed Ibrahim",
+      "Rasmiah S. Almufarij",
+      "Praveen Naik"
+    ],
+    "source": "OpenAlex",
+    "venue": "Frontiers in Chemistry",
+    "date": "2026-12-16",
+    "doi": "10.3389/fchem.2026.1982120",
+    "url": "https://doi.org/10.3389/fchem.2026.1982120",
+    "source_id": "",
+    "score": 86.0,
+    "level": "B",
+    "title_zh": "A physics-guided regularised neural network for binary state-of-charge classification of lithium-ion batteries using electrochemical impedance spectroscopy",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 86.0，推荐等级 B。"
+  },
+  {
+    "title": "Adaptive Energy Management for Sustainable Wireless Sensor Networks",
+    "abstract": "Wireless sensor networks (WSNs) support environmental monitoring, smart agriculture, healthcare, industrial automation, and infrastructure protection. Their sustained operation is constrained by limited battery capacity, uneven workload distribution, communication overhead, and the difficulty of servicing remotely deployed nodes. This paper reviews established energy-management mechanisms and develops a more explicit cross-layer decision framework that coordinates cluster-head selection, route choice, duty-cycle control, data reduction, and energy-harvesting-aware scheduling. The review compares representative protocol families in terms of their operating assumptions, control mechanisms, advantages, and limitations. Building on this comparison, the paper specifies a node-energy state model, a constrained multi-objective decision function, and four implementable procedures for cluster-head election, route selection, adaptive duty cycling, and harvesting-aware task scheduling. The framework differs from a simple collection of energy-saving techniques by defining shared state variables, decision priorities, safety constraints, and event-triggered coordination among the mechanisms. Sustainability is treated through both operational indicators and lifecycle-oriented proxies, including energy per useful delivered packet, battery replacement frequency, harvesting utilization, maintenance visits, and electronic-waste burden. The paper is conceptual and review-based: it does not report simulation or field-test results. The paper specifies a reproducible evaluation protocol to support future validation against established baselines under common network, traffic, radio, and harvesting assumptions. The proposed design provides a practical basis for implementation while making its assumptions, decision rules, trade-offs, and validation requirements explicit.",
+    "authors": [
+      "Rachna Rana"
+    ],
+    "source": "OpenAlex",
+    "venue": "International Journal of Latest Technology in Engineering Management & Applied Science",
+    "date": "2026-12-16",
+    "doi": "10.51583/ijltemas.2026.151100141",
+    "url": "https://doi.org/10.51583/ijltemas.2026.151100141",
+    "source_id": "",
+    "score": 78.0,
+    "level": "B",
+    "title_zh": "Adaptive Energy Management for Sustainable Wireless Sensor Networks",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 78.0，推荐等级 B。"
+  },
+  {
+    "title": "Multi-Source Energy Optimization Using Fuel Cells and Battery Storage for Sustainable EV Charging",
+    "abstract": "With the increasing uptake of EVs, there is a strong need for dependable, efficient, and environmentally friendly charging stations. Typically, traditional charging stations are powered by the electricity grid, which may face several problems, including electricity volatility, voltage problems, carbon emissions, and peak load stress. This project aims to tackle these challenges by designing a decentralized hybrid energy management system for a grid-interactive EV charging station, which incorporates PV generation, Battery Energy Storage Systems (BESS), Proton Exchange Membrane Fuel Cells (PEMFC), and utility grid support. The proposed architecture is based on a common DC bus configuration which enables an efficient transfer of power between different energy sources and allows for continued charging services. Adaptive energy management strategy, which is based on Line Resistance Corrected Droop Control (LRCD), is used to enable distributed energy resource power sharing coordination. PV is the main renewable energy, batteries are used for fast response to transient load fluctuations and fuel cells are used for long duration energy support when renewable energy generation is low. To improve battery life, reduce component stress and improve overall system performance, battery management and fuel cell efficiency optimization based on the State of Charge (SoC) are built in. The charging station can operate in both grid connected and islanded mode to increase system reliability and resilience when there are disturbances in the grid. The simulation and performance analyses reveal the stable DC bus voltage within the specified limits, accurate power sharing, utilization of renewable energy sources, reduction in the dependency on grid, low harmonic distortion and near unity power factor operation. The proposed hybrid charging system is a scalable, reliable and environmental friendly approach to future smart charging system and large scale transportation electrification.",
+    "authors": [
+      "D MALLESWARI M KONDALU"
+    ],
+    "source": "OpenAlex",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "date": "2026-12-16",
+    "doi": "10.5281/zenodo.25264907",
+    "url": "https://doi.org/10.5281/zenodo.25264907",
+    "source_id": "",
+    "score": 78.0,
+    "level": "B",
+    "title_zh": "Multi-Source Energy Optimization Using Fuel Cells and Battery Storage for Sustainable EV Charging",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 78.0，推荐等级 B。"
+  },
+  {
+    "title": "Acceleration, displacement and vision sensor fusion for suspension condition monitoring: from fault diagnosis to predictive maintenance",
+    "abstract": "Purpose This paper aims to organize the evidence on acceleration, displacement and vision sensing for automotive suspension condition monitoring, with emphasis on the path from component-level fault diagnosis to predictive maintenance. Design/methodology/approach Peer-reviewed studies on vibration-based classification, displacement and road-profile estimation, binocular and monocular vision, IMU sensing, sensor fusion, prognostics and digital twins were mapped into an evidence matrix. Quantitative findings were extracted into four comparison tables that distinguish accuracy from computational evidence, stability and external validity. Findings Acceleration-based classifiers report high benchmark accuracies, while a recent feature-fusion random-forest study reported 98.125%, 99.375% and 96.250% across three load conditions with an average computational time of 0.10 s. These results remain vulnerable to road, load, mounting and vehicle shifts. Displacement and observer channels provide physical interpretability, while vision adds spatial and road-preview information. Practical implications Evidence-based and probability-based predictive maintenance requires traceable sensor and service evidence, calibrated posterior risk, deployment-specific latency constraints, drift checks and external validation beyond laboratory fault classes. Originality/value The review treats sensing channels, diagnostic models, validation design and maintenance readiness as one pipeline rather than separate literatures.",
+    "authors": [
+      "Yan Duan"
+    ],
+    "source": "Crossref",
+    "venue": "Sensor Review",
+    "date": "2026-12-17",
+    "doi": "10.1108/sr-06-2026-0635",
+    "url": "https://doi.org/10.1108/sr-06-2026-0635",
+    "source_id": "",
+    "score": 78.0,
+    "level": "B",
+    "title_zh": "Acceleration, displacement and vision sensor fusion for suspension condition monitoring: from fault diagnosis to predictive maintenance",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 78.0，推荐等级 B。"
+  }
+]
