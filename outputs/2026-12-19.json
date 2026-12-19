@@ -1,0 +1,348 @@
+[
+  {
+    "title": "Resistance- and State-of-Health-Aware Current Limiting for Electric-Vehicle Battery Packs: What It Buys, What It Costs, and When It Fails",
+    "abstract": "Battery management systems usually limit pack current with fixed or tabulated C-rate caps, although capacity fades and resistance rises with age. We ask what two kinds of aging knowledge buy in a current-limit law: state of health (SoH), which scales the C-rate cap, and internal resistance, which defines a voltage-feasibility bound. Controllers with matched tuning protocols are compared on a calibrated 96S22P pack model over 17 scenarios under a constraint on controller-induced power shortfall, and in a closed loop in the Powertrain Blockset reference vehicle. A coarse-grid, scenario-tuned comparison suggested that SoH scaling lowers a semi-empirical aging proxy by a median of 1.8 points, but this is an artefact: with SoH fixed within a scenario, SoH scaling only reparametrises the C-rate cap, and a finer SoH-unaware grid removed the apparent gain in 15 of 17 scenarios. At 0 °C, 70% SoH and 25% initial SoC on US06, the reference BMS and the unaware limiter spent 4.4 and 1.8 s below 3.2 V. SoH scaling alone (aware_S) reduced that time to zero. Adding the age-dependent resistance estimate (aware_RS) raised the minimum from 3.212 to 3.233 V and increased speed-tracking RMSE from 0.576 to 0.629 m/s. At the two edge-tuned reduced-model settings, a 10 mV design margin offset a 2% resistance underestimate, but only one retained the 2% shortfall allowance. These simulation results quantify a voltage–performance trade-off. Physical protection in cold, aged cells and battery lifetime remain unvalidated.",
+    "authors": [
+      "Ruhi Taş",
+      "Mansur Beştaş"
+    ],
+    "source": "OpenAlex+Crossref",
+    "venue": "Electronics",
+    "date": "2026-12-17",
+    "doi": "10.3390/electronics15245952",
+    "url": "https://doi.org/10.3390/electronics15245952",
+    "source_id": "",
+    "score": 163.5,
+    "level": "A",
+    "title_zh": "Resistance- and State-of-Health-Aware Current Limiting for Electric-Vehicle Battery Packs: What It Buys, What It Costs, and When It Fails",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "高：与 BMS 核心任务直接相关，且来源或潜力较高，建议精读。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 163.5，推荐等级 A；期刊优先级第 11 位。"
+  },
+  {
+    "title": "Remaining Useful Life Prediction for New Energy Batteries Based on Time–Frequency Deep Learning Inference",
+    "abstract": "This paper proposes a hybrid prediction model based on time–frequency deep learning inference to tackle the challenge of accurately predicting the remaining useful life (RUL) of lithium-ion batteries by utilizing variational mode decomposition (VMD), gated recurrent unit (GRU) networks, and an attention mechanism. Specifically, the model employs VMD to decompose the battery capacity signal to reduce data complexity and noise interference. The resulting intrinsic mode functions (IMFs) provide multiscale representations of battery capacity degradation, with the low-frequency component characterizing the overall degradation trend and the intermediate- and high-frequency components capturing capacity variations at shorter temporal scales. Subsequently, incorporating the decomposed battery capacity signals and the health factor as model inputs—with battery capacity as the output—the GRU model serves as the underlying framework to learn the sequential characteristics of the input data and capture long-term dependencies. Concurrently, the attention mechanism was introduced to dynamically allocate weights, focusing on historical information most relevant to the current prediction and thereby enhancing the model’s ability to capture key information. As the model was progressively refined, the prediction accuracy for the RUL of lithium-ion batteries improved significantly. Building on this, a hybrid data normalization strategy and sliding-window temporal segmentation were employed for data preprocessing, and hyperparameters were tuned using a Bayesian optimization algorithm to optimize model training and prediction. The experimental results demonstrate that, for the CS2 series battery prediction task on the CALCE dataset, the proposed method outperforms the GRU, BiGRU, and Attention–GRU methods across multiple metrics. Furthermore, evaluations conducted separately on the NASA and Random Walk datasets indicate that the proposed method maintains stable predictive performance under different battery characteristics and more complex operating conditions, providing additional evidence of its predictive capability and robustness.",
+    "authors": [
+      "Aziguli Wulamu",
+      "Hongliang Sun",
+      "Xiaochen Wang",
+      "Lumeng Liu"
+    ],
+    "source": "OpenAlex",
+    "venue": "Electronics",
+    "date": "2026-12-17",
+    "doi": "10.3390/electronics15245950",
+    "url": "https://doi.org/10.3390/electronics15245950",
+    "source_id": "",
+    "score": 101.5,
+    "level": "A",
+    "title_zh": "Remaining Useful Life Prediction for New Energy Batteries Based on Time–Frequency Deep Learning Inference",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "高：与 BMS 核心任务直接相关，且来源或潜力较高，建议精读。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 101.5，推荐等级 A；期刊优先级第 11 位。"
+  },
+  {
+    "title": "A data-driven flow separation prediction framework integrated into a virtual reality digital twin: A case study of pumped storage inlet/outlet",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26059281?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 77.0,
+    "level": "B",
+    "title_zh": "A data-driven flow separation prediction framework integrated into a virtual reality digital twin: A case study of pumped storage inlet/outlet",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 77.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Optimal planning of off-grid renewable electric vehicle charging stations based on demand side management and smart charging",
+    "abstract": "This paper presents a new planning scheme based on demand side management and smart charging for off-grid renewable based electric vehicle (EV) charging stations. The demand side section is driven by the data of the charging requests that are sent by the EV owners to the EV charging station (EVCS) central system which includes the arrival time, departure time, and requested energy. Also, the smart charging is based on delivering the requested energy to each vehicle in the charging station with minimum deviation from the designated amount of energy requested by each vehicle within the specified charging interval (between arrival and departure time) and by managing the power of each EV charger using open charge point protocol (OCPP). The developed smart charging scheme is able to distribute the available energy generated by the renewables and stored in the battery energy storage systems (BESS) between the available vehicles in the charging station with the goal of charging them in the time interval specified by the EV owners. This research also introduces a penalty policy for cases where the charging station is fined if it fails to deliver the specified energy to any vehicle. According to the demand side management and the smart charging scheme, the charging station central system specifies which vehicles can be admitted for charging according to the charging request they sent. This concept is used for sizing an off-grid renewable based charging station and the problem is formulated as a mixed integer linear programming (MILP) optimisation. In this research two types of chargers including fast chargers (7 kW and 22 kW) and rapid chargers (45 kW and 75 kW) are studied. The results illustrate the efficiency of the demand side management and smart charging scheme for managing an off-grid renewable based EV charging station, especially when dealing with low power chargers such as 7 kW chargers. The results show that for the 7 kW and 22 kW chargers and preventing incomplete charging of vehicles (by considering high penalty coefficients) 58% and 70% of the requests are accepted. The results indicate when incomplete charging is allowed (with a penalty of half the charging price per kWh) 67% and 72% of charging requests are accepted and the profit of these charging stations increase 16.8% and 0.9% respectively. For rapid chargers (45 kW and 75 kW), 85% and 87% of the vehicle requests are accepted respectively and for various penalties, almost all of them are charged completely.",
+    "authors": [
+      "Amirhossein Khazali",
+      "Yazan Al-Wreikat",
+      "Ewan J. Fraser",
+      "Suleiman M. Sharkh",
+      "Richard G. A. Wills",
+      "Andrew J. Cruden"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-17",
+    "doi": "10.1016/j.est.2026.125753",
+    "url": "https://doi.org/10.1016/j.est.2026.125753",
+    "source_id": "",
+    "score": 65.0,
+    "level": "B",
+    "title_zh": "Optimal planning of off-grid renewable electric vehicle charging stations based on demand side management and smart charging",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 65.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Integrated design and real-time control optimization of methanol-fueled hybrid electric marine propulsion systems considering regulated and unregulated emissions",
+    "abstract": "Methanol is a promising alternative marine fuel with the potential to reduce life-cycle greenhouse gas emissions. However, exhaust from methanol engines can contain unburned methanol (CH 3 OH) and formaldehyde (HCHO), both of which can harm human health. Optimizing engine operation solely to reduce fuel consumption or CO 2 emissions can inadvertently increase emissions of these hazardous pollutants. This study develops an emission-aware framework for joint system design and real-time energy management of a hybrid electric marine propulsion system powered by spark-ignition methanol engines. The framework combines five pollutants (CO, HC, NO x , CH 3 OH, and HCHO) into an impact-based Integrated Air Quality Emission Index (IAQEI) and uses a marginal trade-off criterion to quantify the trade-off between the index and CO 2 emissions. A nested design–control co-optimization sizes the methanol engine and battery energy storage system to minimize system life-cycle cost while establishing a baseline optimal energy management strategy. For real-time operation, a battery digital twin updates the battery's estimated state of health online, and direct multi-step quantile regression learns state-of-charge envelopes from dynamic programming solutions for use in an extended model predictive controller (e-MPC). In a case study of a midsize vehicle and passenger ferry, the proposed configuration reduced mean brake-specific CH 3 OH and HCHO emissions by 34.6% and 20.3%, respectively, and well-to-wake CO 2e emissions by 5.1%, compared with a conventional mechanically driven methanol propulsion system. Under off-cycle operation and battery aging, the learning-assisted controller reduced battery degradation by up to 7.1% and mean computation time per control update by 46.1% relative to conventional e-MPC, with comparable fuel consumption. The framework supports comprehensive pollution reduction in methanol-fueled hybrid electric propulsion by combining emission-aware engine operation, optimal sizing of propulsion system components, and real-time optimal control that accounts for battery degradation and changes in vessel operating profiles.",
+    "authors": [
+      "Bo Pang",
+      "Siyang Liu",
+      "Haijia Zhu",
+      "Zuomin Dong"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Cleaner Production",
+    "date": "2026-12-17",
+    "doi": "10.1016/j.jclepro.2026.150210",
+    "url": "https://doi.org/10.1016/j.jclepro.2026.150210",
+    "source_id": "",
+    "score": 96.0,
+    "level": "B",
+    "title_zh": "Integrated design and real-time control optimization of methanol-fueled hybrid electric marine propulsion systems considering regulated and unregulated emissions",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 96.0，推荐等级 B。"
+  },
+  {
+    "title": "Edge IoT and Deep Learning-Based Framework for Industrial Safety and Predictive Maintenance",
+    "abstract": "Industrial plants increasingly depend on connected sensors, programmable controllers, mobile equipment, and machine vision to sustain production while protecting workers and assets. Yet conventional cloud-centred analytics can be poorly matched to operational technology (OT): network round trips introduce delay, raw signals and video create substantial bandwidth demand, connectivity may be intermittent, and exporting sensitive production data can conflict with governance and availability requirements. This review examines an integrated edge Internet of Things (IoT) and deep learning framework for industrial safety and predictive maintenance (PdM), treating them as related but distinct decision problems. Safety analytics must detect hazardous states quickly and support conservative intervention; PdM estimates degradation, diagnoses faults, or predicts remaining useful life (RUL) to inform maintenance planning. Their data modalities overlap, but their loss functions, acceptable latency, validation evidence, and authority to actuate differ. The paper develops a taxonomy across sensing modality, learning objective, deployment location, supervision regime, and decision authority. It reviews signal-processing and deep-learning methods for vibration, current, acoustic, thermal, and visual data; edge‚Äìcloud partitioning; compression and adaptation; multimodal fusion; uncertainty estimation; and event-to-action pathways. A reference architecture is described from sensor and PLC interfaces through an industrial edge gateway, model runtime, historian, fleet services, and human-in-the-loop maintenance and safety workflows. Comparative tables summarize model families, datasets, edge platforms, and evaluation measures. A worked case study outlines a hypothetical rotating-equipment cell combining vibration-based anomaly detection and PPE/hazard-zone monitoring, emphasizing operational safeguards and deployment evidence rather than claiming unverified performance. Across the literature, reported laboratory accuracy is not sufficient evidence of operational readiness. Domain shift, rare failures, leakage-prone data splits, class imbalance, timing constraints, and weak linkage between model outputs and maintenance or safety outcomes undermine many headline results. The review concludes that trustworthy deployment requires temporal and site-separated evaluation, calibrated uncertainty, explicit fail-safe behavior, cybersecurity-by-design, worker participation, and lifecycle monitoring. Priorities include federated and continual learning under controlled update governance, multimodal benchmarks that represent real plants, task-aware edge orchestration, and field studies that measure risk reduction and maintenance utility.",
+    "authors": [
+      "Sukhwinder Kaur Bhatia"
+    ],
+    "source": "OpenAlex",
+    "venue": "International Journal of Research and Review in Applied Science Humanities and Technology",
+    "date": "2026-12-17",
+    "doi": "10.71143/fg4xbv04",
+    "url": "https://doi.org/10.71143/fg4xbv04",
+    "source_id": "",
+    "score": 94.0,
+    "level": "B",
+    "title_zh": "Edge IoT and Deep Learning-Based Framework for Industrial Safety and Predictive Maintenance",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 94.0，推荐等级 B。"
+  },
+  {
+    "title": "Self learning energy aware wireless sensor networks with predictive energy management",
+    "abstract": "Wireless Sensor Networks (WSNs) are networked sensing infrastructures whose operational lifetime is constrained by the limited energy available at battery powered sensor nodes. Conventional energy aware protocols generally rely on predefined rules or network level learning and primarily respond to the current energy state. This paper presents a framework, a self learning energy aware framework in which each sensor node uses a lightweight Long Short Term Memory Energy Prediction Network (LSTM EPN) to forecast its energy consumption and a Deep Q Network (DQN) to make adaptive energy management decisions. The predicted consumption and Remaining Useful Life (RUL) are incorporated into the decision state, while a peer-to-peer policy transfer mechanism enables neighbouring nodes to share learned policy information. Policy sharing uses one-hop exchanges of a compact policy signature and, only when a trigger condition holds, of the 1.68 KB int8 Q-network; its communication cost, together with the memory, computation and energy cost of executing the LSTM and DQN on a microcontroller-class node, is quantified and charged to each node’s energy budget. The learning layer operates with adaptive clustering, fitness-based cluster head selection, active node scheduling, dynamic cluster reformation, data aggregation, and reliability aware active set adaptation. The framework was evaluated under five static to mobile node compositions using a 5000 round simulation horizon and compared with conventional and recent reinforcement learning based fprotocols. In the equal mix scenario, this achieved a mean throughput of 168,812 packets, a packet delivery ratio (PDR) of 92.118%, and an average end to end delay of 8.076 ms across 20 independent runs. An FND of 4548 rounds was observed, while HND and LND were not reached within the simulation horizon. Across the five scenarios, PDR ranged from 76.062% to 92.715% and delay from 7.938 to 8.100 ms. Independent EPN validation showed condition dependent prediction performance, with LSTM EPN performing better under mobility induced variation. The results demonstrate the potential of predictive energy modelling and self learning for adaptive energy management in mobile WSNs.",
+    "authors": [
+      "R. Angel Hepzibah",
+      "J. Roselin"
+    ],
+    "source": "OpenAlex",
+    "venue": "Scientific Reports",
+    "date": "2026-12-17",
+    "doi": "10.1038/s41598-026-83872-x",
+    "url": "https://doi.org/10.1038/s41598-026-83872-x",
+    "source_id": "",
+    "score": 86.0,
+    "level": "B",
+    "title_zh": "Self learning energy aware wireless sensor networks with predictive energy management",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 86.0，推荐等级 B。"
+  },
+  {
+    "title": "A high-accuracy estimation framework for the entire lifecycle state of health lithium-ion batteries based on deep features grouping synergy and TCKNet",
+    "abstract": "Abstract Accurate and rapid estimation of the state of health (SOH) of is critical for ensuring the safety and reliability of lithium-ion battery energy storage systems. However, accurate entire lifecycle SOH estimation remains challenging due to complex early-stage capacity fluctuations and capacity regeneration phenomena, which are often overlooked by conventional methods. To overcome the limitations of existing SOH estimation methods, this paper proposes a novel high-accuracy estimation framework that integrates deep features (DFs) grouping synergy with model. The framework first extracts battery DFs from cycling data and group them based on strong correlations to leverage synergistic interactions as model inputs. Then, the proposed TCKNet model employs temporal convolutional network block for preliminary temporal feature extraction, followed by Conv-Former block with dual parallel learnable convolutional kernels to enhance local spatial feature representation. Furthermore, the incorporation of Kolmogorov-Arnold networks structure improves both model interpretability and prediction accuracy. Extensive experiments on the Oxford and National Aeronautics and Space Administration battery datasets demonstrate that the proposed TCKNet based SOH estimation framework achieves a root mean square error and mean absolute percentage error below 0.004 and R 2 exceeding 0.99. These results indicate that the proposed framework outperforms existing models, offering superior accuracy and robustness for entire lifecycle SOH estimation of lithium-ion batteries.",
+    "authors": [
+      "Xinlu Wang",
+      "Zhijun Gao",
+      "Xifeng Guo",
+      "Yi Ning",
+      "Yiyang Liu"
+    ],
+    "source": "Crossref",
+    "venue": "Measurement Science and Technology",
+    "date": "2026-12-18",
+    "doi": "10.1088/1361-6501/aecd06",
+    "url": "https://doi.org/10.1088/1361-6501/aecd06",
+    "source_id": "",
+    "score": 84.0,
+    "level": "B",
+    "title_zh": "A high-accuracy estimation framework for the entire lifecycle state of health lithium-ion batteries based on deep features grouping synergy and TCKNet",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 84.0，推荐等级 B。"
+  },
+  {
+    "title": "Lithium-Ion Battery Fault Diagnosis Using Integrated Physics-Based Modeling and Data-Driven Framework",
+    "abstract": "Lithium-ion batteries are used in electric vehicles (EVs) and energy storage systems (ESSs), although their operation is threatened by faults that may lead to degradation or failure. The complexity of battery electrochemical behavior and the limited availability of labeled fault data make fault diagnosis challenging. The proposed framework uses equivalent circuit modeling, realistic fault simulations, detailed data analysis, and machine- and deep-learning methods. A second-order Thevenin equivalent circuit model is estimated using the NASA battery dataset and implemented in Simulink to model normal battery operation and faults, including internal-resistance faults and overcurrent during charging and discharging. The voltage, current, temperature, and state-of-charge data are analyzed to characterize battery behavior under fault conditions. Feature engineering is performed using correlation analysis and mutual information-based feature importance to identify variables. The prepared data is then used to train and test machine learning models such as decision trees (DT), k-nearest neighbors (KNN), support vector machines (SVM), and random forests (RF). The same prepared data is used to train and test deep learning algorithms such as one-dimensional convolutional neural networks (1D-CNN) and long short-term memory (LSTM). The CNN model outperforms the other evaluated models with an accuracy of 98.47%, precision of 98.56%, recall of 98.47%, and an F1 score of 98.47%. Based on these results, the CNN is selected for further sensitivity analysis to examine the impact of optimizers and sliding-window sizes on performance. SHAP analysis is then used to show the impact of each feature on the CNN prediction. Finally, the CNN model is implemented in a fault monitoring and response system that continuously analyzes battery measurement inputs to determine battery condition and communicates corrective measures using Controller Area Network (CAN) messages. Overall, the proposed framework demonstrates the potential of integrating physics-based battery modeling with data-driven classification and software-based fault monitoring on simulated data.",
+    "authors": [
+      "Esraa A. Abdelfattah",
+      "Hossam H. Ammar",
+      "Mohamed E. Farrag",
+      "Lobna A. Said"
+    ],
+    "source": "Crossref",
+    "venue": "Machine Learning and Knowledge Extraction",
+    "date": "2026-12-18",
+    "doi": "10.3390/make8120455",
+    "url": "https://doi.org/10.3390/make8120455",
+    "source_id": "",
+    "score": 84.0,
+    "level": "B",
+    "title_zh": "Lithium-Ion Battery Fault Diagnosis Using Integrated Physics-Based Modeling and Data-Driven Framework",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 84.0，推荐等级 B。"
+  },
+  {
+    "title": "Design and Performance Analysis of a Diesel-Electric Hybrid Propulsion System with Active Battery Thermal Management for a Platform Supply Vessel in Nigerian Offshore Waters",
+    "abstract": "Maritime decarbonisation is driving interest in diesel-electric hybrid propulsion for offshore support vessels, yet design evidence for Nigerian conditions is scarce. The combined effects of tropical ambient temperature, battery thermal management and generator–battery dispatch on platform supply vessel (PSV) performance are unquantified, and conventional dynamic positioning (DP) practice keeps a third generator idling as spinning reserve. This study designed and evaluated a diesel-electric hybrid propulsion system with an active liquid-cooled battery thermal management system (BTMS) and a rule-based energy management system (EMS) for a notional 79 m PSV operating under Gulf of Guinea conditions. Hull resistance and propulsive power were estimated with the Holtrop–Mennen method. Generator and battery energy storage system (BESS) sizing followed from a four-mode operating profile; BTMS heat load was calculated at the 1,800 kW DP contingency load; and the EMS was simulated over 24 hours including a generator failure. Calculations were implemented in MATLAB and compared with a conventional diesel-electric baseline without BESS. Brake power at the 13-knot service speed was 1,371 kW. Using an 800 kWh BESS as DP spinning reserve allowed two generators online instead of three, raising the DP generator load factor from 40.0% to 60.0%. Annual fuel use fell from 1,820.1 to 1,698.6 t and CO₂ from 5,835.2 to 5,445.7 t (6.7% each); attained CII fell from 80.0 to 74.6 g CO₂/DWT-nm. The BTMS required 97.2 kW of cooling and 3.56 kg/s of coolant flow, and battery state of charge stayed within 20–80% throughout, including the generator failure. Under the stated assumptions, an actively cooled BESS with a rule-based EMS gives a consistent 6.7% reduction in fuel and CO₂, arising entirely in DP mode. The results are a computational Nigerian-context benchmark that requires validation with measured vessel data.",
+    "authors": [
+      "Ibitoru Festus Dick",
+      "David Chisom Ukpabi",
+      "Eze Evidence Ojie"
+    ],
+    "source": "OpenAlex+Crossref",
+    "venue": "Iconic Research and Engineering Journals",
+    "date": "2026-12-17",
+    "doi": "10.64388/ire1726909",
+    "url": "https://doi.org/10.64388/ire1726909",
+    "source_id": "",
+    "score": 82.0,
+    "level": "B",
+    "title_zh": "Design and Performance Analysis of a Diesel-Electric Hybrid Propulsion System with Active Battery Thermal Management for a Platform Supply Vessel in Nigerian Offshore Waters",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 82.0，推荐等级 B。"
+  },
+  {
+    "title": "Battery Preheating Cutoff Criteria for Cold-Weather Fast Charging of Electric Vehicles: Lithium Plating, Pack Temperature Uniformity, and Energy Use",
+    "abstract": "Battery preheating can shorten a cold charging stop. The admissible charging current depends on the temperature field, state of charge and battery condition at heater shutdown. This structured narrative review links lithium-plating evidence, spatial temperature, branch current and vehicle energy accounting to charge release. Published experiments distinguish delayed plating under uniformly warmer conditions from preferential deposition at warmer locations within a nonuniform electrode. Two measured datasets were reanalyzed for time and nominal heater input to a 0 °C surface endpoint. Increasing heater power shortened warm-up in both studies, while input fell from 15.17 to 7.33 Wh in one and rose from 22.80 to 27.93 Wh in the other. In a separate two-branch simulation at a common state-of-charge target, staged release reached the target in 30.7 min versus 36.0 and 38.0 min for fixed mean and minimum temperature rules. Staged release stayed within the modeled current envelope in the base case. The combined errors outside that envelope’s calibration bounds caused exceedance. The framework specifies when to begin restricted charging, stop heating, or derate current, with separate validation requirements for cells, modules and vehicles.",
+    "authors": [
+      "Lihua Jiang",
+      "Feng Li",
+      "Huaying Qiao",
+      "Xing Wang",
+      "Xiaoming Liu",
+      "Chao Jin"
+    ],
+    "source": "Crossref",
+    "venue": "World Electric Vehicle Journal",
+    "date": "2026-12-17",
+    "doi": "10.3390/wevj17120674",
+    "url": "https://doi.org/10.3390/wevj17120674",
+    "source_id": "",
+    "score": 74.0,
+    "level": "B",
+    "title_zh": "Battery Preheating Cutoff Criteria for Cold-Weather Fast Charging of Electric Vehicles: Lithium Plating, Pack Temperature Uniformity, and Energy Use",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 74.0，推荐等级 B。"
+  },
+  {
+    "title": "Coupling digital twins with human expertise to scale-up electrochemical energy devices: present and future",
+    "abstract": "Currently, there is considerable excitement surrounding the potential of Digital Twins (DTs) for electrochemical energy devices; however, there is also significant ambiguity regarding the DT term itself. Often, it is confused with a standard mathematical model, which is simply a digital representation of a physical system. In this Perspective article, we first aim to provide a unified definition of a DT. We clarify that a true DT requires real-time, automated, and bidirectional interaction between the physical system and its digital counterpart. Furthermore, we discuss why DTs are complementary to human scientists and engineers and not their replacement. We then delve into the concept of Human-in-the-Loop (HITL), where DTs are overseen and controlled by human operators and/or where DTs are used as a copilot of human scientific intelligence. We also explore these concepts focusing specifically on the battery field, with examples in the context of research and design of battery management systems, self-driving laboratories for battery material synthesis, and battery manufacturing. While Li-ion batteries serve as the primary focus, the concepts discussed are broadly applicable to other electrochemical energy devices. Finally, we discuss the emerging opportunities regarding the implementation of advanced artificial intelligence techniques in DTs and HITL approaches for the accelerated design and optimization of electrochemical energy devices, but also we warn about the associated challenges.",
+    "authors": [
+      "Lei Qin",
+      "Victor Ramirez-Camacho",
+      "Mohammed Alabdali",
+      "Avaneesh Balasubramanian",
+      "Siwar Ben Hadj Ali",
+      "Pempa Tshering Bhutia",
+      "Imelda Cardenas‐Sierra",
+      "Maxence Desnoyers",
+      "Malaika Hussain",
+      "Rashen Lou Omongos"
+    ],
+    "source": "OpenAlex",
+    "venue": "Watt",
+    "date": "2026-12-17",
+    "doi": "10.1007/s44503-026-00029-7",
+    "url": "https://doi.org/10.1007/s44503-026-00029-7",
+    "source_id": "",
+    "score": 70.0,
+    "level": "B",
+    "title_zh": "Coupling digital twins with human expertise to scale-up electrochemical energy devices: present and future",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 70.0，推荐等级 B。"
+  }
+]
