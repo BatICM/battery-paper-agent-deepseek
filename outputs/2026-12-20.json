@@ -1,0 +1,325 @@
+[
+  {
+    "title": "Adaptive compression and high-fidelity reconstruction of battery pack data via model-guided sampling integrated with principal component analysis",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26060603?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 83.0,
+    "level": "B",
+    "title_zh": "Adaptive compression and high-fidelity reconstruction of battery pack data via model-guided sampling integrated with principal component analysis",
+    "one_sentence": "关注 pack 或车队级电池管理问题。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 83.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "A data-driven flow separation prediction framework integrated into a virtual reality digital twin: A case study of pumped storage inlet/outlet",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26059281?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 77.0,
+    "level": "B",
+    "title_zh": "A data-driven flow separation prediction framework integrated into a virtual reality digital twin: A case study of pumped storage inlet/outlet",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 77.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "High-precision parameter identification for lithium-iron-phosphate batteries in the voltage plateau region for robust state of charge fusion estimation",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X2606038X?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 71.0,
+    "level": "B",
+    "title_zh": "High-precision parameter identification for lithium-iron-phosphate batteries in the voltage plateau region for robust state of charge fusion estimation",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 71.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Thermal and hydraulic performance of a hybrid battery thermal management system using phase change material and microchannel liquid cooling",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26060561?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 69.0,
+    "level": "B",
+    "title_zh": "Thermal and hydraulic performance of a hybrid battery thermal management system using phase change material and microchannel liquid cooling",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 69.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "High-precision parameter identification for lithium-iron-phosphate batteries in the voltage plateau region for robust state of charge fusion estimation",
+    "abstract": "",
+    "authors": [
+      "Tianxiang Yang",
+      "Farong Kou",
+      "Pengtao Liu"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-18",
+    "doi": "10.1016/j.est.2026.126374",
+    "url": "https://doi.org/10.1016/j.est.2026.126374",
+    "source_id": "",
+    "score": 53.0,
+    "level": "B",
+    "title_zh": "High-precision parameter identification for lithium-iron-phosphate batteries in the voltage plateau region for robust state of charge fusion estimation",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 53.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Thermal and hydraulic performance of a hybrid battery thermal management system using phase change material and microchannel liquid cooling",
+    "abstract": "",
+    "authors": [
+      "Weihua Li",
+      "Jianyong Yin",
+      "Yujie Yu",
+      "Yongxue Zhang",
+      "Rui Ning Huang",
+      "Li Cui",
+      "田道军",
+      "Shijie Zhang"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-18",
+    "doi": "10.1016/j.est.2026.126392",
+    "url": "https://doi.org/10.1016/j.est.2026.126392",
+    "source_id": "",
+    "score": 51.0,
+    "level": "B",
+    "title_zh": "Thermal and hydraulic performance of a hybrid battery thermal management system using phase change material and microchannel liquid cooling",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 51.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "From Cell to Passport: A Data Architecture for EV Battery Remanufacturing and Repurposing",
+    "abstract": "Electric vehicle (EV) batteries are the first remanufactured product whose recovery pathways are defined in law by measurable thresholds. Under the EU Batteries Regulation (EU) 2023/1542, a battery counts as remanufactured only if its capacity is restored to at least 90% of the original rated capacity and the state of health of all its cells differs by no more than 3% from one another. Every remanufactured or repurposed battery must also carry a new digital battery passport linked to the passport of each original battery. These rules turn cell-level data, measurement uncertainty and multi-battery lineage into compliance requirements. This white paper proposes a reference data architecture for battery remanufacturing and repurposing built on a pack-module-cell identity hierarchy. It contributes (1) a taxonomy of seven data problems specific to battery recovery, (2) a six-layer architecture from battery management system (BMS) ingestion to passport issuance, (3) a hierarchical data model with a passport lineage graph that supports many-to-one battery formation, (4) eligibility rules for remanufacturing expressed over confidence bounds rather than point estimates of state of health, (5) a pathway decision model that selects re-use, remanufacturing, repurposing or recycling per battery, and (6) a mapping of the passport's tiered access rules to attribute-based access control. A worked scenario shows two retired EV packs becoming one remanufactured EV pack and one stationary storage battery, each with a compliant passport chain.",
+    "authors": [
+      "anurag gupta",
+      "Kumuda Sreenivasa"
+    ],
+    "source": "OpenAlex",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "date": "2026-12-18",
+    "doi": "10.5281/zenodo.25389284",
+    "url": "https://doi.org/10.5281/zenodo.25389284",
+    "source_id": "",
+    "score": 142.0,
+    "level": "B",
+    "title_zh": "From Cell to Passport: A Data Architecture for EV Battery Remanufacturing and Repurposing",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 142.0，推荐等级 B。"
+  },
+  {
+    "title": "A Reliability-Gated Explainable AI Framework for Lithium-Ion Battery State-of-Health Decision Support",
+    "abstract": "Battery management systems can use estimates of lithium-ion battery state of health (SOH) to plan inspection and maintenance. Incomplete measurements, unfamiliar operating conditions, and wide prediction intervals can limit the usefulness of an estimate even when the model performs well on average. This study specifies a reliability-gated framework that determines how a capacity-based SOH estimate should be communicated. It extends an earlier observation-window protocol by adding a decision layer after estimation and feature attribution. The proposed architecture checks input quality, produces a point estimate and a prediction interval, screens inputs for distribution shift, and assesses the stability of sensor-group explanations. A priority rule defines three outputs. Invalid or incomplete inputs and failed predictions trigger deferral. Excessive uncertainty, detected shift, or unavailable reliability evidence route a case to human review. Eligible estimates are reported with their uncertainty, while explanation instability is communicated as an interpretation warning. Each decision carries machine-readable reason codes and an audit record. The study's outputs are the architecture, decision rules, and a prospective validation plan. Validation will partition data by battery and reserve independent cells for testing after model development and calibration. Planned comparisons include ungated prediction, a data-quality-only policy, uncertainty-based gating, and the full framework. Evaluation will examine prediction interval coverage and width, error among reported cases, warning and deferral rates, explanation stability, and computational cost. The framework is intended to support engineering review of battery-powered equipment, including equipment used in healthcare operations. The study specifies a testable design and does not report model training, calibrated thresholds, empirical performance, or field validation. Battery protection and maintenance authorization remain with established systems and procedures.",
+    "authors": [
+      "JongMyoung Kim"
+    ],
+    "source": "OpenAlex",
+    "venue": "International Journal of Research and Innovation in Applied Science",
+    "date": "2026-12-18",
+    "doi": "10.51584/ijrias.2026.11120024",
+    "url": "https://doi.org/10.51584/ijrias.2026.11120024",
+    "source_id": "",
+    "score": 118.0,
+    "level": "B",
+    "title_zh": "A Reliability-Gated Explainable AI Framework for Lithium-Ion Battery State-of-Health Decision Support",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 118.0，推荐等级 B。"
+  },
+  {
+    "title": "Advanced Health Monitoring and Remaining Useful Life Estimation of Second-Life Li-ion Batteries for Sustainable Energy Systems: A Low-Cost IoT Approach",
+    "abstract": "This paper presents an IoT-based system for monitoring and preliminary health assessment of second-life lithium-ion batteries for sustainable energy applications. The proposed prototype integrates an ESP32 microcontroller with INA219 voltage and current sensing and a DS18B20 temperature sensor to acquire battery operating parameters. The acquired measurements are processed to calculate battery percentage, a rule-based battery health indicator, and a simplified Remaining Useful Life (RUL) indicator using the implemented methodology. Based on the calculated health indicator, the system categorizes the battery into Healthy, Second-Life, and End-of-Life conditions and provides an application recommendation. A relay-based interface is incorporated for the intended LED lighting application. The monitored parameters and computed indicators are transmitted through Wi-Fi to Firebase Realtime Database and visualized using the VoltGuard web dashboard. The prototype demonstrates the integration of sensing, embedded processing, cloud communication, and remote visualization. However, the calculated health indicator is not equivalent to experimentally measured, capacity-based State of Health (SOH), and the simplified RUL indicator is not a validated prediction of actual remaining cycle life. The results therefore represent preliminary prototype-level assessment, with controlled charge-discharge testing and long-term degradation analysis required for further validation.",
+    "authors": [
+      "Trisha N",
+      "Aishwarya N B",
+      "Vismaya P",
+      "Chandan Krishna",
+      "Ravi J"
+    ],
+    "source": "OpenAlex",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "date": "2026-12-18",
+    "doi": "10.5281/zenodo.25369240",
+    "url": "https://doi.org/10.5281/zenodo.25369240",
+    "source_id": "",
+    "score": 114.0,
+    "level": "B",
+    "title_zh": "Advanced Health Monitoring and Remaining Useful Life Estimation of Second-Life Li-ion Batteries for Sustainable Energy Systems: A Low-Cost IoT Approach",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 114.0，推荐等级 B。"
+  },
+  {
+    "title": "LFP Battery Lifecycle O&M in 2026: 80-90% Lithium Recovery, 60-80% SOH Screening, and 6,000+ Cycle BESS",
+    "abstract": "Effective 2026 operations and maintenance for LFP Battery Energy Storage Systems (BESS) and battery recycling plants depends on disciplined chemistry sorting, 60-80% state-of-health (SOH) screening prior to shredding, and hydrometallurgical lines targeting 80-90% lithium recovery. Treating recycling readiness and serial-level traceability as active lifecycle workflows—rather than end-of-life afterthoughts—keeps stationary assets compliant and technically recoverable across multi-year service. Core Technical and Lifecycle Benchmarks LFP recovery targets: Advanced hydrometallurgical lines target 80-90% lithium recovery (with hybrid routes targeting 75-90%), focusing on lithium salts, copper, aluminum, and graphite. Stationary BESS duty profile: LFP-based BESS assets support 6,000+ cycles and 90% depth of discharge for daily cycling in grid, commercial, mining, telecom, and renewable integration roles. Dual feedstock timelines: Near-term manufacturing scrap represents 5-10% of cell production during ramp-up phases, whereas retired packs arrive with a lag of 6-15 years for vehicles and 8-20 years for stationary storage. Feedstock sorting sensitivity: Separating LFP, NMC, and lead-acid streams at collection prevents contamination; mixed feed can degrade recovered material quality and raise reagent consumption by 5-15%. Utilization discipline: Recycling plant operating performance is tightly linked to utilization across the 60-90% range, with stronger stability when utilization stays above 70-80%. Operations, Maintenance, and Compliance Controls Pre-shredding SOH screening: Packs retaining 60-80% SOH should be screened and safety-tested before dismantling to determine whether lower-duty second-life service in backup power or telecom applications is viable. Plant O&M scope: Turnkey recycling operations require integrated discharge, dismantling, shredding, black-mass refining, chemical handling, fire protection, hazardous goods transport protocols, and wastewater treatment controls tracked per ton of feed. Traceability and standards: Serialized module records, dismantling documentation, spare parts support, and take-back clauses prepare operators for 2027-2030 digital battery passport and recycled content rules alongside UL 1973, IEC 62619, and IEEE 1547 frameworks. Illustrative storage workflow: In an illustrative 1.5MWh LFP BESS EV-charging buffer deployment deferring grid upgrades by 12-24 months, module serialization streamlines routing into certified second-life or material recovery channels. Process Fit and Operational Boundaries When hydrometallurgy fits: Best suited for LFP-heavy streams requiring 80-90% lithium recovery to battery-grade lithium carbonate or lithium phosphate purity, provided chemical handling and wastewater treatment capacity are in place. When alternative routes do or do not fit: Pyrometallurgy tolerates mixed feeds but often loses lithium to slag, making it unsuitable as a standalone LFP lithium-recovery line. Direct recycling can reduce processing steps only when feedstock chemistry is tightly sorted and contamination is strictly controlled; second-life reuse fits lower-duty stationary roles only after safety testing, balancing, and warranty limits are verified. Source: https://solartodo.com/knowledge/battery-recycling-market-data-2026-lfp-recovery-rates-circular-economy-outlook Figures attached to this record: EN-PV-C442_01.jpg, EN-PV-C442_02.jpg.",
+    "authors": [
+      "SOLARTODO LIMITED"
+    ],
+    "source": "OpenAlex",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "date": "2026-12-18",
+    "doi": "10.5281/zenodo.25400222",
+    "url": "https://doi.org/10.5281/zenodo.25400222",
+    "source_id": "",
+    "score": 108.0,
+    "level": "B",
+    "title_zh": "LFP Battery Lifecycle O&M in 2026: 80-90% Lithium Recovery, 60-80% SOH Screening, and 6,000+ Cycle BESS",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 108.0，推荐等级 B。"
+  },
+  {
+    "title": "Electrification Challenges and Fuzzy Adaptive Power Management for Solar-Powered Hybrid Energy Storage Systems in Sustainable Backwater Houseboats",
+    "abstract": "The increasing ecological sensitivity of backwater regions has driven an urgent need for sustainable alternatives to conventional fossil-fuel-powered houseboats. This study addresses the challenges of retrofitting the existing fleet of boats by replacing conventional propulsion systems with advanced electric propulsion technology, integrated with solar PV support, to achieve zero-emission operation and promote sustainable backwater tourism. An extensive site survey was conducted to evaluate the hydrodynamic resistance, operational parameters, and electrical requirements of a typical 2 BHK houseboat. The outcomes were used to develop a comprehensive system model for analyzing power and energy demand under different operating conditions. According to the simulation outcomes, the electrical parameters and subsystem requirements for the electrification of the houseboat were determined. A solar-assisted electric houseboat prototype integrating solar PV, BESS, and supporting electrical subsystems was developed and experimentally validated through field trials. However, its major limitation was the high battery capacity requirement for extended operation. This challenge was addressed by proposing a semi-active hybrid energy storage system (HESS) integrating batteries and supercapacitors (SCs). Considering the operational characteristics of the system, a rule-based adaptive fuzzy controller with a filtering technique was proposed and evaluated as the supervisory controller of the HESS. The proposed system optimizes power sharing among solar PV, battery, and SC, reducing battery stress and peak demand, improving overall efficiency, and extending battery life and range. The proposed approach was evaluated in simulation on a houseboat-specific drive cycle that was developed from field data, which gave a realistic basis for assessing its feasibility and its effect on energy management. A comparative BESS–HESS performance analysis demonstrated that integrating solar PV and the proposed HESS control algorithm can reduce the battery capacity requirement by 22.64%. The entire system was designed and developed in MATLAB/Simulink, and the effectiveness of the control strategy was validated through hardware-in-the-loop (HIL) testing using dSPACE and dedicated controller hardware, demonstrating good simulation–HIL agreement with errors below 3.7%.",
+    "authors": [
+      "Dhanesh Panutharayil Raghavan",
+      "R. M. Shereef"
+    ],
+    "source": "OpenAlex",
+    "venue": "Energies",
+    "date": "2026-12-18",
+    "doi": "10.3390/en19246223",
+    "url": "https://doi.org/10.3390/en19246223",
+    "source_id": "",
+    "score": 98.0,
+    "level": "B",
+    "title_zh": "Electrification Challenges and Fuzzy Adaptive Power Management for Solar-Powered Hybrid Energy Storage Systems in Sustainable Backwater Houseboats",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 98.0，推荐等级 B。"
+  },
+  {
+    "title": "A high-accuracy estimation framework for the entire lifecycle state of health lithium-ion batteries based on deep features grouping synergy and TCKNet",
+    "abstract": "Accurate and rapid estimation of the state of health (SOH) of is critical for ensuring the safety and reliability of lithium-ion battery energy storage systems. However, accurate entire lifecycle SOH estimation remains challenging due to complex early-stage capacity fluctuations and capacity regeneration phenomena, which are often overlooked by conventional methods. To overcome the limitations of existing SOH estimation methods, this paper proposes a novel high-accuracy estimation framework that integrates deep features (DFs) grouping synergy with model. The framework first extracts battery DFs from cycling data and group them based on strong correlations to leverage synergistic interactions as model inputs. Then, the proposed TCKNet model employs temporal convolutional network block for preliminary temporal feature extraction, followed by Conv-Former block with dual parallel learnable convolutional kernels to enhance local spatial feature representation. Furthermore, the incorporation of Kolmogorov-Arnold networks structure improves both model interpretability and prediction accuracy. Extensive experiments on the Oxford and National Aeronautics and Space Administration battery datasets demonstrate that the proposed TCKNet based SOH estimation framework achieves a root mean square error and mean absolute percentage error below 0.004 and R 2 exceeding 0.99. These results indicate that the proposed framework outperforms existing models, offering superior accuracy and robustness for entire lifecycle SOH estimation of lithium-ion batteries.",
+    "authors": [
+      "Xinlu Wang",
+      "Zhijun Jun Gao",
+      "Xifeng Guo",
+      "Yi Ning",
+      "Yiyang Liu"
+    ],
+    "source": "OpenAlex",
+    "venue": "Measurement Science and Technology",
+    "date": "2026-12-18",
+    "doi": "10.1088/1361-6501/aecd06",
+    "url": "https://doi.org/10.1088/1361-6501/aecd06",
+    "source_id": "",
+    "score": 84.0,
+    "level": "B",
+    "title_zh": "A high-accuracy estimation framework for the entire lifecycle state of health lithium-ion batteries based on deep features grouping synergy and TCKNet",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 84.0，推荐等级 B。"
+  }
+]
