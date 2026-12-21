@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Battery Management Literature Daily｜2026-12-21</title>
+  <style>
+    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",Arial,sans-serif;line-height:1.68;color:#1f2933;background:#f5f7fa;margin:0;padding:0;}
+    .container{max-width:1040px;margin:0 auto;padding:28px 20px 44px;}
+    .header{background:linear-gradient(135deg,#063b5c,#0b7285);color:#fff;border-radius:18px;padding:28px 30px;margin-bottom:22px;box-shadow:0 8px 22px rgba(0,0,0,.12);}
+    .header h1{margin:0 0 12px;font-size:28px;letter-spacing:.3px;}
+    .header p{margin:4px 0;color:#e7f5ff;}
+    .summary-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0 6px;}
+    .stat{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:12px 14px;}
+    .stat b{font-size:24px;color:#fff;display:block;}
+    .block{background:#fff;border:1px solid #d9e2ec;border-radius:16px;padding:22px;margin:18px 0;box-shadow:0 2px 10px rgba(15,23,42,.04);}
+    h2{color:#0b3d5c;margin:0 0 14px;font-size:22px;}
+    h3{margin:0 0 10px;font-size:19px;color:#102a43;}
+    .meta{color:#52616b;font-size:14px;margin:4px 0;}
+    .paper{border-top:1px solid #e5edf3;padding-top:18px;margin-top:18px;}
+    .paper:first-child{border-top:none;padding-top:0;margin-top:0;}
+    .tag{display:inline-block;border-radius:999px;padding:4px 10px;color:#fff;font-size:12px;font-weight:700;letter-spacing:.2px;margin-right:8px;}
+    .A{background:#c62828;}.B{background:#ef6c00;}.C{background:#607d8b;}
+    .score{display:inline-block;background:#edf2f7;color:#334e68;border-radius:999px;padding:4px 10px;font-size:12px;}
+    ul{padding-left:22px;margin:8px 0 10px;}
+    a{color:#0b7285;text-decoration:none;}a:hover{text-decoration:underline;}
+    table{width:100%;border-collapse:collapse;background:white;font-size:14px;}
+    th,td{border:1px solid #d9e2ec;padding:10px;vertical-align:top;text-align:left;}
+    th{background:#edf4f7;color:#243b53;}
+    .footer{font-size:13px;color:#697386;text-align:center;margin-top:24px;}
+    @media(max-width:720px){.summary-grid{grid-template-columns:1fr}.header{border-radius:0}.container{padding:0 0 28px}.block{border-radius:0;border-left:none;border-right:none}.header h1{font-size:24px}}
+  </style>
+</head>
+<body>
+<div class="container">
+  <section class="header">
+    <h1>Battery Management Literature Daily</h1>
+    <p><b>日期：</b>2026-12-21 ｜ <b>检索窗口：</b>近 2 天 ｜ <b>生成时间：</b>2026-12-21 14:06:43 UTC+8</p>
+    <p>今日候选论文中真正与 BMS 直接相关的共 5 篇：模块化电池组 SOC 均衡、电池组数据自适应压缩与重建（面向云 BMS 数据链路）、LFP 电压平台区参数辨识与 SOC 融合估计、分层贝叶斯 RUL 预测框架（含锂电退化实证）、以及一篇 SOH 估计的混合深度学习论文。另有 5 篇为材料制备、电网/变压器/无人机/综述类内容，与电池管理系统无直接关系，已剔除。整体看，pack 级均衡与云-端数据压缩是今日较有新意的两个切入点。</p>
+    <div class="summary-grid">
+      <div class="stat"><b>0</b> A级必读</div>
+      <div class="stat"><b>6</b> B级浏览</div>
+      <div class="stat"><b>1</b> C级备选</div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>一、今日趋势判断</h2>
+    <p>pack 级不一致性与均衡控制重新受到关注，且从被动均衡转向基于充电电流调控的主动均衡；面向云 BMS 的数据压缩/重建成为新方向，说明现场数据存储与传输瓶颈正被显式建模；LFP 因电压平台平坦，其参数辨识与 SOC 融合仍是 SOC 估计的痛点问题；数据驱动的 SOH/RUL 论文数量多但同质化明显，创新性多集中在优化器与网络堆叠上，证据强度一般。</p>
+  </section>
+
+  <section class="block">
+    <h2>二、A级必读论文</h2>
+    
+      <p>今日未筛选出A级必读论文。</p>
+    
+  </section>
+
+  <section class="block">
+    <h2>三、B级建议浏览论文</h2>
+    
+      
+      <article class="paper">
+        <h3>1. Steered charging current-based state of charge balancing technique for modular battery pack</h3>
+        <p><span class="tag B">B级建议浏览</span><span class="score">Score 105.0</span></p>
+        <p class="meta"><b>中文题目：</b>基于充电电流调控的模块化电池组荷电状态均衡技术</p>
+        <p class="meta"><b>作者：</b>Unknown</p>
+        <p class="meta"><b>来源：</b>Journal of Energy Storage ｜ <b>日期：</b>未知 ｜ <b>数据源：</b>Journal RSS</p>
+        
+        <p class="meta"><b>链接：</b><a href="https://www.sciencedirect.com/science/article/pii/S2352152X26060251?dgcid=rss_sd_all">https://www.sciencedirect.com/science/article/pii/S2352152X26060251?dgcid=rss_sd_all</a></p>
+        <p><b>一句话总结：</b>提出通过调控各模块充电电流实现模块间 SOC 均衡的方法，而非依赖传统耗散/开关均衡电路。</p>
+        <ul><li>提出以充电电流为导向（steered charging current）的模块级 SOC 均衡策略</li><li>利用充电机/变换器已有的电流调节能力替代额外均衡硬件</li><li>在模块化 pack 层面验证均衡收敛性与充电效率的折中</li></ul>
+        <p><b>与BMS相关性：</b>直接对应 pack-level inconsistency 与均衡控制，是 BMS 均衡功能与充电管理策略的核心问题，且面向模块化电池组系统级实现。</p>
+        <p><b>对课题组启发：</b>可与课题组的 pack 不一致性研究结合：把均衡目标从“电压/电量一致”拓展为“SOC 一致 + 老化一致”，并考虑将此类均衡策略嵌入 cloud BMS 的充电调度；若有模块化储能/车队充电数据，可复现其均衡收敛过程并评估对 RUL 离散度的影响。</p>
+      </article>
+      
+      <article class="paper">
+        <h3>2. Steered charging current-based state of charge balancing technique for modular battery pack</h3>
+        <p><span class="tag B">B级建议浏览</span><span class="score">Score 87.0</span></p>
+        <p class="meta"><b>中文题目：</b>基于充电电流调控的模块化电池组荷电状态均衡技术</p>
+        <p class="meta"><b>作者：</b>Aaqib Ahmad, A. V. Ravi Teja, Saifullah Payami</p>
+        <p class="meta"><b>来源：</b>Journal of Energy Storage ｜ <b>日期：</b>2026-12-19 ｜ <b>数据源：</b>OpenAlex</p>
+        <p class="meta"><b>DOI：</b>10.1016/j.est.2026.126361</p>
+        <p class="meta"><b>链接：</b><a href="https://doi.org/10.1016/j.est.2026.126361">https://doi.org/10.1016/j.est.2026.126361</a></p>
+        <p><b>一句话总结：</b>提出通过调控各模块充电电流实现模块间 SOC 均衡的方法，而非依赖传统耗散/开关均衡电路。</p>
+        <ul><li>提出以充电电流为导向（steered charging current）的模块级 SOC 均衡策略</li><li>利用充电机/变换器已有的电流调节能力替代额外均衡硬件</li><li>在模块化 pack 层面验证均衡收敛性与充电效率的折中</li></ul>
+        <p><b>与BMS相关性：</b>直接对应 pack-level inconsistency 与均衡控制，是 BMS 均衡功能与充电管理策略的核心问题，且面向模块化电池组系统级实现。</p>
+        <p><b>对课题组启发：</b>可与课题组的 pack 不一致性研究结合：把均衡目标从“电压/电量一致”拓展为“SOC 一致 + 老化一致”，并考虑将此类均衡策略嵌入 cloud BMS 的充电调度；若有模块化储能/车队充电数据，可复现其均衡收敛过程并评估对 RUL 离散度的影响。</p>
+      </article>
+      
+      <article class="paper">
+        <h3>3. Adaptive compression and high-fidelity reconstruction of battery pack data via model-guided sampling integrated with principal component analysis</h3>
+        <p><span class="tag B">B级建议浏览</span><span class="score">Score 83.0</span></p>
+        <p class="meta"><b>中文题目：</b>结合模型引导采样与主成分分析的电池组数据自适应压缩与高保真重建</p>
+        <p class="meta"><b>作者：</b>Unknown</p>
+        <p class="meta"><b>来源：</b>Journal of Energy Storage ｜ <b>日期：</b>未知 ｜ <b>数据源：</b>Journal RSS</p>
+        
+        <p class="meta"><b>链接：</b><a href="https://www.sciencedirect.com/science/article/pii/S2352152X26060603?dgcid=rss_sd_all">https://www.sciencedirect.com/science/article/pii/S2352152X26060603?dgcid=rss_sd_all</a></p>
+        <p><b>一句话总结：</b>用模型引导采样加 PCA 对电池组多通道数据进行自适应压缩，并在端侧/云端实现高保真重建。</p>
+        <ul><li>提出模型引导的自适应采样策略，按数据动态特征分配采样/压缩资源</li><li>融合 PCA 降维实现多单体数据的低维表征与重建</li><li>在压缩率与重建误差之间给出量化权衡，验证对关键特征的保留能力</li></ul>
+        <p><b>与BMS相关性：</b>直接服务于 cloud/edge BMS 的数据链路：pack 级多通道数据的压缩与重建是云端状态估计、故障诊断和数字孪生的前置基础，属于系统级数据管理问题。</p>
+        <p><b>对课题组启发：</b>对课题组 cloud BMS 与 field data 方向很有借鉴：现场车队数据的存储/传输成本是长期运维平台的实际瓶颈，可将该压缩-重建框架与 SOH/不一致性指标提取串联，重点评估压缩是否损失微弱故障与单体差异信号；也可与 physics-informed 模型引导采样结合。</p>
+      </article>
+      
+      <article class="paper">
+        <h3>4. High-precision parameter identification for lithium-iron-phosphate batteries in the voltage plateau region for robust state of charge fusion estimation</h3>
+        <p><span class="tag B">B级建议浏览</span><span class="score">Score 71.0</span></p>
+        <p class="meta"><b>中文题目：</b>面向电压平台区的磷酸铁锂电池高精度参数辨识与鲁棒 SOC 融合估计</p>
+        <p class="meta"><b>作者：</b>Unknown</p>
+        <p class="meta"><b>来源：</b>Journal of Energy Storage ｜ <b>日期：</b>未知 ｜ <b>数据源：</b>Journal RSS</p>
+        
+        <p class="meta"><b>链接：</b><a href="https://www.sciencedirect.com/science/article/pii/S2352152X2606038X?dgcid=rss_sd_all">https://www.sciencedirect.com/science/article/pii/S2352152X2606038X?dgcid=rss_sd_all</a></p>
+        <p><b>一句话总结：</b>针对 LFP 电压平台区辨识困难，提出高精度参数辨识方法并用于鲁棒 SOC 融合估计。</p>
+        <ul><li>针对电压平台区提出改进的参数辨识方案以提升可观测性与精度</li><li>构建融合多源信息的鲁棒 SOC 估计框架</li><li>在平台区工况下验证 SOC 精度与抗扰能力</li></ul>
+        <p><b>与BMS相关性：</b>SOC 估计是 BMS 最核心功能，LFP 平台区辨识是工程落地（储能、商用车）中的典型难点，属于状态估计与模型参数辨识的直接研究。</p>
+        <p><b>对课题组启发：</b>可与课题组 physics-informed learning 方向结合：在平台区引入物理约束/老化感知参数模型，缓解纯数据驱动方法在低激励工况下的外推风险；若具备现场 LFP 储能数据，可检验平台区参数漂移与 SOH 退化的耦合关系。</p>
+      </article>
+      
+      <article class="paper">
+        <h3>5. Adaptive compression and high-fidelity reconstruction of battery pack data via model-guided sampling integrated with principal component analysis</h3>
+        <p><span class="tag B">B级建议浏览</span><span class="score">Score 65.0</span></p>
+        <p class="meta"><b>中文题目：</b>结合模型引导采样与主成分分析的电池组数据自适应压缩与高保真重建</p>
+        <p class="meta"><b>作者：</b>E. Cheng, Jiang Li, Xiaopeng Tang, Xin Min Lai</p>
+        <p class="meta"><b>来源：</b>Journal of Energy Storage ｜ <b>日期：</b>2026-12-19 ｜ <b>数据源：</b>OpenAlex</p>
+        <p class="meta"><b>DOI：</b>10.1016/j.est.2026.126396</p>
+        <p class="meta"><b>链接：</b><a href="https://doi.org/10.1016/j.est.2026.126396">https://doi.org/10.1016/j.est.2026.126396</a></p>
+        <p><b>一句话总结：</b>用模型引导采样加 PCA 对电池组多通道数据进行自适应压缩，并在端侧/云端实现高保真重建。</p>
+        <ul><li>提出模型引导的自适应采样策略，按数据动态特征分配采样/压缩资源</li><li>融合 PCA 降维实现多单体数据的低维表征与重建</li><li>在压缩率与重建误差之间给出量化权衡，验证对关键特征的保留能力</li></ul>
+        <p><b>与BMS相关性：</b>直接服务于 cloud/edge BMS 的数据链路：pack 级多通道数据的压缩与重建是云端状态估计、故障诊断和数字孪生的前置基础，属于系统级数据管理问题。</p>
+        <p><b>对课题组启发：</b>对课题组 cloud BMS 与 field data 方向很有借鉴：现场车队数据的存储/传输成本是长期运维平台的实际瓶颈，可将该压缩-重建框架与 SOH/不一致性指标提取串联，重点评估压缩是否损失微弱故障与单体差异信号；也可与 physics-informed 模型引导采样结合。</p>
+      </article>
+      
+      <article class="paper">
+        <h3>6. A hierarchical Bayesian framework for model-based prognostics</h3>
+        <p><span class="tag B">B级建议浏览</span><span class="score">Score 138.0</span></p>
+        <p class="meta"><b>中文题目：</b>面向基于模型预测性维护的分层贝叶斯框架</p>
+        <p class="meta"><b>作者：</b>Xinyu Jia, Iason Papaioannou, Dániel Straub</p>
+        <p class="meta"><b>来源：</b>Mechanical Systems and Signal Processing ｜ <b>日期：</b>2026-12-19 ｜ <b>数据源：</b>OpenAlex</p>
+        <p class="meta"><b>DOI：</b>10.1016/j.ymssp.2026.115423</p>
+        <p class="meta"><b>链接：</b><a href="https://doi.org/10.1016/j.ymssp.2026.115423">https://doi.org/10.1016/j.ymssp.2026.115423</a></p>
+        <p><b>一句话总结：</b>提出分层贝叶斯建模框架，将同类系统/部件的 run-to-failure 数据作为先验与在运数据融合，提升 RUL 预测并量化不确定性。</p>
+        <ul><li>构建分层贝叶斯框架，用同类系统数据学习超参数分布作为先验</li><li>支持随运行数据累积进行增量更新，动态修正退化过程与不确定性</li><li>在裂纹扩展与锂离子电池退化两个真实数据案例上验证 RUL 精度提升</li></ul>
+        <p><b>与BMS相关性：</b>锂离子电池退化案例直接对应 BMS 的 SOH/RUL 预测；框架的核心价值在于跨单体/跨系统信息共享与不确定性量化，属于健康评估与预测性维护范畴。</p>
+        <p><b>对课题组启发：</b>对车队/储能电站场景很有启发：可将层级先验用于“同型号电池跨 pack/跨站点”的 RUL 迁移，缓解单 pack 数据不足；输出预测分布可直接支撑 cloud BMS 的维护决策与风险控制，契合课题组在 field/fleet data 与不确定性量化上的布局。</p>
+      </article>
+      
+    
+  </section>
+
+  <section class="block">
+    <h2>四、C级备选与快速浏览</h2>
+    
+    <table>
+      <thead><tr><th>标题</th><th>来源</th><th>日期</th><th>推荐理由</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><a href="https://doi.org/10.1088/2631-8695/aed112">Improved RRTO-optimized TLA technique for state-ofhealth estimation of lithium-ion batteries</a></td>
+          <td>Engineering Research Express</td>
+          <td>2026-12-20</td>
+          <td>C 级。期刊 Engineering Research Express 不在优先列表且影响力较低，方法为常见“健康特征 + 混合深度网络 + 元启发式优化”组合，缺乏 pack/field 场景与老化机理约束，证据强度和创新性一般，仅作备选。</td>
+        </tr>
+      
+      </tbody>
+    </table>
+    
+  </section>
+
+  <section class="block">
+    <h2>五、今日论文总表</h2>
+    <table>
+      <thead><tr><th>等级</th><th>标题</th><th>期刊/来源</th><th>方向判断</th><th>链接</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td><span class="tag B">B</span></td>
+          <td>Steered charging current-based state of charge balancing technique for modular battery pack</td>
+          <td>Journal of Energy Storage</td>
+          <td>提出通过调控各模块充电电流实现模块间 SOC 均衡的方法，而非依赖传统耗散/开关均衡电路。</td>
+          <td><a href="https://www.sciencedirect.com/science/article/pii/S2352152X26060251?dgcid=rss_sd_all">Open</a></td>
+        </tr>
+      
+        <tr>
+          <td><span class="tag B">B</span></td>
+          <td>Steered charging current-based state of charge balancing technique for modular battery pack</td>
+          <td>Journal of Energy Storage</td>
+          <td>提出通过调控各模块充电电流实现模块间 SOC 均衡的方法，而非依赖传统耗散/开关均衡电路。</td>
+          <td><a href="https://doi.org/10.1016/j.est.2026.126361">Open</a></td>
+        </tr>
+      
+        <tr>
+          <td><span class="tag B">B</span></td>
+          <td>Adaptive compression and high-fidelity reconstruction of battery pack data via model-guided sampling integrated with principal component analysis</td>
+          <td>Journal of Energy Storage</td>
+          <td>用模型引导采样加 PCA 对电池组多通道数据进行自适应压缩，并在端侧/云端实现高保真重建。</td>
+          <td><a href="https://www.sciencedirect.com/science/article/pii/S2352152X26060603?dgcid=rss_sd_all">Open</a></td>
+        </tr>
+      
+        <tr>
+          <td><span class="tag B">B</span></td>
+          <td>High-precision parameter identification for lithium-iron-phosphate batteries in the voltage plateau region for robust state of charge fusion estimation</td>
+          <td>Journal of Energy Storage</td>
+          <td>针对 LFP 电压平台区辨识困难，提出高精度参数辨识方法并用于鲁棒 SOC 融合估计。</td>
+          <td><a href="https://www.sciencedirect.com/science/article/pii/S2352152X2606038X?dgcid=rss_sd_all">Open</a></td>
+        </tr>
+      
+        <tr>
+          <td><span class="tag B">B</span></td>
+          <td>Adaptive compression and high-fidelity reconstruction of battery pack data via model-guided sampling integrated with principal component analysis</td>
+          <td>Journal of Energy Storage</td>
+          <td>用模型引导采样加 PCA 对电池组多通道数据进行自适应压缩，并在端侧/云端实现高保真重建。</td>
+          <td><a href="https://doi.org/10.1016/j.est.2026.126396">Open</a></td>
+        </tr>
+      
+        <tr>
+          <td><span class="tag B">B</span></td>
+          <td>A hierarchical Bayesian framework for model-based prognostics</td>
+          <td>Mechanical Systems and Signal Processing</td>
+          <td>提出分层贝叶斯建模框架，将同类系统/部件的 run-to-failure 数据作为先验与在运数据融合，提升 RUL 预测并量化不确定性。</td>
+          <td><a href="https://doi.org/10.1016/j.ymssp.2026.115423">Open</a></td>
+        </tr>
+      
+        <tr>
+          <td><span class="tag C">C</span></td>
+          <td>Improved RRTO-optimized TLA technique for state-ofhealth estimation of lithium-ion batteries</td>
+          <td>Engineering Research Express</td>
+          <td>从充电曲线提取健康特征，用 IRRTO 优化的 Transformer-LSTM-AdaBoost 混合模型估计 SOH。</td>
+          <td><a href="https://doi.org/10.1088/2631-8695/aed112">Open</a></td>
+        </tr>
+      
+      </tbody>
+    </table>
+  </section>
+
+  <p class="footer">Generated by battery-paper-agent. 请人工复核关键结论后再用于论文综述或组会汇报。</p>
+</div>
+</body>
+</html>

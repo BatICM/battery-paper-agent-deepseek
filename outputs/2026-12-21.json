@@ -1,0 +1,191 @@
+[
+  {
+    "title": "Steered charging current-based state of charge balancing technique for modular battery pack",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26060251?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 105.0,
+    "level": "B",
+    "title_zh": "基于充电电流调控的模块化电池组荷电状态均衡技术",
+    "one_sentence": "提出通过调控各模块充电电流实现模块间 SOC 均衡的方法，而非依赖传统耗散/开关均衡电路。",
+    "problem": "模块化电池组各模块初始 SOC 与老化程度不一致，导致可用容量受限、过充过放风险增加，如何在充电过程中低成本实现模块间 SOC 均衡。",
+    "contributions": [
+      "提出以充电电流为导向（steered charging current）的模块级 SOC 均衡策略",
+      "利用充电机/变换器已有的电流调节能力替代额外均衡硬件",
+      "在模块化 pack 层面验证均衡收敛性与充电效率的折中"
+    ],
+    "bms_relevance": "直接对应 pack-level inconsistency 与均衡控制，是 BMS 均衡功能与充电管理策略的核心问题，且面向模块化电池组系统级实现。",
+    "insight_for_group": "可与课题组的 pack 不一致性研究结合：把均衡目标从“电压/电量一致”拓展为“SOC 一致 + 老化一致”，并考虑将此类均衡策略嵌入 cloud BMS 的充电调度；若有模块化储能/车队充电数据，可复现其均衡收敛过程并评估对 RUL 离散度的影响。",
+    "reason": "B 级。期刊为 Journal of Energy Storage（优先列表第 10 位），pack 级 SOC 均衡主题与课题组高度相关，但论文以控制策略提出与验证为主，缺乏现场/大规模数据与老化耦合分析，创新性中等，建议浏览。候选列表中存在重复条目（RSS 与 OpenAlex 为同一文），已合并。"
+  },
+  {
+    "title": "Steered charging current-based state of charge balancing technique for modular battery pack",
+    "abstract": "",
+    "authors": [
+      "Aaqib Ahmad",
+      "A. V. Ravi Teja",
+      "Saifullah Payami"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-19",
+    "doi": "10.1016/j.est.2026.126361",
+    "url": "https://doi.org/10.1016/j.est.2026.126361",
+    "source_id": "",
+    "score": 87.0,
+    "level": "B",
+    "title_zh": "基于充电电流调控的模块化电池组荷电状态均衡技术",
+    "one_sentence": "提出通过调控各模块充电电流实现模块间 SOC 均衡的方法，而非依赖传统耗散/开关均衡电路。",
+    "problem": "模块化电池组各模块初始 SOC 与老化程度不一致，导致可用容量受限、过充过放风险增加，如何在充电过程中低成本实现模块间 SOC 均衡。",
+    "contributions": [
+      "提出以充电电流为导向（steered charging current）的模块级 SOC 均衡策略",
+      "利用充电机/变换器已有的电流调节能力替代额外均衡硬件",
+      "在模块化 pack 层面验证均衡收敛性与充电效率的折中"
+    ],
+    "bms_relevance": "直接对应 pack-level inconsistency 与均衡控制，是 BMS 均衡功能与充电管理策略的核心问题，且面向模块化电池组系统级实现。",
+    "insight_for_group": "可与课题组的 pack 不一致性研究结合：把均衡目标从“电压/电量一致”拓展为“SOC 一致 + 老化一致”，并考虑将此类均衡策略嵌入 cloud BMS 的充电调度；若有模块化储能/车队充电数据，可复现其均衡收敛过程并评估对 RUL 离散度的影响。",
+    "reason": "B 级。期刊为 Journal of Energy Storage（优先列表第 10 位），pack 级 SOC 均衡主题与课题组高度相关，但论文以控制策略提出与验证为主，缺乏现场/大规模数据与老化耦合分析，创新性中等，建议浏览。候选列表中存在重复条目（RSS 与 OpenAlex 为同一文），已合并。"
+  },
+  {
+    "title": "Adaptive compression and high-fidelity reconstruction of battery pack data via model-guided sampling integrated with principal component analysis",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26060603?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 83.0,
+    "level": "B",
+    "title_zh": "结合模型引导采样与主成分分析的电池组数据自适应压缩与高保真重建",
+    "one_sentence": "用模型引导采样加 PCA 对电池组多通道数据进行自适应压缩，并在端侧/云端实现高保真重建。",
+    "problem": "电池组多单体、高采样率数据在云端上传与长期存储中带宽/成本受限，需在压缩率与重建保真度（尤其不一致性与故障特征）之间取得平衡。",
+    "contributions": [
+      "提出模型引导的自适应采样策略，按数据动态特征分配采样/压缩资源",
+      "融合 PCA 降维实现多单体数据的低维表征与重建",
+      "在压缩率与重建误差之间给出量化权衡，验证对关键特征的保留能力"
+    ],
+    "bms_relevance": "直接服务于 cloud/edge BMS 的数据链路：pack 级多通道数据的压缩与重建是云端状态估计、故障诊断和数字孪生的前置基础，属于系统级数据管理问题。",
+    "insight_for_group": "对课题组 cloud BMS 与 field data 方向很有借鉴：现场车队数据的存储/传输成本是长期运维平台的实际瓶颈，可将该压缩-重建框架与 SOH/不一致性指标提取串联，重点评估压缩是否损失微弱故障与单体差异信号；也可与 physics-informed 模型引导采样结合。",
+    "reason": "B 级。期刊为 Journal of Energy Storage（优先列表第 10 位），主题契合云 BMS 数据管理这一新兴方向，但缺少现场大规模车队数据验证与压缩对下游诊断任务影响的系统评估，创新性偏工程化，建议浏览。候选列表中存在重复条目（RSS 与 OpenAlex 为同一文），已合并。"
+  },
+  {
+    "title": "High-precision parameter identification for lithium-iron-phosphate batteries in the voltage plateau region for robust state of charge fusion estimation",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X2606038X?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 71.0,
+    "level": "B",
+    "title_zh": "面向电压平台区的磷酸铁锂电池高精度参数辨识与鲁棒 SOC 融合估计",
+    "one_sentence": "针对 LFP 电压平台区辨识困难，提出高精度参数辨识方法并用于鲁棒 SOC 融合估计。",
+    "problem": "LFP 电池在宽 SOC 区间电压曲线平坦，模型参数辨识可观测性差、易受噪声与工况影响，导致 SOC 估计精度与鲁棒性不足。",
+    "contributions": [
+      "针对电压平台区提出改进的参数辨识方案以提升可观测性与精度",
+      "构建融合多源信息的鲁棒 SOC 估计框架",
+      "在平台区工况下验证 SOC 精度与抗扰能力"
+    ],
+    "bms_relevance": "SOC 估计是 BMS 最核心功能，LFP 平台区辨识是工程落地（储能、商用车）中的典型难点，属于状态估计与模型参数辨识的直接研究。",
+    "insight_for_group": "可与课题组 physics-informed learning 方向结合：在平台区引入物理约束/老化感知参数模型，缓解纯数据驱动方法在低激励工况下的外推风险；若具备现场 LFP 储能数据，可检验平台区参数漂移与 SOH 退化的耦合关系。",
+    "reason": "B 级。期刊为 Journal of Energy Storage（优先列表第 10 位），SOC 与参数辨识主题强相关、工程价值明确，但方法多为已有辨识+融合框架的改进，缺少现场数据与老化全周期验证，建议浏览。"
+  },
+  {
+    "title": "Adaptive compression and high-fidelity reconstruction of battery pack data via model-guided sampling integrated with principal component analysis",
+    "abstract": "",
+    "authors": [
+      "E. Cheng",
+      "Jiang Li",
+      "Xiaopeng Tang",
+      "Xin Min Lai"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-19",
+    "doi": "10.1016/j.est.2026.126396",
+    "url": "https://doi.org/10.1016/j.est.2026.126396",
+    "source_id": "",
+    "score": 65.0,
+    "level": "B",
+    "title_zh": "结合模型引导采样与主成分分析的电池组数据自适应压缩与高保真重建",
+    "one_sentence": "用模型引导采样加 PCA 对电池组多通道数据进行自适应压缩，并在端侧/云端实现高保真重建。",
+    "problem": "电池组多单体、高采样率数据在云端上传与长期存储中带宽/成本受限，需在压缩率与重建保真度（尤其不一致性与故障特征）之间取得平衡。",
+    "contributions": [
+      "提出模型引导的自适应采样策略，按数据动态特征分配采样/压缩资源",
+      "融合 PCA 降维实现多单体数据的低维表征与重建",
+      "在压缩率与重建误差之间给出量化权衡，验证对关键特征的保留能力"
+    ],
+    "bms_relevance": "直接服务于 cloud/edge BMS 的数据链路：pack 级多通道数据的压缩与重建是云端状态估计、故障诊断和数字孪生的前置基础，属于系统级数据管理问题。",
+    "insight_for_group": "对课题组 cloud BMS 与 field data 方向很有借鉴：现场车队数据的存储/传输成本是长期运维平台的实际瓶颈，可将该压缩-重建框架与 SOH/不一致性指标提取串联，重点评估压缩是否损失微弱故障与单体差异信号；也可与 physics-informed 模型引导采样结合。",
+    "reason": "B 级。期刊为 Journal of Energy Storage（优先列表第 10 位），主题契合云 BMS 数据管理这一新兴方向，但缺少现场大规模车队数据验证与压缩对下游诊断任务影响的系统评估，创新性偏工程化，建议浏览。候选列表中存在重复条目（RSS 与 OpenAlex 为同一文），已合并。"
+  },
+  {
+    "title": "A hierarchical Bayesian framework for model-based prognostics",
+    "abstract": "In prognostics and health management (PHM) of engineered systems, maintenance decisions ideally are informed by predictions of a system’s remaining useful life (RUL) based on operational data. Model-based prognostics algorithms rely on a parametric model of the system degradation process, whose parameters are learned from real-time operational data collected from the system. However, valuable information may also be available from similar systems or components, but this information is not typically utilized in PHM. In this contribution, we propose a hierarchical Bayesian modelling (HBM) framework for PHM that integrates both operational data and run-to-failure data from similar systems or components. The HBM framework uses hyperparameter distributions learned from data from similar systems or components as priors. It enables efficient updating of predictions as more information becomes available, allowing for an increasingly accurate assessment of the degradation process and its associated variability. The effectiveness of the proposed framework is demonstrated through two experimental applications involving real-world data from crack growth and lithium-ion battery degradation. Results show significant improvements in RUL prediction accuracy and demonstrate how the framework facilitates the management of uncertainty through predictive distributions.",
+    "authors": [
+      "Xinyu Jia",
+      "Iason Papaioannou",
+      "Dániel Straub"
+    ],
+    "source": "OpenAlex",
+    "venue": "Mechanical Systems and Signal Processing",
+    "date": "2026-12-19",
+    "doi": "10.1016/j.ymssp.2026.115423",
+    "url": "https://doi.org/10.1016/j.ymssp.2026.115423",
+    "source_id": "",
+    "score": 138.0,
+    "level": "B",
+    "title_zh": "面向基于模型预测性维护的分层贝叶斯框架",
+    "one_sentence": "提出分层贝叶斯建模框架，将同类系统/部件的 run-to-failure 数据作为先验与在运数据融合，提升 RUL 预测并量化不确定性。",
+    "problem": "基于模型的 RUL 预测仅依赖单台设备实时运行数据，参数学习样本不足；同类系统/部件的历史失效数据未被有效利用。",
+    "contributions": [
+      "构建分层贝叶斯框架，用同类系统数据学习超参数分布作为先验",
+      "支持随运行数据累积进行增量更新，动态修正退化过程与不确定性",
+      "在裂纹扩展与锂离子电池退化两个真实数据案例上验证 RUL 精度提升"
+    ],
+    "bms_relevance": "锂离子电池退化案例直接对应 BMS 的 SOH/RUL 预测；框架的核心价值在于跨单体/跨系统信息共享与不确定性量化，属于健康评估与预测性维护范畴。",
+    "insight_for_group": "对车队/储能电站场景很有启发：可将层级先验用于“同型号电池跨 pack/跨站点”的 RUL 迁移，缓解单 pack 数据不足；输出预测分布可直接支撑 cloud BMS 的维护决策与风险控制，契合课题组在 field/fleet data 与不确定性量化上的布局。",
+    "reason": "B 级。期刊 Mechanical Systems and Signal Processing 不在优先列表中，但在预测与健康管理（PHM）领域有较高影响力；论文以通用方法框架为主、电池仅为验证案例之一，BMS 针对性有限但方法可迁移性强，建议浏览并关注其分层先验与不确定性量化思路。"
+  },
+  {
+    "title": "Improved RRTO-optimized TLA technique for state-ofhealth estimation of lithium-ion batteries",
+    "abstract": "Abstract Accurate state of health (SOH) estimation of lithium-ion batteries (LIBs) is essential for improving battery safety, reliability, and operational efficiency. To achieve accurate SOH estimation, a hybrid model integrating the improved rapidly-exploring random tree-based optimizer (IRRTO), Transformer, long short-term memory (LSTM), and adaptive boosting (AdaBoost) is proposed. Firstly, health features (HFs) related to battery degradation are extracted from charging curves to characterize the evolution of battery aging behaviors. Secondly, Transformer and LSTM are integrated to capture global dependencies and temporal dynamics, while AdaBoost is introduced to combine multiple weak learners, forming the Transformer-LSTM-AdaBoost (TLA) model for SOH estimation. Thirdly, the proposed IRRTO algorithm incorporates a nonlinear dynamic decay factor, bidirectional adaptive differential perturbation strategy, wild-horseinspired escape strategy, and dynamic shrinkage factor to improve the exploration and exploitation capabilities during optimization. The critical parameters of the TLA model are optimized using IRRTO. Experimental results demonstrate the effectiveness of the proposed model. On the battery dataset, the proposed model achieves a mean absolute error (MAE) of 0.2518%, a mean absolute percentage error (MAPE) of 0.2793%, a root mean square error (RMSE) of 0.3318%, and a coefficient of determination (R²) of 0.9963, demonstrating high prediction accuracy and satisfactory generalization capability.",
+    "authors": [
+      "junjie li",
+      "Yanyan Li",
+      "Bo Fan",
+      "Xiaobo Hong",
+      "Liangdong Lin",
+      "Dianbo RUAN",
+      "gaofeng li"
+    ],
+    "source": "Crossref",
+    "venue": "Engineering Research Express",
+    "date": "2026-12-20",
+    "doi": "10.1088/2631-8695/aed112",
+    "url": "https://doi.org/10.1088/2631-8695/aed112",
+    "source_id": "",
+    "score": 60.0,
+    "level": "C",
+    "title_zh": "基于改进 RRTO 优化的 TLA 混合模型的锂离子电池 SOH 估计",
+    "one_sentence": "从充电曲线提取健康特征，用 IRRTO 优化的 Transformer-LSTM-AdaBoost 混合模型估计 SOH。",
+    "problem": "提升锂离子电池 SOH 估计精度与泛化能力，缓解单一网络对全局依赖与时序动态刻画不足的问题。",
+    "contributions": [
+      "从充电曲线提取与退化相关的健康特征",
+      "构建 Transformer-LSTM-AdaBoost 混合模型并用改进 IRRTO 优化超参数",
+      "在公开电池数据集上报告 MAE 约 0.25%、R² 约 0.996 的精度"
+    ],
+    "bms_relevance": "SOH 估计是 BMS 健康管理的核心任务，主题相关，但方法与验证局限于单一公开数据集的特征工程+模型堆叠。",
+    "insight_for_group": "可作为 SOH 建模的基线参考，但创新性主要在优化器改进；课题组若做 SOH/RUL，建议把重点放在跨工况/跨批次泛化与现场数据验证上，避免仅在公开数据集上比拼误差指标。",
+    "reason": "C 级。期刊 Engineering Research Express 不在优先列表且影响力较低，方法为常见“健康特征 + 混合深度网络 + 元启发式优化”组合，缺乏 pack/field 场景与老化机理约束，证据强度和创新性一般，仅作备选。"
+  }
+]
