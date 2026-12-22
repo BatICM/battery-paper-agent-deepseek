@@ -1,0 +1,331 @@
+[
+  {
+    "title": "Droop-Free Distributed Unified Controller for Battery Energy Storage Systems in DC Shipboard Microgrids",
+    "abstract": "This paper proposes a droop-free distributed unified controller to address State of Charge (SoC) imbalance, inaccurate current sharing, and bus voltage deviations in battery energy storage systems (BESSs) in DC shipboard microgrids. A nonlinear adaptive virtual resistance based on the SoC deviation is designed, while a variable adjustment factor accelerates convergence when SoC differences are small. A dynamic diffusion algorithm (DDA) is employed to obtain global average information through sparse communication, thereby reducing the communication burden. On this basis, the average virtual information state variable of each BESU is introduced to achieve coordinated optimization of average bus voltage restoration and current sharing. A small-signal model of the system is established, and system stability is analyzed using the root locus method. Experimental results on the RT-LAB platform demonstrate that the proposed strategy can simultaneously achieve SoC balancing, accurate current sharing, and average bus voltage restoration under various operating conditions, while providing faster SoC balancing and greater stability than conventional control schemes.",
+    "authors": [
+      "Kejie Liu",
+      "Jing Zhang"
+    ],
+    "source": "Crossref",
+    "venue": "Electronics",
+    "date": "2026-12-21",
+    "doi": "10.3390/electronics15246016",
+    "url": "https://doi.org/10.3390/electronics15246016",
+    "source_id": "",
+    "score": 101.5,
+    "level": "A",
+    "title_zh": "Droop-Free Distributed Unified Controller for Battery Energy Storage Systems in DC Shipboard Microgrids",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "高：与 BMS 核心任务直接相关，且来源或潜力较高，建议精读。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 101.5，推荐等级 A；期刊优先级第 11 位。"
+  },
+  {
+    "title": "Physics-informed machine learning for remaining useful life prediction of proton exchange membrane fuel cells: Degradation mechanisms, quantitative evidence, and future trends",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Renewable and Sustainable Energy Reviews",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1364032126011135?dgcid=rss_sd_all",
+    "source_id": "rss:20:Renewable and Sustainable Energy Reviews",
+    "score": 84.0,
+    "level": "B",
+    "title_zh": "Physics-informed machine learning for remaining useful life prediction of proton exchange membrane fuel cells: Degradation mechanisms, quantitative evidence, and future trends",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 84.0，推荐等级 B；期刊优先级第 17 位。"
+  },
+  {
+    "title": "Steered charging current-based state of charge balancing technique for modular battery pack",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26060251?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 105.0,
+    "level": "B",
+    "title_zh": "Steered charging current-based state of charge balancing technique for modular battery pack",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 105.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Adaptive compression and high-fidelity reconstruction of battery pack data via model-guided sampling integrated with principal component analysis",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26060603?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 83.0,
+    "level": "B",
+    "title_zh": "Adaptive compression and high-fidelity reconstruction of battery pack data via model-guided sampling integrated with principal component analysis",
+    "one_sentence": "关注 pack 或车队级电池管理问题。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 83.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Mechanically reinforced thermally insulating composite hydrogels for suppression of thermal runaway propagation and its mechanisms in LFP/NCM lithium-ion battery modules",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26060809?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 71.0,
+    "level": "B",
+    "title_zh": "Mechanically reinforced thermally insulating composite hydrogels for suppression of thermal runaway propagation and its mechanisms in LFP/NCM lithium-ion battery modules",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 71.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Design and Performance Evaluation of an ESP32-Based Battery Monitoring System for a Converted Electric Motorcycle",
+    "abstract": "This study presents the design and performance evaluation of an ESP32-based battery monitoring system for a converted electric motorcycle equipped with a 24-series lithium iron phosphate (LiFePO₄) battery pack and a JK battery management system (BMS). The proposed system acquires battery-status information through a UART interface, displays selected parameters on an LCD speedometer, monitors vehicle speed and distance using a proximity sensor, and records monitoring data remotely through Google Sheets. Experimental evaluation covered voltage measurement comparison, battery-charging behavior, data acquisition and remote logging, and vehicle energy consumption. A single-point static comparison between the BMS-reported values and a digital multimeter showed absolute differences of 0.020 V for total battery voltage and 0.003 V for average cell voltage (relative errors of 0.025% and 0.091%, respectively), i.e. agreement within the uncertainty of the reference instrument. During charging, the recorded current ranged from 6.82 to 6.84 A, while each 10-percentage-point increase in state of charge required approximately 26–27 minutes. Energy consumption estimated from SoC changes and the measured travel distances was 31.62, 31.56 and 36.28 Wh/km in Low, Mid and High modes, respectively, although the 1% SoC resolution limits the certainty of the difference between modes. These results demonstrate the feasibility of integrating local monitoring and remote data recording into a single platform. Multi-point voltage validation and direct energy measurement are identified as the main requirements for future work.",
+    "authors": [
+      "Guntur Yanuar Astono",
+      "Febrian Bintang Listianto",
+      "Isa Mahfudi Mahfudi",
+      "Isac Ilham Akbar Habibi"
+    ],
+    "source": "Crossref",
+    "venue": "Journal of Evrímata: Engineering and Physics",
+    "date": "2026-12-21",
+    "doi": "10.70822/journalofevrmata.vi.175",
+    "url": "https://doi.org/10.70822/journalofevrmata.vi.175",
+    "source_id": "",
+    "score": 134.0,
+    "level": "B",
+    "title_zh": "Design and Performance Evaluation of an ESP32-Based Battery Monitoring System for a Converted Electric Motorcycle",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 134.0，推荐等级 B。"
+  },
+  {
+    "title": "A Novel Hybrid Convolutional Recurrent Learning Approach for Lithium-Ion Battery Degradation Mechanism",
+    "abstract": "Under dynamic conditions, the estimation of battery State of Health (SoH) is crucial for the optimization of battery safety, degradation monitoring and reliability of Battery Management Systems (BMS). In this work, a hybrid Conv-LSTM-GRU network is proposed to model degradation processes and leverage temporal relationships in battery operating data. The methodology includes convolutional feature extraction, LSTM-based long-term dependency learning, and GRU-based sequential processing. The battery voltage, current, capacity degradation, and SoH variation have been analysed, simulated, and compared with an existing Convolutional Neural Network (CNN)-Recurrent Neural Network (RNN) model. The results reported above suggest that the proposed architecture exhibits voltage degradation from about 4.2V to 3.5 V and capacity loss from 2.35 Ah to 1.85 Ah. The estimated SoH decreases from approximately 100% to 75% over 600 cycles, whereas the existing model declines to approximately 60% over 800 cycles. Furthermore, the proposed model converges within 1,200 iterations, compared with 1,500 iterations for CNN-RNN. These findings indicate the potential of a hybrid architecture to improve the representation of temporal degradation and computational efficiency.",
+    "authors": [
+      "Rajesh Kumar Prakhya",
+      "Puvvula Venkata Rama Krishna"
+    ],
+    "source": "Crossref",
+    "venue": "International Journal of Electrical and Electronics Engineering",
+    "date": "2026-12-22",
+    "doi": "10.14445/23488379/ijeee-v13i12p106",
+    "url": "https://doi.org/10.14445/23488379/ijeee-v13i12p106",
+    "source_id": "",
+    "score": 102.0,
+    "level": "B",
+    "title_zh": "A Novel Hybrid Convolutional Recurrent Learning Approach for Lithium-Ion Battery Degradation Mechanism",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 102.0，推荐等级 B。"
+  },
+  {
+    "title": "From monitoring to action: A comprehensive survey of autonomous decision-making in smart aquaculture systems",
+    "abstract": "The increasing global demand for aquatic food and the tightly coupled nature of aquaculture environments are driving a transition from passive monitoring toward autonomous and closed-loop farming systems. However, current research remains fragmented across sensing, analytics, and control, with limited integration into reliable real-time operational pipelines capable of functioning under uncertainty. This survey presents a comprehensive system-level review of smart aquaculture through a unified Sense–Understand–Decide–Act (SUDA) framework that connects multimodal sensing, artificial intelligence (AI)-driven understanding, autonomous decision-making, and physical actuation. Using the SUDA framework as an organizing structure, we synthesize advances in environmental, visual, and acoustic sensing; machine learning and deep learning for prediction and state estimation; edge and hybrid edge–cloud intelligence; and autonomous decision-making strategies ranging from rule-based systems to reinforcement learning. We further examine emerging supervisory intelligence layers, including digital twins, vision-language models, and large language model-assisted reasoning for simulation-driven optimization, human–AI interaction, and operational decision support. Our analysis reveals a clear transition from monitoring-oriented systems toward closed-loop autonomy, driven by advances in multimodal perception, edge intelligence, and adaptive control. At the same time, deployment remains constrained by challenges related to robustness, scalability, interoperability, safety, and long-term field operation. By positioning existing work along an automation continuum from sensor-driven monitoring to verifiable autonomous control, this survey identifies key architectural trade-offs, deployment bottlenecks, and research gaps. Finally, we outline future directions toward scalable, trustworthy, and deployment-ready autonomous aquaculture systems.",
+    "authors": [
+      "Quynh-Hoa N Dam",
+      "Phuc H. Nguyen",
+      "Mai Phuong Tran",
+      "Cong-Son Trinh",
+      "Trung T Nguyen",
+      "Ninh N G Nguyen",
+      "Tuan-Dung Bui",
+      "Hung Ba Ngo",
+      "Cuong D Do",
+      "V Dzung"
+    ],
+    "source": "OpenAlex",
+    "venue": "Computers and Electronics in Agriculture",
+    "date": "2026-12-20",
+    "doi": "10.1016/j.compag.2026.112804",
+    "url": "https://doi.org/10.1016/j.compag.2026.112804",
+    "source_id": "",
+    "score": 70.0,
+    "level": "B",
+    "title_zh": "From monitoring to action: A comprehensive survey of autonomous decision-making in smart aquaculture systems",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 70.0，推荐等级 B。"
+  },
+  {
+    "title": "The Recourse Deficit in \"Zero-Human\" Lending: Algorithmic Accountability, Proxy Bias, and Consumer Protection in Emerging Market MSME Credit",
+    "abstract": "The Recourse Deficit in \"Zero-Human\" Lending: Algorithmic Accountability, Proxy Bias, and Consumer Protection in Emerging Market MSME Credit Author: Ajay AlandkarAffiliation: Visiting Faculty, Symbiosis College of Arts and Commerce, Pune; Independent AI Governance ResearcherDocument Type: Working Paper / PreprintKeywords: Inclusive Finance, AI Governance, Algorithmic Underwriting, MSME Credit, Consumer Protection, Recourse and Redress, Digital Public Infrastructure Abstract Artificial intelligence has fundamentally altered the unit economics of credit underwriting in emerging markets. By replacing manual loan officers with automated machine learning pipelines, digital lenders can now evaluate thousands of alternative data points and disburse collateral-free micro-loans within seconds. While models such as MYbank’s \"310\" engine demonstrate unprecedented operational scale, removing human decision-makers from the credit loop introduces a critical governance flaw: a recourse and liability deficit. When an automated model unfairly denies credit, misprices risk, or triggers aggressive collection workflows for thin-file Micro, Small, and Medium Enterprises (MSMEs), borrowers face opaque black-box systems with no meaningful explanation and no accessible pathway for redress. Focusing on emerging markets—with India’s rapidly evolving Digital Public Infrastructure (DPI) and digital lending ecosystem as a primary lens—this working paper examines three structural risks of \"zero-human\" underwriting: proxy discrimination in alternative data, the explainability and recourse void, and asymmetric lending velocity. It concludes by proposing a four-pillar \"Human-in-the-Loop\" Recourse Architecture and establishing an empirical research agenda to align algorithmic credit innovation with institutional accountability and consumer protection. 1. Introduction: The Rise of \"Zero-Human\" Credit Underwriting Across developing economies, Micro, Small, and Medium Enterprises (MSMEs) represent the primary engine of employment and local economic resilience. Yet these enterprises remain chronically underserved by formal banking institutions. Traditional relationship banking relies on physical branch infrastructure, audited financial statements, formal credit bureau histories, and physical collateral. For a small merchant, street vendor, or sole proprietor seeking a working-capital loan of $200 to $2,000, the fixed operational cost of manual human underwriting often exceeds the lender’s expected interest margin. Consequently, hundreds of millions of viable micro-entrepreneurs remain trapped in a state of \"credit invisibility,\" forced to rely on informal money lenders at predatory interest rates. Over the past decade, artificial intelligence and big data analytics have broken this unit-economics bottleneck. The benchmark for this paradigm shift is MYbank, a digital-only bank in China operating without physical branches. Built specifically to serve thin-file small businesses, farmers, and micro-merchants, MYbank pioneered the \"310\" lending rule: 3 minutes for an entrepreneur to submit an application on a smartphone, 1 second for the AI underwriting engine to evaluate risk and disburse funds, and 0 humans involved in the credit decision (World Bank & Peking University, 2021). By ingesting over 3,000 non-traditional variables—ranging from real-time payment flows to supply-chain behavior—automated engines can score creditworthiness instantaneously while maintaining non-performing loan rates near 1 percent. This technological breakthrough is rapidly replicating across the Global South. In India, the convergence of Digital Public Infrastructure (DPI)—specifically the Unified Payments Interface (UPI) and the consent-based Account Aggregator (AA) framework—with machine learning underwriting has enabled fintech lenders and Non-Banking Financial Companies (NBFCs) to extend small-ticket credit at unprecedented velocity. However, as the Center for Financial Inclusion (CFI) has consistently emphasized, technological capability does not automatically translate into equitable financial inclusion. Policy frameworks have struggled to keep pace with the shift from human-mediated banking to autonomous, algorithmic intermediation. Celebrating \"0 humans\" in the lending loop highlights operational efficiency, but it obscures a critical governance question: When an automated credit system makes an error, embeds systemic bias, or causes financial harm to a vulnerable micro-entrepreneur, who is accountable, and how does the borrower seek recourse? 2. Three Structural Risks for Credit-Invisible Borrowers While automated underwriting expands the frontier of credit access, deploying zero-human decision systems among low-income and first-time digital borrowers introduces three structural risks that threaten consumer protection and market conduct. 2.1 Proxy Discrimination in Alternative Data To score applicants who lack formal credit bureau files, AI underwriting models rely heavily on alternative digital footprints. These include mobile phone metadata (call frequency, contact list density, battery charging patterns, device model), geolocation mobility, e-commerce activity, and digital payment velocity. Although these variables appear objective, empirical evidence demonstrates that alternative data frequently acts as a hidden proxy for socioeconomic status, geography, and gender (Women’s World Banking, 2021; CFI, 2019). In emerging markets like India, sociocultural norms directly shape how women and rural entrepreneurs interact with digital devices. Women-led micro-enterprises are statistically more likely to share household smartphones, maintain smaller external contact networks, or exhibit lower geographic mobility than male counterparts. An algorithm trained on historical repayment data without rigorous fairness constraints may interpret these behavioral patterns as indicators of elevated default risk—systematically denying credit or charging higher risk premiums to women entrepreneurs despite strong underlying business viability. Simply removing explicit gender or caste labels from training datasets (\"fairness through unawareness\") fails to prevent this outcome, as complex neural networks reconstruct protected attributes through correlated digital proxies (CFI, 2021). 2.2 The Explainability and Recourse Void In traditional microfinance or community banking, a loan rejection is a conversational process. A human loan officer reviews an applicant’s cash flows, explains why an application fell short (e.g., insufficient seasonal cash reserves or missing documentation), and advises the entrepreneur on concrete steps to qualify in the future. In contrast, zero-human algorithmic underwriting creates an explainability and recourse void. Modern ensemble models and deep learning classifiers operate as opaque \"black boxes,\" synthesizing thousands of non-linear feature interactions that even the lender’s engineers cannot easily translate into plain language. When a thin-file entrepreneur is rejected in one second, they typically receive a generic automated notification stating only that they do not meet internal credit criteria. Without intelligible, actionable feedback, the borrower cannot identify whether the rejection stemmed from an actual credit weakness, an outdated data feed, or an algorithmic error. Furthermore, because no human underwriter owns the decision, customer support channels lack the authority or technical visibility to overturn or review automated denials, leaving micro-entrepreneurs with no meaningful right to contest algorithmic outcomes. 2.3 Asymmetric Speed and Predatory Velocity Finally, extreme speed in credit delivery creates a dangerous behavioral asymmetry when paired with varying levels of digital and financial literacy. Friction in traditional lending—such as reading physical contracts, discussing repayment schedules, and waiting days for approval—historically served an unintended consumer protection function: it gave borrowers time to deliberate. When an interface compresses borrowing into a three-minute mobile flow with one-second disbursement, friction disappears entirely. When combined with persuasive user-interface design (\"dark patterns\") or conversational voice agents in local dialects, frictionless lending can nudge cash-strapped micro-entrepreneurs into taking high-APR, short-tenure loans without fully grasping compounding penalty fees or automated repayment mandates. In such environments, the very speed designed to empower small businesses can accelerate over-indebtedness and financial distress.",
+    "authors": [
+      "Ajay Alandkar"
+    ],
+    "source": "OpenAlex",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "date": "2026-12-20",
+    "doi": "10.5281/zenodo.25449666",
+    "url": "https://doi.org/10.5281/zenodo.25449666",
+    "source_id": "",
+    "score": 62.0,
+    "level": "B",
+    "title_zh": "The Recourse Deficit in \"Zero-Human\" Lending: Algorithmic Accountability, Proxy Bias, and Consumer Protection in Emerging Market MSME Credit",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 62.0，推荐等级 B。"
+  },
+  {
+    "title": "Improved RRTO-optimized TLA technique for state-ofhealth estimation of lithium-ion batteries",
+    "abstract": "Accurate state of health (SOH) estimation of lithium-ion batteries (LIBs) is essential for improving battery safety, reliability, and operational efficiency. To achieve accurate SOH estimation, a hybrid model integrating the improved rapidly-exploring random tree-based optimizer (IRRTO), Transformer, long short-term memory (LSTM), and adaptive boosting (AdaBoost) is proposed. Firstly, health features (HFs) related to battery degradation are extracted from charging curves to characterize the evolution of battery aging behaviors. Secondly, Transformer and LSTM are integrated to capture global dependencies and temporal dynamics, while AdaBoost is introduced to combine multiple weak learners, forming the Transformer-LSTM-AdaBoost (TLA) model for SOH estimation. Thirdly, the proposed IRRTO algorithm incorporates a nonlinear dynamic decay factor, bidirectional adaptive differential perturbation strategy, wild-horseinspired escape strategy, and dynamic shrinkage factor to improve the exploration and exploitation capabilities during optimization. The critical parameters of the TLA model are optimized using IRRTO. Experimental results demonstrate the effectiveness of the proposed model. On the battery dataset, the proposed model achieves a mean absolute error (MAE) of 0.2518%, a mean absolute percentage error (MAPE) of 0.2793%, a root mean square error (RMSE) of 0.3318%, and a coefficient of determination (R²) of 0.9963, demonstrating high prediction accuracy and satisfactory generalization capability.",
+    "authors": [
+      "junjie li",
+      "Yanyan Li",
+      "Bo Fan",
+      "Xiaobo Hong",
+      "Liangdong Lin",
+      "Dianbo Ruan",
+      "Gaofeng Li"
+    ],
+    "source": "OpenAlex",
+    "venue": "Engineering Research Express",
+    "date": "2026-12-20",
+    "doi": "10.1088/2631-8695/aed112",
+    "url": "https://doi.org/10.1088/2631-8695/aed112",
+    "source_id": "",
+    "score": 60.0,
+    "level": "B",
+    "title_zh": "Improved RRTO-optimized TLA technique for state-ofhealth estimation of lithium-ion batteries",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 60.0，推荐等级 B。"
+  },
+  {
+    "title": "Pareto-Based Optimization of Coordinated Photovoltaic and Battery Storage Dispatch Under Extreme Summer Conditions",
+    "abstract": "This study develops a temperature-aware economic-dispatch framework for a photovoltaic (PV)–battery energy storage system (BESS) under hot Saudi summer conditions, representing the simultaneous thermal effects on demand and PV generation. Hourly meteorological data define plane-of-array irradiance and cell temperature, and an incremental temperature–load model captures the extra cooling demand of an extreme summer day. A PVsyst-style energy balance gives a maximum cell temperature of 70.88 °C and a temperature-induced PV energy loss of 94.46 MWh, or 14.96% of the ideal plane-of-array PV energy. The load-side effect raises daily demand from 6287.07 to 6744.52 MWh and the peak to 326.83 MW. Peak-constrained scheduling of a 30 MW/60 MWh BESS lowers the thermal peak from 297.22 to 283.47 MW (13.76 MW, 4.63%) at an added 28.97 cost-units/day. Cost–emission scheduling is benchmarked against a deterministic Pareto reference using MO-JAYA, MOPSO, and NSGA-II. Across 30 independent runs, the algorithms differ significantly: NSGA-II gives the strongest Pareto-front coverage and diversity, MOPSO the best generational distance and hypervolume, and MO-JAYA the lowest runtime. Sixty-four scenarios span temperature–load sensitivity, PV penetration, and BESS sizing. Coordinated PV–BESS dispatch limited heat-driven peak stress while revealing the tradeoff among peak mitigation, operating cost, and benchmark thermal emissions. The findings are mechanistic and comparative for the selected conditions and benchmark fleet; generalization to national-scale planning requires validation across locations, periods, and calibrated models.",
+    "authors": [
+      "Sulaiman Almohaimeed"
+    ],
+    "source": "Crossref",
+    "venue": "Mathematics",
+    "date": "2026-12-20",
+    "doi": "10.3390/math14244707",
+    "url": "https://doi.org/10.3390/math14244707",
+    "source_id": "",
+    "score": 56.0,
+    "level": "B",
+    "title_zh": "Pareto-Based Optimization of Coordinated Photovoltaic and Battery Storage Dispatch Under Extreme Summer Conditions",
+    "one_sentence": "关注 pack 或车队级电池管理问题。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 56.0，推荐等级 B。"
+  },
+  {
+    "title": "Predictive Speed Planning for Battery-Electric Heavy-Duty Trucks on Long Downgrades: Regenerative Charge Acceptance and Brake Thermal Constraints",
+    "abstract": "On long downgrades, automated battery-electric heavy-duty trucks can reach their brake thermal limit while following the posted speed limit. As battery state of charge (SOC) rises, declining regenerative charge acceptance shifts braking demand to the friction brakes. Braking allocation studies address a given demand but leave open which speed cap preserves thermal margin downstream. We examine feasible uniform caps, time savings from varying the cap, and route completion under parameter uncertainty. Using road preview to predict SOC and equivalent brake temperature, the planner selects the highest candidate cap with a feasible continuation to the endpoint. Multi-scenario planning requires that continuation to remain feasible in every prescribed scenario. In haul-road simulations, feasible caps depended on mass and entry SOC. Peak temperature varied nonmonotonically with the cap. The 88 t truck reached the 190 °C model threshold at the posted limit for all four entry SOCs (80–95%). Nominal rolling planning completed all four descents and reduced travel time by 23.0–32.3% relative to the highest feasible uniform cap. With identical road preview and state-feedback updates, multi-scenario screening increased route completions from 21 to 34 out of 34 tested cases, at the cost of longer travel and computation times.",
+    "authors": [
+      "Ping Zheng",
+      "Yangjiang Gao",
+      "Jiangang Chen",
+      "Wei Ren",
+      "Jie Xu",
+      "Xiaofei Wang"
+    ],
+    "source": "Crossref",
+    "venue": "Applied Sciences",
+    "date": "2026-12-20",
+    "doi": "10.3390/app162412627",
+    "url": "https://doi.org/10.3390/app162412627",
+    "source_id": "",
+    "score": 54.0,
+    "level": "B",
+    "title_zh": "Predictive Speed Planning for Battery-Electric Heavy-Duty Trucks on Long Downgrades: Regenerative Charge Acceptance and Brake Thermal Constraints",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 54.0，推荐等级 B。"
+  }
+]
