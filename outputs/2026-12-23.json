@@ -1,0 +1,325 @@
+[
+  {
+    "title": "Droop-Free Distributed Unified Controller for Battery Energy Storage Systems in DC Shipboard Microgrids",
+    "abstract": "This paper proposes a droop-free distributed unified controller to address State of Charge (SoC) imbalance, inaccurate current sharing, and bus voltage deviations in battery energy storage systems (BESSs) in DC shipboard microgrids. A nonlinear adaptive virtual resistance based on the SoC deviation is designed, while a variable adjustment factor accelerates convergence when SoC differences are small. A dynamic diffusion algorithm (DDA) is employed to obtain global average information through sparse communication, thereby reducing the communication burden. On this basis, the average virtual information state variable of each BESU is introduced to achieve coordinated optimization of average bus voltage restoration and current sharing. A small-signal model of the system is established, and system stability is analyzed using the root locus method. Experimental results on the RT-LAB platform demonstrate that the proposed strategy can simultaneously achieve SoC balancing, accurate current sharing, and average bus voltage restoration under various operating conditions, while providing faster SoC balancing and greater stability than conventional control schemes.",
+    "authors": [
+      "Kejie Liu",
+      "Jing Zhang"
+    ],
+    "source": "Crossref",
+    "venue": "Electronics",
+    "date": "2026-12-21",
+    "doi": "10.3390/electronics15246016",
+    "url": "https://doi.org/10.3390/electronics15246016",
+    "source_id": "",
+    "score": 101.5,
+    "level": "A",
+    "title_zh": "Droop-Free Distributed Unified Controller for Battery Energy Storage Systems in DC Shipboard Microgrids",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "高：与 BMS 核心任务直接相关，且来源或潜力较高，建议精读。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 101.5，推荐等级 A；期刊优先级第 11 位。"
+  },
+  {
+    "title": "Physics-informed machine learning for remaining useful life prediction of proton exchange membrane fuel cells: Degradation mechanisms, quantitative evidence, and future trends",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Renewable and Sustainable Energy Reviews",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1364032126011135?dgcid=rss_sd_all",
+    "source_id": "rss:20:Renewable and Sustainable Energy Reviews",
+    "score": 84.0,
+    "level": "B",
+    "title_zh": "Physics-informed machine learning for remaining useful life prediction of proton exchange membrane fuel cells: Degradation mechanisms, quantitative evidence, and future trends",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 84.0，推荐等级 B；期刊优先级第 17 位。"
+  },
+  {
+    "title": "Adaptive data-physics fusion framework for robust lithium-ion battery state of charge estimation across wide temperature ranges and dynamic load profiles",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26059773?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 91.0,
+    "level": "B",
+    "title_zh": "Adaptive data-physics fusion framework for robust lithium-ion battery state of charge estimation across wide temperature ranges and dynamic load profiles",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 91.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Online Open Circuit Voltage profile and maximum capacity characterization for real-time state of charge estimation of lithium-ion batteries",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26059608?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 71.0,
+    "level": "B",
+    "title_zh": "Online Open Circuit Voltage profile and maximum capacity characterization for real-time state of charge estimation of lithium-ion batteries",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 71.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Transient-uniformity-oriented thermal–hydraulic optimization of a trabecular-bone-inspired lattice liquid cooling plate for battery thermal management",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26061025?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 69.0,
+    "level": "B",
+    "title_zh": "Transient-uniformity-oriented thermal–hydraulic optimization of a trabecular-bone-inspired lattice liquid cooling plate for battery thermal management",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 69.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Cocklebur-inspired spiny phase change microcapsules for thermal protective textiles and battery thermal management",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26060032?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 69.0,
+    "level": "B",
+    "title_zh": "Cocklebur-inspired spiny phase change microcapsules for thermal protective textiles and battery thermal management",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 69.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Critical Mineral & Battery Passport Circularity Framework (CMB-PCF v1.1): Digital QR Traceability (VAHAN/CPCB Linked), BIS/UL 1974 Certified Second-Life Rural & Housing Society Solar Storage, Two-Stage Circularity Escrow & Safe Hydrometallurgical Recovery",
+    "abstract": "Global clean-energy and electric mobility transitions rely heavily on lithium, cobalt, nickel, graphite, and manganese, driving intense primary mining pressure and an impending wave of millions of tonnes of retired batteries by 2030. Aligned with UNEA-7 mandates on energy-transition minerals, UNEP's 2026–2029 Medium-Term Strategy, the Basel Convention, and UN SDGs 7, 8, and 12, this Global Technical Policy Submission (REF: UNEP/CIRC/CMB-PCF/2026/02, Version 1.1) establishes an interoperable international Digital Battery Passport standard. The framework enforces five universal circularity mechanisms: (1) an interoperable, tamper-proof Digital QR Battery Passport for all EV traction (>2 kWh) and industrial storage packs linked to an open cross-border registry tracking mineral origin, carbon footprint, and standardized Battery Management System (BMS) State of Health (SoH) diagnostics; (2) a mandatory Second-Life Cascading Priority requiring retired EV packs retaining ≥70% SoH to be repurposed—under UL 1974 / IEC thermal safety standards—into stationary solar micro-grids for rural health clinics, schools, and social housing, cutting storage capital costs by ~45%; (3) a self-funding Two-Stage Circularity Escrow Scheme (USD $18–$20/kWh) held in an interest-bearing national escrow fund and disbursed automatically via verified QR scans (70% at EV trade-in as a 10%–15% consumer rebate and 30% upon final handover to licensed recyclers); (4) Chemistry-Inclusive Hydrometallurgical Mineral Recovery recovering ≥90% Cobalt & Nickel, ≥80% Lithium, and ≥85% LFP Graphite & Phosphate across both NMC and LFP chemistries, integrated with Basel Convention transboundary Prior Informed Consent (PIC) tracking; and (5) a 90-day global pilot across public electric bus fleets and 50 off-grid rural health clinics paired with vocational green technician certification.",
+    "authors": [
+      "Sanjay Shinge"
+    ],
+    "source": "OpenAlex",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "date": "2026-12-21",
+    "doi": "10.5281/zenodo.25479151",
+    "url": "https://doi.org/10.5281/zenodo.25479151",
+    "source_id": "",
+    "score": 158.0,
+    "level": "B",
+    "title_zh": "Critical Mineral & Battery Passport Circularity Framework (CMB-PCF v1.1): Digital QR Traceability (VAHAN/CPCB Linked), BIS/UL 1974 Certified Second-Life Rural & Housing Society Solar Storage, Two-Stage Circularity Escrow & Safe Hydrometallurgical Recovery",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 158.0，推荐等级 B。"
+  },
+  {
+    "title": "On-Board Machine Learning for Predicting EV Battery Health",
+    "abstract": "Knowing the State of Charge (SOC) and State of Health (SOH) of a lithium-ion battery is necessary for running an electric vehicle (EV) safely and economically. This paper describes a low-cost prototype that monitors an EV battery and predicts its condition, built around a 3S3P lithium-ion pack. Voltage-divider circuits, an INA219 current sensor and LM35 temperature sensors capture the individual cell voltages, pack current and temperature, and an Arduino Mega processes the readings. A Battery Management System (BMS) working with a relay cutoff stage isolates the pack when a reading goes out of range, while an LCD and a buzzer give on-site feedback. An ESP32 linked to the Mega over UART passes the data on to an IoT dashboard built with Fast API. SOC and SOH are estimated by Linear Regression trained on logged battery data. Over three test points the prototype gave a mean absolute SOC error of 1.23 %, and the SOH results are reported.",
+    "authors": [
+      "G. Gowtham",
+      "Khushi S",
+      "Umme Haani Z",
+      "Chaitanya D T",
+      "Raksha S"
+    ],
+    "source": "OpenAlex",
+    "venue": "International journal of research and scientific innovation",
+    "date": "2026-12-21",
+    "doi": "10.51244/ijrsi.2026.1312000163",
+    "url": "https://doi.org/10.51244/ijrsi.2026.1312000163",
+    "source_id": "",
+    "score": 142.0,
+    "level": "B",
+    "title_zh": "On-Board Machine Learning for Predicting EV Battery Health",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 142.0，推荐等级 B。"
+  },
+  {
+    "title": "Design and Performance Evaluation of an ESP32-Based Battery Monitoring System for a Converted Electric Motorcycle",
+    "abstract": "This study presents the design and performance evaluation of an ESP32-based battery monitoring system for a converted electric motorcycle equipped with a 24-series lithium iron phosphate (LiFePO₄) battery pack and a JK battery management system (BMS). The proposed system acquires battery-status information through a UART interface, displays selected parameters on an LCD speedometer, monitors vehicle speed and distance using a proximity sensor, and records monitoring data remotely through Google Sheets. Experimental evaluation covered voltage measurement comparison, battery-charging behavior, data acquisition and remote logging, and vehicle energy consumption. A single-point static comparison between the BMS-reported values and a digital multimeter showed absolute differences of 0.020 V for total battery voltage and 0.003 V for average cell voltage (relative errors of 0.025% and 0.091%, respectively), i.e. agreement within the uncertainty of the reference instrument. During charging, the recorded current ranged from 6.82 to 6.84 A, while each 10-percentage-point increase in state of charge required approximately 26–27 minutes. Energy consumption estimated from SoC changes and the measured travel distances was 31.62, 31.56 and 36.28 Wh/km in Low, Mid and High modes, respectively, although the 1% SoC resolution limits the certainty of the difference between modes. These results demonstrate the feasibility of integrating local monitoring and remote data recording into a single platform. Multi-point voltage validation and direct energy measurement are identified as the main requirements for future work.",
+    "authors": [
+      "Guntur Yanuar Astono",
+      "Febrian Bintang Listianto",
+      "Isa Mahfudi Mahfudi",
+      "Isac Ilham Akbar Habibi"
+    ],
+    "source": "OpenAlex+Crossref",
+    "venue": "Journal of Evrímata: Engineering and Physics",
+    "date": "2026-12-21",
+    "doi": "10.70822/journalofevrmata.vi.175",
+    "url": "https://doi.org/10.70822/journalofevrmata.vi.175",
+    "source_id": "",
+    "score": 134.0,
+    "level": "B",
+    "title_zh": "Design and Performance Evaluation of an ESP32-Based Battery Monitoring System for a Converted Electric Motorcycle",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 134.0，推荐等级 B。"
+  },
+  {
+    "title": "A Novel Hybrid Convolutional Recurrent Learning Approach for Lithium-Ion Battery Degradation Mechanism",
+    "abstract": "Under dynamic conditions, the estimation of battery State of Health (SoH) is crucial for the optimization of battery safety, degradation monitoring and reliability of Battery Management Systems (BMS). In this work, a hybrid Conv-LSTM-GRU network is proposed to model degradation processes and leverage temporal relationships in battery operating data. The methodology includes convolutional feature extraction, LSTM-based long-term dependency learning, and GRU-based sequential processing. The battery voltage, current, capacity degradation, and SoH variation have been analysed, simulated, and compared with an existing Convolutional Neural Network (CNN)-Recurrent Neural Network (RNN) model. The results reported above suggest that the proposed architecture exhibits voltage degradation from about 4.2V to 3.5 V and capacity loss from 2.35 Ah to 1.85 Ah. The estimated SoH decreases from approximately 100% to 75% over 600 cycles, whereas the existing model declines to approximately 60% over 800 cycles. Furthermore, the proposed model converges within 1,200 iterations, compared with 1,500 iterations for CNN-RNN. These findings indicate the potential of a hybrid architecture to improve the representation of temporal degradation and computational efficiency.",
+    "authors": [
+      "Rajesh Kumar Prakhya",
+      "Puvvula Venkata Rama Krishna"
+    ],
+    "source": "Crossref",
+    "venue": "International Journal of Electrical and Electronics Engineering",
+    "date": "2026-12-22",
+    "doi": "10.14445/23488379/ijeee-v13i12p106",
+    "url": "https://doi.org/10.14445/23488379/ijeee-v13i12p106",
+    "source_id": "",
+    "score": 102.0,
+    "level": "B",
+    "title_zh": "A Novel Hybrid Convolutional Recurrent Learning Approach for Lithium-Ion Battery Degradation Mechanism",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 102.0，推荐等级 B。"
+  },
+  {
+    "title": "An IoT-enabled multi-objective charging optimization framework for the internet of electric vehicles",
+    "abstract": "This paper proposes a multi-objective charging optimization framework for the Internet of EVs (MOCF-IoEVs) to achieve an optimal balance between the requirements of power grids and EV users. The proposed framework addresses aggregated charging-load management rather than distribution-network power-flow optimization; the grid-side operating constraint is represented by a maximum total-demand bound, without explicit bus-voltage, feeder, transformer, phase-imbalance, or line-loss modeling. The proposed framework integrates a conceptual IoT-enabled cyber-physical sensing architecture designed to acquire battery and charging state information, including voltage, current, temperature, state of charge, and state of health. The implemented optimization uses charging-energy requirements informed by SoC and minimizes charging cost and peak demand; SoH, temperature-dependent limits, and battery degradation are not optimization variables, objectives, or constraints. Subsequently, an emulated ISO 15118/IEC 61850 interoperability layer is developed using an XML-based information-mapping mechanism to represent charging-related message exchange between EVs, charging stations, and grid-side communication systems. The communication performance is evaluated through model-based analysis. The optimization problem is formulated as a multi-objective model and solved using the Non-dominated Sorting Genetic Algorithm II, which generates a Pareto-optimal set of solutions that jointly minimize charging costs and grid load profiles. The results show that the proposed MOCF-IoEVs reduces peak charging load by 10% to 13% in the individual charging scenario. In the aggregated charging scenario, it reduces peak grid demand by 26.13% and 35.69% at 60% and 100% EV penetration, respectively, compared with uncontrolled charging, while maintaining approximately unchanged mean aggregated demand. The framework also achieves charging cost reductions of 60.05% for individual charging and 6.40% to 28.34% for aggregated charging in the evaluated baseline comparisons. Furthermore, the emulated communication network exhibits propagation delays of 12–15 ms and end-to-end delays of 18–20 ms. Statistical reliability is assessed across 30 independent stochastic scenarios per penetration level using 95% confidence intervals, paired t -tests, and Wilcoxon signed-rank tests.",
+    "authors": [
+      "Sahbi Boubaker",
+      "Shahid Hussain",
+      "Qasim Jan",
+      "Mehdhar S. A. M. Al-Gaashani",
+      "Souad Kamel",
+      "Yahia Said",
+      "Kaouther Omri",
+      "Mashael M. Khayyat",
+      "Faisal S. Alsubaei"
+    ],
+    "source": "OpenAlex",
+    "venue": "Scientific Reports",
+    "date": "2026-12-21",
+    "doi": "10.1038/s41598-026-83775-x",
+    "url": "https://doi.org/10.1038/s41598-026-83775-x",
+    "source_id": "",
+    "score": 98.0,
+    "level": "B",
+    "title_zh": "An IoT-enabled multi-objective charging optimization framework for the internet of electric vehicles",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 98.0，推荐等级 B。"
+  },
+  {
+    "title": "Battery State-of-Health-Aware Simplified Model Predictive Control for Coordinated Energy and NVH Management of Extended-Range Electric Vehicles",
+    "abstract": "The operation of a range extender affects both vehicle energy use and acoustic-vibration quality, while its power allocation also determines the battery current history. This study extends a simplified model predictive control (SSMPC) strategy for the range extender by incorporating battery state of health (SOH) into supervisory prediction and candidate evaluation. The conventional SSMPC controller selects range-extender direct-current power by first-move enumeration and uses power-indexed fuel and noise, vibration, and harshness (NVH) maps; a separate layer resolves the corresponding engine speed and torque. The proposed extension scales predicted battery energy with SOH, estimates incremental cycle loss from energy throughput and SOC- and power-dependent stress, adjusts the reserve-SOC rule, and penalizes health-scaled power-limit violations. A ten-repeat urban cycle is used to compare the SOH-aware controller with conventional SSMPC, charge-depleting/charge-sustaining (CD/CS) control, equivalent consumption minimization, and an offline dynamic programming (DP) benchmark that minimizes a weighted sum of fuel consumption, operating-point NVH, start/stop costs, and modeled battery capacity loss. On the repeated Urban Dynamometer Driving Schedule (UDDS), conventional and SOH-aware SSMPC reached terminal SOC values of 50.037% and 49.988% after adjustment of the final-cycle SOC reference. Evaluating the matched runs with battery terminal voltage and current from the vehicle model gave cycling losses of 264.84 and 255.93 ppm, respectively (3.37% lower for SSMPC+SOH). Under the original reference, the terminal SOC gap was 1.478 percentage points and the corresponding loss reduction was 1.62 ppm (0.62%). Compared with conventional SSMPC, the original SOH-aware strategy yielded a slightly lower mean operating-point NVH cost during active generation (0.1001 versus 0.1007) and one additional range-extender start (23 versus 22). A reference-constrained variant screens first moves against conventional SSMPC at comparable SOC. With battery-terminal power used for evaluation, this variant reduces modeled loss on five of six feasible profiles, including WLTC (1.13%) and CLTC-P (0.50%), and yields identical loss on NYCC, where the extender remains off. The aging coefficients have not been validated for lifetime prediction.",
+    "authors": [
+      "Yufan Lu",
+      "Xinjie Pang",
+      "Liang Chu",
+      "Junxi Luo",
+      "Ce Liang"
+    ],
+    "source": "Crossref",
+    "venue": "Batteries",
+    "date": "2026-12-22",
+    "doi": "10.3390/batteries0004730835",
+    "url": "https://doi.org/10.3390/batteries0004730835",
+    "source_id": "",
+    "score": 96.0,
+    "level": "B",
+    "title_zh": "Battery State-of-Health-Aware Simplified Model Predictive Control for Coordinated Energy and NVH Management of Extended-Range Electric Vehicles",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 96.0，推荐等级 B。"
+  }
+]
