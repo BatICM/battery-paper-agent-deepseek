@@ -1,0 +1,353 @@
+[
+  {
+    "title": "Physics-informed machine learning for remaining useful life prediction of proton exchange membrane fuel cells: Degradation mechanisms, quantitative evidence, and future trends",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Renewable and Sustainable Energy Reviews",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1364032126011135?dgcid=rss_sd_all",
+    "source_id": "rss:20:Renewable and Sustainable Energy Reviews",
+    "score": 84.0,
+    "level": "B",
+    "title_zh": "Physics-informed machine learning for remaining useful life prediction of proton exchange membrane fuel cells: Degradation mechanisms, quantitative evidence, and future trends",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 84.0，推荐等级 B；期刊优先级第 17 位。"
+  },
+  {
+    "title": "Cross-scenario prediction challenges and algorithmic solution pathways for lithium-ion battery state of health",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26055350?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 87.0,
+    "level": "B",
+    "title_zh": "Cross-scenario prediction challenges and algorithmic solution pathways for lithium-ion battery state of health",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 87.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Cross-scenario prediction challenges and algorithmic solution pathways for lithium-ion battery state of health",
+    "abstract": "",
+    "authors": [
+      "Weijia Wang",
+      "Yonglian Xiong",
+      "Jiamin Lu",
+      "Xiao Wu",
+      "Qixiao Li",
+      "Feng Gong"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-23",
+    "doi": "10.1016/j.est.2026.125871",
+    "url": "https://doi.org/10.1016/j.est.2026.125871",
+    "source_id": "",
+    "score": 69.0,
+    "level": "B",
+    "title_zh": "Cross-scenario prediction challenges and algorithmic solution pathways for lithium-ion battery state of health",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 69.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Joint modeling of intra-cycle dynamics and inter-cycle degradation for lithium-ion battery state-of-health prediction",
+    "abstract": "",
+    "authors": [
+      "Chaoyang Wu",
+      "Xiaoting Gao",
+      "Xinrui Qin",
+      "Weiwei Feng",
+      "Enchang Cui",
+      "Songtong Wu"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-23",
+    "doi": "10.1016/j.est.2026.126433",
+    "url": "https://doi.org/10.1016/j.est.2026.126433",
+    "source_id": "",
+    "score": 59.0,
+    "level": "B",
+    "title_zh": "Joint modeling of intra-cycle dynamics and inter-cycle degradation for lithium-ion battery state-of-health prediction",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 59.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Integrated fault diagnosis and safety management of lithium-ion batteries",
+    "abstract": "Transportation and energy systems are expanding rapidly, making lithium-ion battery safety an important challenge. Although battery failures are relatively uncommon, their consequences can be catastrophic. This review critically examines fault diagnosis and safety management as interconnected elements of an integrated decision-making framework for improving battery reliability and safety. The literature published during 2018–2026, together with selected foundational studies, was identified through Google Scholar, Scopus, ScienceDirect, SpringerLink, and PubMed using terms related to fault diagnosis, degradation, failure mechanisms, thermal runaway, early warning, and safety management. The review discusses electrochemical and degradation fundamentals, including state of charge (SOC) and state of health (SOH). It examines electrical, thermal, mechanical, and manufacturing-induced faults, emphasizing their interactions and propagation across physical domains. Model-based, data-driven, and hybrid diagnostic methods are evaluated alongside passive protection, active battery management system (BMS) control, early-warning techniques, containment, and standards-based validation. Evidence indicates that advanced gas and fibre Bragg grating sensors can provide earlier indications of hazardous conditions than conventional measurements. However, diagnostic performance demonstrated in individual studies may not generalize across battery designs and operating conditions. Existing integrated frameworks primarily link fault detection to protective actions after relatively clear faults have developed. Early-stage and uncertain faults remain challenging because diagnostic outputs and safety-control decisions are not consistently connected through shared uncertainty-aware representations. Digital-twin approaches offer a promising direction, although further validation is needed. Field studies also show that degradation can reduce battery-pack lifetime and power capability, underscoring the operational importance of reliable monitoring. Overall, this review provides an integrated perspective for translating diagnostic information into timely protective action. Future research should prioritize cross-domain fault assessment, uncertainty-aware decision-making, and real-world validation of integrated frameworks to strengthen lithium-ion battery safety.",
+    "authors": [
+      "Laiba Gul",
+      "Saeed Gul",
+      "Nasir Ali",
+      "Saad Ur Rehman",
+      "Muhammad Irfan"
+    ],
+    "source": "OpenAlex",
+    "venue": "Academia Green Energy",
+    "date": "2026-12-23",
+    "doi": "10.20935/acadenergy8728",
+    "url": "https://doi.org/10.20935/acadenergy8728",
+    "source_id": "",
+    "score": 232.0,
+    "level": "B",
+    "title_zh": "Integrated fault diagnosis and safety management of lithium-ion batteries",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 232.0，推荐等级 B。"
+  },
+  {
+    "title": "A Comprehensive Review of Technologies, Manufacturers, Research Gaps, and Implementation Strategies for SOC/SOH Estimation, Cell Balancing, and Thermal Management Using Conventional, Data-Driven, and Hybrid Methods Across Battery Chemistries",
+    "abstract": "Battery management systems (BMSs) must translate battery measurements into reliable estimation, control, and protection, yet the transferability of these functions across chemistries remains insufficiently established. This narrative review compares sensing, modeling, state-of-charge and state-of-health estimation, balancing, thermal management, and protection across lithium-ion, sodium-ion, lead–acid, and vanadium redox-flow batteries. Model-based, data-driven, hybrid, physics-informed, and attention-based methods are assessed alongside measurement requirements and embedded implementation constraints. Conventional estimation methods, including Coulomb counting, equivalent-circuit models, and Kalman-filter-based approaches, are evaluated alongside data-driven, Transformer-based, hybrid, and physics-informed methods. A function-level classification distinguishes conditional reuse, recalibration or retraining, and model or hardware redesign. Common processing, communication, and logging services are candidates for reuse, whereas estimator parameters, operating limits, and training data require chemistry-specific validation. Changes in state definitions, sensing interfaces, or actuators can require redesign, particularly for flow-battery systems. Reported embedded measurements are distinguished from analytical computational and memory budgets, while thermal-event warning is assessed against end-to-end protective-response requirements. Five priorities are identified: cross-condition and cross-chemistry generalization, cell-to-pack performance, uncertainty and measurement-dependent decisions, sensing-to-protection integration, and comparable embedded evaluation. The resulting architecture and validation roadmap provide a design guide rather than experimentally demonstrated four-chemistry portability. A shared architecture does not establish pack-level protective performance or functional-safety compliance.",
+    "authors": [
+      "Adeleke Rahmon Ogunfowora",
+      "Indranil Bhattacharya",
+      "Elizabeth Poy",
+      "Abiodun Rasak Ogunranti",
+      "Webster Oluwafemi Adepoju"
+    ],
+    "source": "Crossref",
+    "venue": "World Electric Vehicle Journal",
+    "date": "2026-12-23",
+    "doi": "10.3390/wevj0004699936",
+    "url": "https://doi.org/10.3390/wevj0004699936",
+    "source_id": "",
+    "score": 150.0,
+    "level": "B",
+    "title_zh": "A Comprehensive Review of Technologies, Manufacturers, Research Gaps, and Implementation Strategies for SOC/SOH Estimation, Cell Balancing, and Thermal Management Using Conventional, Data-Driven, and Hybrid Methods Across Battery Chemistries",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 150.0，推荐等级 B。"
+  },
+  {
+    "title": "Adaptive physics-informed digital twin for integrated state-of-health estimation and fault prognosis in PEMFC-battery-supercapacitor hybrid electric vehicles",
+    "abstract": "Interactions induced by faults lead to complex degradation mechanisms in Proton Exchange Membrane Fuel Cell (PEMFC) hybrid electric vehicles (HEVs), where PEMFC flooding and membrane drying can accelerate battery ageing through coupled thermal-electrochemical pathways. In this paper, we propose an Adaptive Physics-Informed Digital Twin (API-DT) framework, simulation-based, to study and quantify these underexplored degradation interactions. The proposed architecture integrates physics-based fault propagation models, a Fault-Induced Battery Ageing Index (FIBAI) capturing four stress pathways, physics-informed neural networks with electrochemical constraints, dual time-scale adaptive Unscented Kalman filtering, attention-based CNN-LSTM fault diagnosis, particle filter-based remaining useful life prediction, and Soft Actor-Critic Model Predictive Control. Comprehensive simulations in four standard driving cycles (WLTP Class 3, NEDC, UDDS and FTP-75) show battery SOH estimation RMSE of 0.91% ± 0.07%, fuel cell SOH estimation RMSE of 1.24% ± 0.09% and fault classification accuracy of 96.5% ± 1.2% with physics-generated fault scenarios. The proposed framework facilitates an early fault warning capability with average warning horizons of 13.1–15.9 min and achieves a simulated hydrogen consumption reduction of 13.4 ± 2.1%. Additional evaluations, such as Sobol sensitivity analysis, ablation studies, multi-fault robustness analysis, computational analysis, and convergence analysis, demonstrate the effectiveness and robustness of the proposed framework in the considered simulation environment, demonstrating its computational feasibility for future real-time embedded deployment. All results presented are based on simulations and experimental validation is still needed before real world deployment.",
+    "authors": [
+      "Mammeri Khaled",
+      "Brahim Gasbaoui",
+      "Hegazy Rezk",
+      "A. S. Abdullah"
+    ],
+    "source": "OpenAlex+Crossref",
+    "venue": "Frontiers in Physics",
+    "date": "2026-12-23",
+    "doi": "10.3389/fphy.2026.2015217",
+    "url": "https://doi.org/10.3389/fphy.2026.2015217",
+    "source_id": "",
+    "score": 142.0,
+    "level": "B",
+    "title_zh": "Adaptive physics-informed digital twin for integrated state-of-health estimation and fault prognosis in PEMFC-battery-supercapacitor hybrid electric vehicles",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 142.0，推荐等级 B。"
+  },
+  {
+    "title": "Acoustic Emission to Provide Early Warning Detection of Lithium-Ion Battery Thermal Runaway",
+    "abstract": "Abstract Understanding lithium-ion battery (LIB) degradation pathways and failure mechanisms is essential given their rare but potentially severe hazards. Recent regulations on thermal runaway prevention are driving the need for advanced early detection techniques. Acoustic methods, including Acoustic Emission (AE) and Ultrasonic Testing (UT), are promising *operando* monitoring tools owing to their cost-effectiveness, non-invasive nature, and ability to detect physical and electrochemical changes in real time. This study demonstrates the first use of AE for early detection of LIB failure, while exploring its sensitivity to different states of health (SoH). AE measurements were correlated with high-speed synchrotron X-ray radiography, linking acoustic signals to physical changes such as gas formation, cell-volume expansion, and cracking. Experiments covered pristine cells and cells aged at room temperature or below 0 °C, spanning different states of charge and SoH. AE signals were acquired in real time and classified using machine-learning methods to identify characteristic waveform populations preceding failure. These observations included low-temperature-aged cells associated with lithium plating, supporting the development of AE-based early-warning diagnostics. Integrating AE into battery management systems could enhance LIB safety across automotive, grid storage, and manufacturing applications.",
+    "authors": [
+      "Arthur Fordham",
+      "Inez Kesuma",
+      "Thomas R. Dore",
+      "Charles Rodney Kirchner-Burles",
+      "Isabel Christine Antony",
+      "Xiaoxia Guo",
+      "Julia Weaving",
+      "Mark Buckwell",
+      "Jian Peng",
+      "Pranay Gandharapu"
+    ],
+    "source": "OpenAlex+Crossref",
+    "venue": "Journal of The Electrochemical Society",
+    "date": "2026-12-23",
+    "doi": "10.1149/1945-7111/aed2e6",
+    "url": "https://doi.org/10.1149/1945-7111/aed2e6",
+    "source_id": "",
+    "score": 122.0,
+    "level": "B",
+    "title_zh": "Acoustic Emission to Provide Early Warning Detection of Lithium-Ion Battery Thermal Runaway",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 122.0，推荐等级 B。"
+  },
+  {
+    "title": "Influence of Thermal Parameters on Small-Data Li-Ion Battery RUL Prediction",
+    "abstract": "Accurate prediction of the remaining useful life (RUL) of lithium-ion batteries is essential for improving the reliability and safety of energy storage systems, particularly under demanding operating conditions. However, reliable prediction remains challenging when only limited ageing data are available and conventional electrochemical indicators do not fully capture degradation-related changes. This study investigates an electrochemical–thermal feature integration approach for small-data RUL prediction using Gaussian Process Regression (GPR). The methodology combines degradation indicators extracted through Incremental Capacity Analysis (ICA), capacity evolution, and temperature measurements, including maximum temperature, average temperature, and temperature rise. The approach was experimentally evaluated using three aged lithium-ion cells comprising two lithium nickel cobalt aluminum oxide (NCA) cells and one nickel manganese cobalt (NMC) cell, subjected to fast-discharge testing at 2C under controlled laboratory conditions. The results demonstrate that incorporating thermal parameters consistently improves prediction accuracy compared with models based exclusively on electrochemical and capacity-related features. The inclusion of thermal information reduced the root mean square error (RMSE) by 43.3%, 61.1%, and 39.7% for Bat1, Bat2, and Bat3, respectively. For Bat2, which had the smallest number of experimental observations, the RMSE and mean absolute error (MAE) decreased by 61.1% and 81%, respectively, while the coefficient of determination (R2) improved by 28.3%. These findings demonstrate that thermal measurements provide complementary degradation information and can substantially enhance GPR-based RUL prediction, particularly when experimental data are limited. The proposed approach offers a promising strategy for combining electrochemical and thermal indicators in battery prognostics under demanding operating conditions.",
+    "authors": [
+      "Olivia-Ramona Bruj",
+      "Adrian Calborean",
+      "Emil Bruj",
+      "Oana Raita",
+      "Vasile Rednic",
+      "Robert Gutt"
+    ],
+    "source": "Crossref",
+    "venue": "Batteries",
+    "date": "2026-12-23",
+    "doi": "10.3390/batteries0004700023",
+    "url": "https://doi.org/10.3390/batteries0004700023",
+    "source_id": "",
+    "score": 120.0,
+    "level": "B",
+    "title_zh": "Influence of Thermal Parameters on Small-Data Li-Ion Battery RUL Prediction",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 120.0，推荐等级 B。"
+  },
+  {
+    "title": "Toward Intelligent Prognostics of Cutting Tools in Machining: A Review of RUL Prediction Using Digital Twins, Deep Learning, and Transfer Learning, with Emphasis on Turning",
+    "abstract": "The evolution of intelligent manufacturing requires the development of efficient methods for real-time monitoring of the remaining useful life (RUL) of cutting tools in machining operations, with emphasis on turning, where tool wear is directly related to surface integrity and dimensional accuracy. This scoping review, conducted in accordance with PRISMA-ScR, maps the literature on RUL prediction for cutting tools, with emphasis on turning; evidence from milling and drilling is used only where it is transferable to turning. Scopus, Web of Science, IEEE Xplore, ScienceDirect and Google Scholar were searched till November 2026, and 154 records were included. The review covers the fundamentals and turning-specific challenges of tool prognostics, evaluation metrics, multi-sensor fusion, digital twins (DTs), deep learning, reinforcement learning, active and semi-supervised learning, and transfer learning and domain generalisation. First, the basics of tool prognostics are introduced, followed by the specific challenges faced when dealing with turning processes as well as the metrics utilised for wear and RUL estimation. Next, the multimodal data fusion involving vibration, acoustic emission, cutting force, spindle current, and temperature measurements is presented as the foundation of feature extraction. The contribution of DTs in modelling the machining process, online monitoring, model adaptation, and RUL estimation is analysed based on the published studies. Deep learning architectures, including convolutional, recurrent, Transformer, and graph neural networks, are compared in terms of accuracy, data requirements, and suitability for hybrid physics–data frameworks. Reinforcement learning is reviewed for adaptive tool replacement and cutting-parameter decisions; active and semi-supervised learning for reducing the cost of wear labelling; and transfer learning and domain generalisation for cross-machine, cross-condition, and cross-material prognostics. The comparative analysis suggests that hybrid approaches combining physics-based models, multi-sensor fusion, and transfer learning are a promising research direction. Individual modules of the proposed DT-based framework have been demonstrated separately, mostly in laboratory settings and often in milling, whereas the integrated framework has not yet been validated in turning and is presented as a research direction. Explainability, uncertainty quantification, generalisation without target-domain data, edge deployment, and the absence of standardised benchmark datasets are identified as the main topics for future research.",
+    "authors": [
+      "Abishek Kumar G",
+      "Mohanraj Thangamuthu"
+    ],
+    "source": "Crossref",
+    "venue": "Machines",
+    "date": "2026-12-23",
+    "doi": "10.3390/machines0004740728",
+    "url": "https://doi.org/10.3390/machines0004740728",
+    "source_id": "",
+    "score": 112.0,
+    "level": "B",
+    "title_zh": "Toward Intelligent Prognostics of Cutting Tools in Machining: A Review of RUL Prediction Using Digital Twins, Deep Learning, and Transfer Learning, with Emphasis on Turning",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 112.0，推荐等级 B。"
+  },
+  {
+    "title": "Assessment of the potential for using electric vehicle battery cells in energy storage systems",
+    "abstract": "Purpose. Conducting an analytical review of the technical and economic efficiency and safety aspects of alternative use of degraded spent electric vehicle batteries as part of stationary electrical energy storage installations based on assessing their residual resource, determining the suitability criteria for individual cells based on wear parameters, and analyzing the prospects for their integration into modern energy systems to increase the rational use of available resources, as well as to increase the energy efficiency of local energy systems in decentralization conditions. Methodology. The study applies a comprehensive approach that includes a comparative analysis of battery types and a systemic analysis of their degradation parameters (State of Health, internal resistance, self-discharge rate). Mathematical modeling methods of daily electricity consumption and generation profiles were used for an objective assessment of the integration efficiency of secondary storage systems into local grids, taking into account the dynamic operation modes of the storage devices. Findings. Baseline selection criteria for battery cells intended for secondary operation were determined, proving that lithium iron phosphate cells are the most promising for use in stationary storage systems due to their thermal stability and high remaining useful life. It was established that integrating Second Life storage systems into consumer power supply networks effectively smooths morning and evening peak loads (leveling the daily consumption profile) by accumulating low-cost energy during night surpluses or periods of active renewable energy generation, ultimately enhancing the profitability and reliability of power. Originality. An improved approach for assessing the suitability of end-of-life traction lithium-ion batteries from electric vehicles for subsequent second-life application in energy storage systems has been developed based on the comprehensive evaluation of technical, economic, and safety parameters.. Practical value. The current scientific and technical problem of increasing the efficiency and operational reliability of stationary energy storage systems has been substantiated and solved by developing a comprehensive methodological approach to the secondary use of degraded lithium-ion batteries for transport purposes. The results obtained contribute to the development of the principles of the circular economy, allow for more rational handling of spent batteries as potentially hazardous waste, and are aimed at optimizing capital expenditures in the energy sector by reducing the cost of initial investments in storage systems.",
+    "authors": [
+      "Yu.A. Papaika",
+      "O.G. Lysenko",
+      "O.V. Udovyk",
+      "P.P. Portianka"
+    ],
+    "source": "Crossref",
+    "venue": "Electrical Engineering and Power Engineering",
+    "date": "2026-12-23",
+    "doi": "10.15588/1607-6761-2026-4-7",
+    "url": "https://doi.org/10.15588/1607-6761-2026-4-7",
+    "source_id": "",
+    "score": 96.0,
+    "level": "B",
+    "title_zh": "Assessment of the potential for using electric vehicle battery cells in energy storage systems",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 96.0，推荐等级 B。"
+  },
+  {
+    "title": "Development of a Vehicle-Level Evaluation of Battery Abnormality Detection and Fire-Service Reporting for Parked Electric Vehicles in the Korea New Car Assessment Program",
+    "abstract": "Most electric vehicle (EV) fires investigated in Korea started while the vehicle was parked and unoccupied, a situation that regulatory thermal propagation tests do not address. This study evaluated, on production vehicles, whether the battery management system (BMS) detects abnormalities while parked and reports them to the driver and the fire service in the Korea New Car Assessment Program (KNCAP). Nine models from five manufacturers were tested by injecting abnormal battery temperatures or diagnostic trouble codes. Most models provided parked monitoring, driver warning and data storage, but only one manufacturer reported abnormalities to the fire service. Thermal propagation tests gave 51 s (vehicle level, resealed pack) and 998 s (pack level) from thermal runaway to external flame, and the pack voltage did not change for 49 s after thermal runaway. With a 10 min wake-up interval, intermittent monitoring detected thermal runaway within 300 s in at most 50% of cases, fewer when detection was uncertain. A revised 2026 scoring scheme that links detection and reporting restored rank consistency and was followed by the adoption of reporting functions. Detecting thermal runaway onset requires continuous monitoring or direct detection, and the next step is to evaluate the accuracy of BMS reporting decisions.",
+    "authors": [
+      "Bohyun Moon",
+      "Juho Oh",
+      "Sojung Shim",
+      "Hyungjin Jang",
+      "Jinho Han"
+    ],
+    "source": "Crossref",
+    "venue": "World Electric Vehicle Journal",
+    "date": "2026-12-23",
+    "doi": "10.3390/wevj0004781016",
+    "url": "https://doi.org/10.3390/wevj0004781016",
+    "source_id": "",
+    "score": 92.0,
+    "level": "B",
+    "title_zh": "Development of a Vehicle-Level Evaluation of Battery Abnormality Detection and Fire-Service Reporting for Parked Electric Vehicles in the Korea New Car Assessment Program",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 92.0，推荐等级 B。"
+  }
+]
