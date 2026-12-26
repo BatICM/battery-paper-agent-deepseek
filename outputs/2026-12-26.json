@@ -1,0 +1,326 @@
+[
+  {
+    "title": "Direct Experimental Evidence for Ion Desolvation Upon Charging Sub‐Nanometer Pores",
+    "abstract": "Electric double‐layer formation in nanoporous carbon electrodes depends on pore‐size‐dependent ion adsorption at the polarized electrode‐electrolyte interface. Understanding the dynamics and concentration changes of adsorbed ions in macro‐, meso‐, and micropores is highly desired because these pore classes play distinct roles in supercapacitor‐ and capacitive deionization applications. In ultramicropores (≲0.7 nm), ion desolvation is expected to be important, but direct experimental evidence remains difficult to obtain. Here, a hierarchical carbon model system with ordered mesopores and disordered macro‐ and micropores is introduced to resolve pore‐size‐specific ion adsorption. Operando small‐angle X‐ray scattering (SAXS) is employed to obtain polarization‐induced pore‐size‐dependent electron density changes. For aqueous CsCl electrolyte and three different electrodes, these changes are found to correlate strongly with ultramicropore fraction rather than with total micropore volume, while meso‐ and macropores contribute only weakly to charge storage. Correlating micropore electron densities from SAXS with electrode‐averaged ion concentration changes from simultaneously measured X‐ray transmission provides direct access to ion desolvation. Substantial ion desolvation is found in ultramicropore‐rich materials, whereas fully solvated ion adsorption occurs in electrodes with low ultramicropore fraction. The results provide pore‐size‐resolved design rules for improved energy storage and capacitive desalination devices.",
+    "authors": [
+      "Max Valentin Rauscher",
+      "Richard Kohns",
+      "Malina Seyffertitz",
+      "Johannes Liebhart",
+      "Sylvio Haas",
+      "Oskar Paris"
+    ],
+    "source": "OpenAlex",
+    "venue": "Advanced Energy Materials",
+    "date": "2026-12-24",
+    "doi": "10.1002/aenm.71918",
+    "url": "https://doi.org/10.1002/aenm.71918",
+    "source_id": "",
+    "score": 88.75,
+    "level": "A",
+    "title_zh": "Direct Experimental Evidence for Ion Desolvation Upon Charging Sub‐Nanometer Pores",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "高：与 BMS 核心任务直接相关，且来源或潜力较高，建议精读。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 88.75，推荐等级 A；期刊优先级第 6 位。"
+  },
+  {
+    "title": "Physics-informed machine learning for remaining useful life prediction of proton exchange membrane fuel cells: Degradation mechanisms, quantitative evidence, and future trends",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Renewable and Sustainable Energy Reviews",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1364032126011135?dgcid=rss_sd_all",
+    "source_id": "rss:20:Renewable and Sustainable Energy Reviews",
+    "score": 84.0,
+    "level": "B",
+    "title_zh": "Physics-informed machine learning for remaining useful life prediction of proton exchange membrane fuel cells: Degradation mechanisms, quantitative evidence, and future trends",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 84.0，推荐等级 B；期刊优先级第 17 位。"
+  },
+  {
+    "title": "Out-of-fold analysis of observed versus expected SOC consumption in real-world electric vehicle fleets",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26059931?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 107.0,
+    "level": "B",
+    "title_zh": "Out-of-fold analysis of observed versus expected SOC consumption in real-world electric vehicle fleets",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 107.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Battery storage management for a solar-powered residential community and an electric vehicle charging station under variable electricity demand",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26061980?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 75.0,
+    "level": "B",
+    "title_zh": "Battery storage management for a solar-powered residential community and an electric vehicle charging station under variable electricity demand",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 75.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Influence of coolant parameters on thermal and electrical performance of “cell-to-pack”-structured battery",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26060937?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 71.0,
+    "level": "B",
+    "title_zh": "Influence of coolant parameters on thermal and electrical performance of “cell-to-pack”-structured battery",
+    "one_sentence": "关注 pack 或车队级电池管理问题。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 71.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Adaptive thresholding in anomaly detection - combining Gaussian Mixture Model and One-Class Support Vector Machine applied to energy storage",
+    "abstract": "Anomaly detection is essential for reliable operation of power and energy systems, helping prevent supply interruptions, equipment failures, and associated financial losses. As energy storage deployments increase, such as Vanadium Redox Flow Batteries (VRFB) and lithium-based systems, early detection of abnormal behavior becomes increasingly important to avoid operational disruptions. In practice, labelled anomaly datasets are costly or infeasible to obtain, limiting supervised approaches. In addition, unsupervised methods often rely on manually chosen thresholds, introducing subjectivity affecting true positive and false positive rates. This work proposes a semi-supervised anomaly detection method with adaptive thresholding to reduce subjectivity in anomaly classification. The approach combines a Gaussian Mixture Model (GMM), which estimates the log-likelihood of each observation, with the One-Class Support Vector Machine (OC-SVM), which learns a decision boundary to classify new observations as normal or abnormal. Performance is compared against a set of benchmark algorithms such as DBSCAN, Isolation-Forest and GMM-only detector. Evaluated on a VRFB post-fault dataset, the proposed method classified 98.6% of post-fault observations as anomalous, compared with 95.64% for DBSCAN, 90.92% for Isolation Forest, and 65.8% for the GMM-only baseline. When evaluated on pre-fault normal-operation data, it yielded a false positive rate of 0.15%. These results indicate that the proposed hybrid model can improve anomaly detection performance, while mitigating threshold-selection subjectivity in energy storage monitoring.",
+    "authors": [
+      "Alexandre Lucas",
+      "Salvador Moreira Paes Carvalhosa"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-24",
+    "doi": "10.1016/j.est.2026.126525",
+    "url": "https://doi.org/10.1016/j.est.2026.126525",
+    "source_id": "",
+    "score": 55.0,
+    "level": "B",
+    "title_zh": "Adaptive thresholding in anomaly detection - combining Gaussian Mixture Model and One-Class Support Vector Machine applied to energy storage",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 55.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Physics-Informed Multi-Timescale Impedance Feature Integration for Robust State-of-Health Estimation of Lithium-Ion Batteries",
+    "abstract": "Accurate state-of-health (SOH) estimation under coupled electrochemical degradation and temperature conditions is important for battery management systems (BMS). Single-source impedance descriptors either compress the spectrum into limited parameters or retain a high-dimensional representation with substantial redundancy. This study develops a physics-informed feature-integration framework that combines three complementary representations derived from the same electrochemical impedance spectroscopy (EIS) measurement: equivalent circuit model (ECM) parameters, distribution of relaxation times (DRT) descriptors, and raw impedance spectra. Permutation importance (PI) is employed to guide feature screening by retaining informative variables and reducing redundancy before regression. The framework is evaluated using open-source aging data from four LiCoO 2 /graphite cells tested at 25 °C and 35 °C. Among the evaluated configurations, the fused Random Forest model achieves an RMSE of 0.491% and R 2 > 0.99, corresponding to a 70.3% reduction in RMSE relative to the ECM-only baseline under the same evaluation conditions. The three representations provide complementary information: ECM parameters describe lumped physical processes, DRT descriptors resolve overlapping relaxation processes, and raw spectra preserve continuous frequency-domain changes. Their integration improves SOH tracking over the tested aging and temperature conditions, while zero-shot transfer to unseen cells remains to be established.",
+    "authors": [
+      "Hui Zhou",
+      "Xinlei Xu",
+      "Jie Zhao"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of The Electrochemical Society",
+    "date": "2026-12-24",
+    "doi": "10.1149/1945-7111/aecfb3",
+    "url": "https://doi.org/10.1149/1945-7111/aecfb3",
+    "source_id": "",
+    "score": 122.0,
+    "level": "B",
+    "title_zh": "Physics-Informed Multi-Timescale Impedance Feature Integration for Robust State-of-Health Estimation of Lithium-Ion Batteries",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 122.0，推荐等级 B。"
+  },
+  {
+    "title": "Lightweight Regime-Aware and Uncertainty-Aware Framework for Turbofan Remaining Useful Life Prediction",
+    "abstract": "Accurate Remaining Useful Life (RUL) prediction for aeroengines is challenged by operating-condition variability and unreliable uncertainty estimates. This work presents Transformer+, a compact regime-aware framework integrating K-means-based regime-wise normalization, learned regime embeddings, squeeze-and-excitation channel gating, local convolution, and Monte Carlo (MC) dropout. The framework is evaluated on all 707 official test engines of the four subsets of the NASA Commercial Modular Aero-Propulsion System Simulation dataset, using a 125-cycle RUL cap and hyperparameters selected on training-engine validation data only. A five-seed ensemble achieves Root Mean Square Error (RMSE) values of 13.73, 12.82, 13.42, and 14.31 cycles on FD001–FD004, respectively, with 30k–384k parameters per constituent network.Component-wise ablations and sensitivity analyses show that explicit regime conditioning improves predictive accuracy and training stability on the multi-condition subsets. After equal-budget hyperparameter retuning, removing both explicit regime-conditioning mechanisms increases the RMSE by 5.03 and 3.14 cycles on FD002 and FD004, respectively. Regime-wise normalization remains beneficial for the tested cluster counts (K = 4, 6, 9, and 12) and interaction-feature configurations, while learned embeddings generally provide limited additional benefit when this normalization is used. Raw MC dropout intervals are overconfident; conformal-style calibration on held-out training engines achieves 94–97% empirical coverage for nominal 95% intervals, although the intervals remain wide (about 60–67 cycles) and no formal finite-sample coverage guarantee is established. The findings clarify the role of regime conditioning in uncertainty-aware turbofan RUL prediction.",
+    "authors": [
+      "Kashif Khan",
+      "Mahadi Miraz"
+    ],
+    "source": "Crossref",
+    "venue": "International Journal of Prognostics and Health Management",
+    "date": "2026-12-25",
+    "doi": "10.36001/ijphm.2026.v17i2.5083",
+    "url": "https://doi.org/10.36001/ijphm.2026.v17i2.5083",
+    "source_id": "",
+    "score": 86.0,
+    "level": "B",
+    "title_zh": "Lightweight Regime-Aware and Uncertainty-Aware Framework for Turbofan Remaining Useful Life Prediction",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 86.0，推荐等级 B。"
+  },
+  {
+    "title": "Aero-Engine Remaining Useful Life Estimation via a Frequency-Enhanced Attention-Gated Transformer Network",
+    "abstract": "Within the framework of Prognostics and Health Management (PHM), estimating Remaining Useful Life (RUL) supports the assessment of aero-engine degradation. This paper presents the Frequency-Enhanced Attention-Gated Transformer (FEAG-Transformer), which combines large-kernel convolutional attention, a frequency-enhanced encoder, and a gated recurrent unit (GRU) decoder with adaptive self-attention. The encoder retains mean embedding context for its recurrent-attention readout. The evaluation design covers four C-MAPSS subsets and eight N-CMAPSS families with five training seeds. Retaining the embedding mean lowers mean engine-balanced RMSE relative to the no-context counterpart on seven N-CMAPSS subsets and lowers mean Score on all eight. Comparisons with recurrent baselines and module-removal controls remain subset-dependent. C-MAPSS results also vary with the subset and readout.",
+    "authors": [
+      "Sijie Liu",
+      "Jixuan Zhang",
+      "Hongli He",
+      "Hulong Zhang",
+      "Yafeng Wu",
+      "Jie Zhang"
+    ],
+    "source": "Crossref",
+    "venue": "International Journal of Prognostics and Health Management",
+    "date": "2026-12-24",
+    "doi": "10.36001/ijphm.2026.v17i2.4853",
+    "url": "https://doi.org/10.36001/ijphm.2026.v17i2.4853",
+    "source_id": "",
+    "score": 68.0,
+    "level": "B",
+    "title_zh": "Aero-Engine Remaining Useful Life Estimation via a Frequency-Enhanced Attention-Gated Transformer Network",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 68.0，推荐等级 B。"
+  },
+  {
+    "title": "Analytical Plating-Onset, Diffusion-Induced Fracture, Multi-Stage Protocol Suboptimality, and Electro-Thermal Preheating Bounds for Lithium-Ion Battery Fast Charging",
+    "abstract": "Increasing the fast-charging rate of lithium-ion batteries is fundamentally constrained by anode lithium plating, diffusion-induced particle fracture, thermal runaway, and accelerated solid-electrolyte interphase (SEI) growth, yet many existing fast-charging protocols rely on numerical optimization rather than unified analytical bounds. Within an idealized spherical single-particle electrochemical, linear-elastic mechanical, and lumped Arrhenius thermal framework, this work derives five analytical theorems combining closed-form bounds, asymptotic scaling laws, and implicit optimality conditions that govern plating-free charging limits, stress-induced fracture ceilings, multi-stage protocol suboptimality, electro-thermal stability, and SEI degradation trade-offs. Evaluating spherical Fickian solid diffusion coupled with Butler-Volmer kinetics yields an implicit plating-onset time that bridges quasi-steady and short-time Cottrell scaling, a full-charge constant-current ceiling u_cc* (3.22 C for a representative 5 um graphite particle at 25 C), and a Dirichlet minimum-time lower bound T_min^inf bracketed within 0.17% by two-sided closed-form expressions. Investigating linear-elastic diffusion-induced stress establishes, as a direct consequence of the classical quasi-steady spherical diffusion-induced stress theory, a 3:1 ratio between anode center hydrostatic tensile stress during intercalation and cathode surface tangential stress during deintercalation, defines a dimensionless plating-versus-fracture crossover number Pi_pf, and identifies a parameter-independent spherical-diffusion constant M_cen* = 0.578361 (at tau_cen* = 0.057420) that bounds the peak center deficit of every charging profile whose anode surface stoichiometry is nondecreasing and never exceeds theta_max, and hence yields a rate-independent center-fracture immunity criterion for this surface-tracking class. Tracing M-stage constant-current (MSCC) protocols in the quasi-steady diffusion regime shows via the arithmetic-geometric mean inequality that equal stage durations Delta_tau_k* = (1/15)(eps^(-1/M) - 1) and geometric current steps u_k* = 5(theta_max - theta_0) eps^(k/M) uniquely minimize the quasi-steady charging time with an O(1/M) suboptimality gap, while full-PDE MSCC optimization within the idealized single-particle model confirms that three to five stages remove 86% to 94% of the single-stage charging-time excess over the continuous Dirichlet limit. Solving the Arrhenius-coupled lumped thermal balance reveals that plating-boundary-tracking fast charging exhibits positive thermal feedback whenever twice the solid-diffusion activation energy exceeds the internal-resistance activation energy (2 E_a,d > E_a,r), yielding the classical Semenov tangency temperature T_c of this idealized scaling and critical cooling conductance (hA)_crit (1.132 W/K at 25 C for a 5 Ah cell, verified by direct ODE integration) alongside a strictly convex total-time preheating law that cuts -10 C charging time by 5.25x to 14.87x. Examining the interplay between Arrhenius SEI growth and diffusion-limited charging duration establishes the activation-energy crossover E_a,sei < p E_a,d and a closed-form critical thermal-transient exposure coefficient c_tr,crit below which elevated-temperature charging reduces per-charge SEI fade and attains a unique interior optimum T_sei* (35.27 C at c_tr = 4.0 s/K), whereas slower cooling or parabolic kinetics (p = 0.5) invert the trend. Numerical verification across direct finite-volume PDE solvers, spectral eigenfunction sums, nonlinear optimization, and stiff ODE integration confirms the analytical identities, bounds, and stability boundaries reported here, to the stated numerical tolerances, in pure CPU-based Python without experimental cell fabrication or cycle testing. Given the idealized single-particle and lumped-thermal assumptions—omitting electrolyte concentration gradients, porous-electrode inhomogeneity, and multi-phase graphite staging—these analytical bounds provide transparent first-order design ceilings and benchmark checks for physics-based battery management systems. All derivations and numerical verifications are based on idealized CPU-only single-particle spherical-diffusion, linear-elastic stress, and lumped Arrhenius electro-thermal models in Python; no cell fabrication, electrochemical cycling, or calorimetry measurement is claimed. Code and data are available from the author on request.",
+    "authors": [
+      "I-Wei Tseng"
+    ],
+    "source": "OpenAlex",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "date": "2026-12-24",
+    "doi": "10.5281/zenodo.25584358",
+    "url": "https://doi.org/10.5281/zenodo.25584358",
+    "source_id": "",
+    "score": 66.0,
+    "level": "B",
+    "title_zh": "Analytical Plating-Onset, Diffusion-Induced Fracture, Multi-Stage Protocol Suboptimality, and Electro-Thermal Preheating Bounds for Lithium-Ion Battery Fast Charging",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 66.0，推荐等级 B。"
+  },
+  {
+    "title": "AI Safety and Reliability in Condition Monitoring Systems for Heavy-Duty Trucks",
+    "abstract": "Heavy-duty trucks are critical assets in road freight and industrial supply chains. Unscheduled downtime generates directmaintenance costs, supply-chain disruptions, and - for safety-relevant subsystems such as braking, steering, tyres, powertrain, and electrical systems - increased operational risk. While AI-based condition monitoring and predictive maintenance have demonstrated value in controlled experiments, trustworthy deployment in live fleet environments requires more than high classification accuracy. This paper presents a safety-oriented five-layer framework for AI-enabled, multi-subsystem condition monitoring of heavy-duty trucks and validates it on a commercial fleet dataset containing 150 trucks, 24 months of service, approximately 2.0 million vehicle operational hours, and 347 confirmed component-level failures across braking, powertrain, electrical, tyre/wheel, and steering subsystems. The proposed pipeline integrates: (i) multi-source telemetry acquisition and quality control; (ii) cost-sensitive two-stage fault detection using class-weighted temporal deep learning for screening and feature-enriched gradient boosting for refinement; (iii) conformal probability calibration; (iv) local and global interpretability using SHAP attributions and attention diagnostics; and (v) concept-drift detection and recalibration. An Augmented User Intelligence (AUI) layer maps calibrated predictions and drift status into risk-stratified maintenance recommendations for technicians. On the held-out test set (months 20-24), the framework achieves recall of 93.1%, precision of 88.3%, AUPRC of 0.901, median alert lead time of 32.4 hours, and Expected Calibration Error (ECE) of 0.021. Longitudinal evaluation over 24 deployment months shows that drift monitoring and recalibration can recover performance degradation caused by seasonal, load-related, and software-driven distribution shifts. The results indicate that safe predictive maintenance depends on calibrated probabilities, transparent explanations, drift-aware monitoring, asymmetric misclassification costs, and structured human oversight rather than offline accuracy alone.",
+    "authors": [
+      "Yamur Al-Douri",
+      "Omar D. Mohammed"
+    ],
+    "source": "Crossref",
+    "venue": "International Journal of Prognostics and Health Management",
+    "date": "2026-12-24",
+    "doi": "10.36001/ijphm.2026.v17i2.5039",
+    "url": "https://doi.org/10.36001/ijphm.2026.v17i2.5039",
+    "source_id": "",
+    "score": 62.0,
+    "level": "B",
+    "title_zh": "AI Safety and Reliability in Condition Monitoring Systems for Heavy-Duty Trucks",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 62.0，推荐等级 B。"
+  },
+  {
+    "title": "Beyond lithium-ion batteries: The next-generation energy storage system for distributed grids",
+    "abstract": "Distributed renewable generation requires storage to balance rapid power fluctuations, shift energy over hours and sustain local supply during interruptions. Using a materials-to-grid framework, this review examines sodium-ion batteries, supercapacitors, redox flow batteries and aqueous zinc batteries, linking electrochemical properties to controllable power at the grid connection point. We compare how crystal structure, electrode architecture, interfacial reactions and electrolyte transport govern usable energy, power response, durability and low-temperature operation. Layered oxide and polyanion cathodes balance energy storage and structural stability differently; capacitors manage frequent power excursions, while flow and zinc systems support sustained storage and backup. Laboratory advances and engineering cases are linked to power conversion, battery management and energy management requirements, identifying chemistry-specific operating limits, state observability and auxiliary consumption as central links between material improvements and delivered grid services. We examine distributed-resource aggregation, intrinsic safety and coordinated grid operation, outlining priorities for multiscale modeling, data-driven design and standardized evaluation. Progress requires realistic cell configurations, representative duty cycles and field measurements connecting degradation to available power, net energy and lifetime cost. This framework guides joint development of storage materials, devices and controls for distributed grids.",
+    "authors": [
+      "Hanning Zhang",
+      "Deshun Wang",
+      "Jinhua Xue",
+      "Mingyue Liu",
+      "Haikun Wei",
+      "Tao Shui"
+    ],
+    "source": "OpenAlex",
+    "venue": "Energy Materials and Devices",
+    "date": "2026-12-25",
+    "doi": "10.26599/emd.2027.9370119",
+    "url": "https://doi.org/10.26599/emd.2027.9370119",
+    "source_id": "",
+    "score": 62.0,
+    "level": "B",
+    "title_zh": "Beyond lithium-ion batteries: The next-generation energy storage system for distributed grids",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 62.0，推荐等级 B。"
+  }
+]
