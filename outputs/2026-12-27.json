@@ -1,0 +1,316 @@
+[
+  {
+    "title": "Physics-informed machine learning for remaining useful life prediction of proton exchange membrane fuel cells: Degradation mechanisms, quantitative evidence, and future trends",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Renewable and Sustainable Energy Reviews",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1364032126011135?dgcid=rss_sd_all",
+    "source_id": "rss:20:Renewable and Sustainable Energy Reviews",
+    "score": 84.0,
+    "level": "B",
+    "title_zh": "Physics-informed machine learning for remaining useful life prediction of proton exchange membrane fuel cells: Degradation mechanisms, quantitative evidence, and future trends",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 84.0，推荐等级 B；期刊优先级第 17 位。"
+  },
+  {
+    "title": "Out-of-fold analysis of observed versus expected SOC consumption in real-world electric vehicle fleets",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26059931?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 107.0,
+    "level": "B",
+    "title_zh": "Out-of-fold analysis of observed versus expected SOC consumption in real-world electric vehicle fleets",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 107.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Battery storage management for a solar-powered residential community and an electric vehicle charging station under variable electricity demand",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26061980?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 75.0,
+    "level": "B",
+    "title_zh": "Battery storage management for a solar-powered residential community and an electric vehicle charging station under variable electricity demand",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 75.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "State of charge estimation of Li-ion batteries: A Transformer-based dual time-scale collaborative approach",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26061116?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 71.0,
+    "level": "B",
+    "title_zh": "State of charge estimation of Li-ion batteries: A Transformer-based dual time-scale collaborative approach",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 71.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Influence of coolant parameters on thermal and electrical performance of “cell-to-pack”-structured battery",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26060937?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 71.0,
+    "level": "B",
+    "title_zh": "Influence of coolant parameters on thermal and electrical performance of “cell-to-pack”-structured battery",
+    "one_sentence": "关注 pack 或车队级电池管理问题。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 71.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Artificial Intelligence Based Battery Management Systems for Electric Vehicles: State Estimation, Machine Learning, Thermal Management and safety",
+    "abstract": "Electric vehicles (EVs) have lithium ion battery packs, which are controlled by a battery management system (BMS). The BMS can improve both safety and performance of the battery pack by performing various control functions on individual cells. To evaluate battery condition, the BMS measures battery pack cell voltage, current, and temperature, to estimate other parameters like State of Charge (SOC), State of Health (SOH), State of Power (SOP), and Remaining Useful Life (RUL). This paper reviews different methods of calculating battery SOC, SOH, and RUL. Use of these methods for fault detection of the battery pack is also discussed along with ways of interfacing these methods with thermal management systems of the pack. Generally real time BMS employ equivalent circuit models and use the Kalman filtering method. Machine learning techniques are employed to estimate state of degradation of the battery pack. To obtain high precision estimates of SOC and SOH, these methods are combined, however the model parameters can be variable, being dependent on battery chemistry, and other parameters. As such, some improvement of this technology is required to adapt it to other battery chemistries, to perform online tests of the system, and to further explain the results to the user to reduce user concern. Thus we describe a multi task BMS in this paper to overcome the previously mentioned limitations. Index Terms—Battery management system, electric vehicles, artificial intelligence, machine learning, state of charge, state of health.",
+    "authors": [
+      "Anjit Kumar",
+      "Chethan R H",
+      "Jayanth -",
+      "Sudeep -"
+    ],
+    "source": "Crossref",
+    "venue": "International Journal For Multidisciplinary Research",
+    "date": "2026-12-26",
+    "doi": "10.36948/ijfmr.2026.v08i06.95010",
+    "url": "https://doi.org/10.36948/ijfmr.2026.v08i06.95010",
+    "source_id": "",
+    "score": 198.0,
+    "level": "B",
+    "title_zh": "Artificial Intelligence Based Battery Management Systems for Electric Vehicles: State Estimation, Machine Learning, Thermal Management and safety",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 198.0，推荐等级 B。"
+  },
+  {
+    "title": "Temperature-Dependent Degradation and Temperature-Robust State-of-Health Estimation of Sodium-Ion Batteries for Electric Vehicles: A Review",
+    "abstract": "Sodium-ion batteries (SIBs) are in the early stages of commercial production and are of interest for both cold-climate electric vehicles (EVs) and low cost EVs in general. Safety in SIBs can be assured by being able to monitor state of health (SOH) of the cell across various temperature states in application. Changes in temperature in any cell cause changes in cell voltage, capacity and impedance and may accelerate cell aging. In this paper we investigate degradation mechanisms of SIBs using literature on commercial hard-carbon/layered-oxide cells, electrochemical impedance spectroscopy (EIS) data, as well as several machine learning models to assess SOH. From the available commercial cell degradation data, low temperature operation of SIBs appears to result in sodium metal deposition on the anode of the cell. As for SOH models reviewed, while they on average perform well with error below 1%, they have generally been evaluated with single cell models, across limited operating conditions. To improve accuracy of battery SOH estimation models, we present a potential approach that incorporates various feature elements such as operating conditions, chemistry based references, along with controlled EIS. We identify several aspects in this area that require future work in order to implement SOH estimation models into EV battery management system (BMS).",
+    "authors": [
+      "Syed Anas",
+      "Yashwanth Mk",
+      "Abhishek Hansi",
+      "Adithya L And Dr.  Lakshmikanth S"
+    ],
+    "source": "OpenAlex",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "date": "2026-12-25",
+    "doi": "10.5281/zenodo.25621029",
+    "url": "https://doi.org/10.5281/zenodo.25621029",
+    "source_id": "",
+    "score": 114.0,
+    "level": "B",
+    "title_zh": "Temperature-Dependent Degradation and Temperature-Robust State-of-Health Estimation of Sodium-Ion Batteries for Electric Vehicles: A Review",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 114.0，推荐等级 B。"
+  },
+  {
+    "title": "Investigation of the Effects of SiO2 Nanoparticles in Coolant on R290-based Electric City Buses Battery Thermal Management",
+    "abstract": "As the global community strives to combat climate change and reduce carbon emissions, transition to heavy-duty electric vehicles, has become a strategic priority for sustainable transport. Operational efficiency and safety of these vehicles are constrained by battery thermal management under rising ambient temperatures. In ‘hot country’ regions, maintaining the battery within an ideal temperature frame is critical to prevent degradation and ensure fleet reliability. In this theoretical study, 50/50 water-ethylene glycol mixture in terms of mass was selected as the base case to obtain a balance between cooling performance, essential anti-freeze, and corrosion protection. Subsequently, impact of dispersing SiO2 nanoparticles with concentration of 0.5% to 2.5% by 0.5 increment in volume into the base mixture is examined. Addition of the nanoparticles leads to an increase in the heat transfer rate although the coolant’s effective specific heat decreased. This phenomenon was attributed to the increase in its effective density, which outweighed the net heat transfer due to the increase in mass flow rate, given the constant volumetric flow rate. This study performs thermodynamic analysis of an auxiliary cooling circuit (ACC) for heavy-duty battery packs, utilizing R290 as refrigerant. The system operates under a fixed coolant volumetric flow rate of 40 L/min and evaporation temperature of 15 °C. A dual-stage parametric investigation is conducted under three compressor compression ratios of 2.0, 2.5, and 3.0 at a constant compressor power of 1 200 W. To ensure battery safety, the system is designed to maintain a fixed coolant outlet temperature of 25 °C across all scenarios. At the end of the study, it is determined that the system remains thermodynamically feasible across all scenarios related to the nanofluid containing the highest concentration of nanoparticles, 2.5% SiO2-based coolant, except for the highest ambient temperature, Ta = 56.51 °C, and the highest battery thermal load, {\\dot{Q}}_{b} = 6 903 W, highlighting a specific thermodynamic boundary for real-world heavy-duty electric vehicle integration.",
+    "authors": [
+      "Muhammet Yasin KABA",
+      "Kemal Bilen"
+    ],
+    "source": "OpenAlex+Crossref",
+    "venue": "Proceedings of Automotive Science and Technology",
+    "date": "2026-12-25",
+    "doi": "10.29228/pastech.35",
+    "url": "https://doi.org/10.29228/pastech.35",
+    "source_id": "",
+    "score": 86.0,
+    "level": "B",
+    "title_zh": "Investigation of the Effects of SiO2 Nanoparticles in Coolant on R290-based Electric City Buses Battery Thermal Management",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 86.0，推荐等级 B。"
+  },
+  {
+    "title": "Lightweight Regime-Aware and Uncertainty-Aware Framework for Turbofan Remaining Useful Life Prediction",
+    "abstract": "Accurate Remaining Useful Life (RUL) prediction for aeroengines is challenged by operating-condition variability and unreliable uncertainty estimates. This work presents Transformer+, a compact regime-aware framework integrating K-means-based regime-wise normalization, learned regime embeddings, squeeze-and-excitation channel gating, local convolution, and Monte Carlo (MC) dropout. The framework is evaluated on all 707 official test engines of the four subsets of the NASA Commercial Modular Aero-Propulsion System Simulation dataset, using a 125-cycle RUL cap and hyperparameters selected on training-engine validation data only. A five-seed ensemble achieves Root Mean Square Error (RMSE) values of 13.73, 12.82, 13.42, and 14.31 cycles on FD001–FD004, respectively, with 30k–384k parameters per constituent network.Component-wise ablations and sensitivity analyses show that explicit regime conditioning improves predictive accuracy and training stability on the multi-condition subsets. After equal-budget hyperparameter retuning, removing both explicit regime-conditioning mechanisms increases the RMSE by 5.03 and 3.14 cycles on FD002 and FD004, respectively. Regime-wise normalization remains beneficial for the tested cluster counts (K = 4, 6, 9, and 12) and interaction-feature configurations, while learned embeddings generally provide limited additional benefit when this normalization is used. Raw MC dropout intervals are overconfident; conformal-style calibration on held-out training engines achieves 94–97% empirical coverage for nominal 95% intervals, although the intervals remain wide (about 60–67 cycles) and no formal finite-sample coverage guarantee is established. The findings clarify the role of regime conditioning in uncertainty-aware turbofan RUL prediction.",
+    "authors": [
+      "Kashif Khan",
+      "Mahadi Miraz"
+    ],
+    "source": "Crossref",
+    "venue": "International Journal of Prognostics and Health Management",
+    "date": "2026-12-25",
+    "doi": "10.36001/ijphm.2026.v17i2.5083",
+    "url": "https://doi.org/10.36001/ijphm.2026.v17i2.5083",
+    "source_id": "",
+    "score": 86.0,
+    "level": "B",
+    "title_zh": "Lightweight Regime-Aware and Uncertainty-Aware Framework for Turbofan Remaining Useful Life Prediction",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 86.0，推荐等级 B。"
+  },
+  {
+    "title": "Explainable Real-Time Monitoring of 24 V Auxiliary-Battery Health in Electric Buses Using Vehicle Telemetry",
+    "abstract": "Low-voltage (24 V) auxiliary battery failures represent a primary cause of oper-ational immobilization in electric city buses, frequently occurring even when the high-voltage traction system maintains sufficient state-of-charge. Traditional cloud-based machine learning approaches often suffer from poor explainability, high computational overhead, and susceptibility to corrupted edge telemetry, such as out-of-order timestamps, unmapped CAN ignition signals, and transient crank-ing voltage sags. In this study, an explainable, deterministic edge-telemetry framework is developed and deployed on commercial electric buses and verified on replayed diesel and 12 V records. The proposed algorithm executes directly within an on-board IoT telematics environment, integrating a multi-priority state fusion engine (hardware digital input, CAN-bus ignition, and physical alterna-tor/DC-DC voltage thresholds), monotonic elapsed time tracking, and a dual-window voltage slope estimator. Critical failure detection incorporates a 120-second continuous confirmation window coupled with a hysteresis episode lock to prevent duplicate alarm generation during deep discharge (Vbatt ≤ 22.50 V). Fur-thermore, a specific 45-hour sleep-drain validation model accounts for unassisted standby parasitic loads (0.750 A) without triggering false degradation flags. The method was validated through replay simulation of historical fleet records and live operational telemetry encompassing over 500,000 data packets. Results demon-strate 100% rejection of artificial time jumps, complete suppression of false alarms in 12 V utility fleets via automatic architecture gating, and accurate zero-hour remaining lifetime prediction under genuine battery collapse. The framework delivers an auditable, computationally lightweight prognostic layer that bridges raw CAN/telematics streams and workshop maintenance management.",
+    "authors": [
+      "Ömer Faruk BOYRAZ",
+      "Akif Kadir Kayar"
+    ],
+    "source": "OpenAlex+Crossref",
+    "venue": "Proceedings of Automotive Science and Technology",
+    "date": "2026-12-25",
+    "doi": "10.29228/pastech.30",
+    "url": "https://doi.org/10.29228/pastech.30",
+    "source_id": "",
+    "score": 80.0,
+    "level": "B",
+    "title_zh": "Explainable Real-Time Monitoring of 24 V Auxiliary-Battery Health in Electric Buses Using Vehicle Telemetry",
+    "one_sentence": "关注 pack 或车队级电池管理问题。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 80.0，推荐等级 B。"
+  },
+  {
+    "title": "Thermal Runaway in Lithium-ion Batteries in Aviation: A Review From Civil and Military Perspectives Using Twin Based Approaches",
+    "abstract": "The accelerating electrification of aviation has made lithium-ion batteries critical components in electric and hybrid-electric aircraft, eVTOL systems, urban air mobility platforms, and long-endurance unmanned aerial vehicles, directly affecting flight safety and mission continuity. This review investigates battery thermal runaway from an integrated civil and military aviation perspective using a mission-oriented, system-level framework. It systematically examines aviation battery applications, the multilevel mechanisms of thermal runaway, international certification and regulatory frameworks, and simulation-based assessment methods, including electrochemical, thermal, mechanical, multiphysics, and system-level thermal network models. Particular attention is given to digital twin approaches and their integration with battery management systems. The review shows that aviation-specific operating environments can reduce the thermal runaway initiation threshold and accelerate cell-to-cell propagation, indicating that conventional cell-centric assessments are insufficient for reliable aviation risk evaluation. Digital twins offer strategic value by enabling predictive monitoring of thermal runaway risk, dynamic adaptation of mission profiles, and proactive risk mitigation before and during flight. The review also highlights distinct priorities between civil and military aviation: civil applications emphasize certification, standardized safety assurance, and passenger protection, whereas military applications additionally prioritize mission continuity, operational flexibility, and resilience under demanding conditions. Overall, thermal runaway should be treated as a proactive, multidimensional system-level risk addressed throughout the design, certification, and operational phases of aviation systems.",
+    "authors": [
+      "Ayşenur Topçu",
+      "Özge Yetik"
+    ],
+    "source": "OpenAlex",
+    "venue": "International Journal of Aviation Science and Technology",
+    "date": "2026-12-25",
+    "doi": "10.23890/ijast.vm08is01.0105",
+    "url": "https://doi.org/10.23890/ijast.vm08is01.0105",
+    "source_id": "",
+    "score": 78.0,
+    "level": "B",
+    "title_zh": "Thermal Runaway in Lithium-ion Batteries in Aviation: A Review From Civil and Military Perspectives Using Twin Based Approaches",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 78.0，推荐等级 B。"
+  },
+  {
+    "title": "Adaptive power management in hybrid AC–DC microgrids using centralized energy storage with fuel cell, battery, and supercapacitor",
+    "abstract": "A centralized energy management strategy is proposed for a hybrid AC–DC microgrid that integrates a hybrid energy storage system (HESS), consisting of a battery storage system (BSS), supercapacitor (SC), and proton exchange membrane fuel cell (PEMFC). The proposed control mechanism ensures coordinated power sharing among the storage components to maintain voltage and frequency stability under varying load conditions. The SC is employed to manage fast transient loads, whereas the BSS and PEMFC address the steady-state power requirements. To improve hydrogen utilization and preserve battery health, the PEMFC output is regulated through a reverse sigmoidal function driven by the battery’s state of charge (SoC). This prevents deep discharge of the battery during high-demand periods and allows dynamic adaptation of the PEMFC power contribution as SoC declines. The effectiveness of the proposed method is evaluated through six simulation scenarios covering power surplus and deficit conditions on both AC and DC sides. Results demonstrate improved load balancing, more efficient energy distribution, and enhanced system stability when compared to conventional configurations lacking integrated control across multiple storage elements. These findings underscore the potential of coordinated HESS operation in advancing the performance and reliability of hybrid microgrid systems.",
+    "authors": [
+      "D. Jain",
+      "Dipti Saxena",
+      "Ghanshyam Singh"
+    ],
+    "source": "OpenAlex",
+    "venue": "Next Energy",
+    "date": "2026-12-25",
+    "doi": "10.1016/j.nxener.2026.101303",
+    "url": "https://doi.org/10.1016/j.nxener.2026.101303",
+    "source_id": "",
+    "score": 76.0,
+    "level": "B",
+    "title_zh": "Adaptive power management in hybrid AC–DC microgrids using centralized energy storage with fuel cell, battery, and supercapacitor",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 76.0，推荐等级 B。"
+  }
+]
