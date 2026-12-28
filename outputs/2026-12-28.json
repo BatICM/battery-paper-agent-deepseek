@@ -1,0 +1,323 @@
+[
+  {
+    "title": "State of charge guided time series aggregation to capture long duration energy storage behaviour in energy system models",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Applied Energy",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0306261926023020?dgcid=rss_sd_all",
+    "source_id": "rss:9:Applied Energy",
+    "score": 100.25,
+    "level": "A",
+    "title_zh": "State of charge guided time series aggregation to capture long duration energy storage behaviour in energy system models",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "高：与 BMS 核心任务直接相关，且来源或潜力较高，建议精读。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 100.25，推荐等级 A；期刊优先级第 8 位。"
+  },
+  {
+    "title": "Out-of-fold analysis of observed versus expected SOC consumption in real-world electric vehicle fleets",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26059931?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 107.0,
+    "level": "B",
+    "title_zh": "Out-of-fold analysis of observed versus expected SOC consumption in real-world electric vehicle fleets",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 107.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Physics-guided data augmentation with temporal refinement and label-consistency screening for lithium-ion battery state-of-charge estimation",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X2606158X?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 77.0,
+    "level": "B",
+    "title_zh": "Physics-guided data augmentation with temporal refinement and label-consistency screening for lithium-ion battery state-of-charge estimation",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 77.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "State of charge estimation of Li-ion batteries: A Transformer-based dual time-scale collaborative approach",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26061116?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 71.0,
+    "level": "B",
+    "title_zh": "State of charge estimation of Li-ion batteries: A Transformer-based dual time-scale collaborative approach",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 71.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Influence of coolant parameters on thermal and electrical performance of “cell-to-pack”-structured battery",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26060937?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 71.0,
+    "level": "B",
+    "title_zh": "Influence of coolant parameters on thermal and electrical performance of “cell-to-pack”-structured battery",
+    "one_sentence": "关注 pack 或车队级电池管理问题。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 71.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Physics-guided data augmentation with temporal refinement and label-consistency screening for lithium-ion battery state-of-charge estimation",
+    "abstract": "",
+    "authors": [
+      "Boyu Li",
+      "Juncheng Fu",
+      "Yuhao Pan",
+      "Jichang Peng",
+      "Lei Cai",
+      "Zhengxiang Song",
+      "Jinhao Meng"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-26",
+    "doi": "10.1016/j.est.2026.126494",
+    "url": "https://doi.org/10.1016/j.est.2026.126494",
+    "source_id": "",
+    "score": 59.0,
+    "level": "B",
+    "title_zh": "Physics-guided data augmentation with temporal refinement and label-consistency screening for lithium-ion battery state-of-charge estimation",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 59.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "State of charge estimation of Li-ion batteries: A Transformer-based dual time-scale collaborative approach",
+    "abstract": "",
+    "authors": [
+      "Kun Liang",
+      "Jun Chu",
+      "Zhang Chuanlin",
+      "Mengshen Chen"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-26",
+    "doi": "10.1016/j.est.2026.126447",
+    "url": "https://doi.org/10.1016/j.est.2026.126447",
+    "source_id": "",
+    "score": 53.0,
+    "level": "B",
+    "title_zh": "State of charge estimation of Li-ion batteries: A Transformer-based dual time-scale collaborative approach",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 53.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Artificial Intelligence Based Battery Management Systems for Electric Vehicles: State Estimation, Machine Learning, Thermal Management and safety",
+    "abstract": "Electric vehicles (EVs) have lithium ion battery packs, which are controlled by a battery management system (BMS). The BMS can improve both safety and performance of the battery pack by performing various control functions on individual cells. To evaluate battery condition, the BMS measures battery pack cell voltage, current, and temperature, to estimate other parameters like State of Charge (SOC), State of Health (SOH), State of Power (SOP), and Remaining Useful Life (RUL). This paper reviews different methods of calculating battery SOC, SOH, and RUL. Use of these methods for fault detection of the battery pack is also discussed along with ways of interfacing these methods with thermal management systems of the pack. Generally real time BMS employ equivalent circuit models and use the Kalman filtering method. Machine learning techniques are employed to estimate state of degradation of the battery pack. To obtain high precision estimates of SOC and SOH, these methods are combined, however the model parameters can be variable, being dependent on battery chemistry, and other parameters. As such, some improvement of this technology is required to adapt it to other battery chemistries, to perform online tests of the system, and to further explain the results to the user to reduce user concern. Thus we describe a multi task BMS in this paper to overcome the previously mentioned limitations. Index Terms—Battery management system, electric vehicles, artificial intelligence, machine learning, state of charge, state of health.",
+    "authors": [
+      "Anjit Kumar",
+      "Chethan R H",
+      "Jayanth -",
+      "Sudeep -"
+    ],
+    "source": "OpenAlex+Crossref",
+    "venue": "International Journal For Multidisciplinary Research",
+    "date": "2026-12-26",
+    "doi": "10.36948/ijfmr.2026.v08i06.95010",
+    "url": "https://doi.org/10.36948/ijfmr.2026.v08i06.95010",
+    "source_id": "",
+    "score": 198.0,
+    "level": "B",
+    "title_zh": "Artificial Intelligence Based Battery Management Systems for Electric Vehicles: State Estimation, Machine Learning, Thermal Management and safety",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 198.0，推荐等级 B。"
+  },
+  {
+    "title": "State of Charge Driven Performance of DC Fast Charging Systems: Implications for Infrastructure Utilisation and Economics",
+    "abstract": "Manufacturers’ peak power ratings often guide the expansion of Direct Current Fast Charging (DCFC) infrastructure for electric vehicles, yet real-world charging performance is governed by Battery Management System (BMS) control, battery State of Charge (SOC), thermal conditions, and battery characteristics. This study evaluates DC fast charging as an SOC-driven process and examines how power tapering affects charger utilisation and techno-economic performance. We conducted an empirical SOC-segmented analysis using ABB Terra DC fast chargers operating under standard protocols. Results show that peak power occurs at low-to-mid SOC. In contrast, significant power reduction beyond 60–70% SOC limits energy throughput and underutilises high-power chargers, particularly for conventional 400 V battery platforms evaluated in this study. On representative charging curves, sustained power was 83–94% of plateau power within 10–70% SOC but only 46–58% over a full 10–100% SOC session. The study concludes that fast-charging infrastructure should be planned using SOC-based sustained power rather than rated kW to improve infrastructure utilisation and techno-economic performance.",
+    "authors": [
+      "Mohd Afifi Zulkifle",
+      "Akmal Nizam Mohammed",
+      "Mahmood Anwar",
+      "Azmin Shakrine Mohd Rafie"
+    ],
+    "source": "OpenAlex",
+    "venue": "International Journal of Integrated Engineering",
+    "date": "2026-12-26",
+    "doi": "",
+    "url": "https://openalex.org/W7254827152",
+    "source_id": "",
+    "score": 102.0,
+    "level": "B",
+    "title_zh": "State of Charge Driven Performance of DC Fast Charging Systems: Implications for Infrastructure Utilisation and Economics",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 102.0，推荐等级 B。"
+  },
+  {
+    "title": "Advanced Energy Management and Performance Optimization of Quad-Source Hybrid Electric Vehicles: A Comprehensive Simulation Study",
+    "abstract": "The global transition toward sustainable transportation demands innovative powertrain architectures capable of addressing the limitations inherent in single-source electric vehicles. This paper presents a comprehensive simulation-based evaluation of a multi-source hybrid electric vehicle (MS-HEV) integrating four distinct energy sources: lithium-ion batteries, proton exchange membrane fuel cells (PEMFC), vehicle-integrated photovoltaics (VIPV), and compressed-air energy storage (CAES). A unified mathematical modeling framework is developed for each energy source, implemented within MATLAB/Simulink using validated component models. The proposed energy management strategy employs a hierarchical control architecture combining rule-based mode selection with optimization-based power distribution using the Equivalent Consumption Minimization Strategy (ECMS). Simulation results across NEDC, WLTP, and FTP-75 driving cycles demonstrate that the quad-source configuration achieves 56.6% energy efficiency and 23.7% fuel economy improvement over conventional fuel cell hybrid vehicles. For passenger car applications (75 kWh battery, 100 kW fuel cell, 350 W PV), hydrogen consumption decreases to 0.58 kg/100 km compared to 0.76 kg/100 km for conventional FCEVs. Commercial vehicle configurations (300 kWh battery, 300 kW fuel cell, 2 kW PV) achieve driving range extensions of 12–25 km daily from solar integration alone. Transient power buffering reduces the number of degradation-inducing fuel-cell events by 93% relative to a non-hybridized fuel-cell powertrain, and by 71% relative to a fuel-cell/battery hybrid, while the battery state of charge is kept inside its 30-90% window; the degradation model translates this into a threefold increase in projected stack life. An economic sensitivity analysis identifies the hydrogen price, the avoided stack-replacement cost and the lifetime distance as the parameters that decide cost parity, which is reached for high-utilization commercial duty rather than for passenger-car use. The study therefore establishes the technical viability of the quad-source architecture and delimits the application domain in which it is also economically meaningful.",
+    "authors": [
+      "Kadir Aydın"
+    ],
+    "source": "OpenAlex",
+    "venue": "International Journal of Automotive Science And Technology",
+    "date": "2026-12-26",
+    "doi": "10.30939/ijastech..1992526",
+    "url": "https://doi.org/10.30939/ijastech..1992526",
+    "source_id": "",
+    "score": 88.0,
+    "level": "B",
+    "title_zh": "Advanced Energy Management and Performance Optimization of Quad-Source Hybrid Electric Vehicles: A Comprehensive Simulation Study",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 88.0，推荐等级 B。"
+  },
+  {
+    "title": "Deep reinforcement learning for hybrid vehicle energy management with adaptive reward weighting and power demand prediction",
+    "abstract": "Power split hybrid electric vehicles require energy management that balances fuel economy, state of charge (SOC) regulation and battery use under changing loads. Fixed reward weights limit how objective priorities adapt to changing operating conditions. A twin delayed deep deterministic policy gradient (TD3) framework integrates adaptive reward weighting with causal power demand prediction. The multiobjective tradeoff mechanism generates bounded weights from current traction demand and SOC and battery power responses after action execution. The power demand prediction module augments observations with short term demand features using current and historical measurements. Simulations incorporating engine fuel consumption data use five fixed random seeds. Ablation on the Worldwide harmonized Light vehicles Test Cycle shows complementary fuel savings from both modules. Relative to TD3, the joint strategy reduces SOC-corrected fuel consumption by 6.52%, with comparable terminal SOC deviations and lower battery throughput and energy-weighted mean brake specific fuel consumption. Without retraining, the frozen joint strategy reduces corrected fuel consumption by 8.17% on the Urban Dynamometer Driving Schedule and 1.95% on the Highway Fuel Economy Test. These results support coordinating physical response feedback and short term demand awareness for efficient energy management within the tested vehicle model and driving cycles.",
+    "authors": [
+      "Chenfang Wang",
+      "Anbin Hu",
+      "Jinyu Liu",
+      "Yu Zhang"
+    ],
+    "source": "OpenAlex",
+    "venue": "Proceedings of the Institution of Mechanical Engineers, Part D: Journal of Automobile Engineering",
+    "date": "2026-12-26",
+    "doi": "10.1177/09544070261513899",
+    "url": "https://doi.org/10.1177/09544070261513899",
+    "source_id": "",
+    "score": 62.0,
+    "level": "B",
+    "title_zh": "Deep reinforcement learning for hybrid vehicle energy management with adaptive reward weighting and power demand prediction",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 62.0，推荐等级 B。"
+  },
+  {
+    "title": "Reliability-Driven Design of a Locally Built 2 kW Solar Generator with IoT Monitoring",
+    "abstract": "Frequent grid failures in Nigeria create strong demand for clean, affordable backup power, yet locally assembled solar generators are rarely analysed for electrical reliability. This paper presents the design, construction and testing of a locally sourced solar generator with a 2.5 kVA inverter (2 kW real-power design target), a commercial 30 A maximum power point tracking controller, a 75-cell lithium-ion battery bank, and a wireless monitoring unit with a cloud database and an Android application. In a 120-minute progressive load test, the prototype maintained 230 V, 50 Hz while the load was raised in steps to 1,500 W (75% of the design target); operation at 2 kW was not tested. The end-of-charge pack voltages correspond to calculated averages of 4.60 V and 4.40 V per series group, above the 4.2 V limit, and the battery-side current at 1,500 W is estimated at about 178 A for an assumed inverter efficiency of 0.85. Reconfiguring 70 of the 75 cells into 7 or 14 series groups reduces the estimated current by factors of 2.3 and 4.7, and a battery management system and inverter-rated fuses are specified. Two further improvements were evaluated by simulation only: a filtered sinusoidal output stage lowers total harmonic distortion from 35.7% to 0.26% (ideal model, resistive load, harmonics up to 5 kHz), and an adaptive-step perturb-and-observe law reaches 99.9% energy efficiency under irradiance steps without per-condition tuning. The results give a practical, reliability-driven design basis for low-cost solar generators with remote monitoring.",
+    "authors": [
+      "Golden Enobakhare",
+      "Ehijie Elijah Okoh"
+    ],
+    "source": "OpenAlex",
+    "venue": "International Journal of Energy and Smart Grid",
+    "date": "2026-12-26",
+    "doi": "10.55088/ijesg.2080879",
+    "url": "https://doi.org/10.55088/ijesg.2080879",
+    "source_id": "",
+    "score": 60.0,
+    "level": "B",
+    "title_zh": "Reliability-Driven Design of a Locally Built 2 kW Solar Generator with IoT Monitoring",
+    "one_sentence": "关注 pack 或车队级电池管理问题。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 60.0，推荐等级 B。"
+  }
+]
