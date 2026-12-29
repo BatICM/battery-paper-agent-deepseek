@@ -1,0 +1,327 @@
+[
+  {
+    "title": "State of charge guided time series aggregation to capture long duration energy storage behaviour in energy system models",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Applied Energy",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0306261926023020?dgcid=rss_sd_all",
+    "source_id": "rss:9:Applied Energy",
+    "score": 100.25,
+    "level": "A",
+    "title_zh": "State of charge guided time series aggregation to capture long duration energy storage behaviour in energy system models",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "高：与 BMS 核心任务直接相关，且来源或潜力较高，建议精读。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 100.25，推荐等级 A；期刊优先级第 8 位。"
+  },
+  {
+    "title": "Degradation-aware optimal dispatch of heterogeneous second-life battery fleets in renewable microgrids using an adaptive chaotic teaching–learning-based optimization with opposition-based learning",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26060536?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 89.0,
+    "level": "B",
+    "title_zh": "Degradation-aware optimal dispatch of heterogeneous second-life battery fleets in renewable microgrids using an adaptive chaotic teaching–learning-based optimization with opposition-based learning",
+    "one_sentence": "关注 pack 或车队级电池管理问题。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 89.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Thermo-hydraulic performance evaluation of offset guide baffles for immersion-cooled lithium-ion battery thermal management",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26062079?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 69.0,
+    "level": "B",
+    "title_zh": "Thermo-hydraulic performance evaluation of offset guide baffles for immersion-cooled lithium-ion battery thermal management",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 69.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Application of Relaxation Voltage in Lithium Iron Phosphate Battery Life Prediction",
+    "abstract": "Relaxation voltage measured after a full charge has been used to predict the knee point and remaining useful life (RUL) of NCA and NCM lithium-ion cells. This study examines whether the same framework can be applied to lithium iron phosphate (LFP) cells with a much shorter signal: the one-minute rest that interrupts fast charging once 0.88 Ah has been charged, which is 80% of the nominal capacity. Cells of the 2017-05-12 batch of the Massachusetts Institute of Technology (MIT)–Stanford LFP/graphite dataset, cycled at 30 °C under different fast-charging policies, are used. Six relaxation-voltage samples taken during the rest are strongly correlated with the state of health (SOH); much of this dependence arises because the rest, reached at a fixed charge throughput, occurs at a higher true state of charge (SOC) as the capacity fades. These samples are used as inputs to convolutional neural network (CNN), gated recurrent unit (GRU) and long short-term memory (LSTM) models, and to linear, kernel and tree-based baselines that predict the cycles to knee point (CTK) and the RUL; three existing strategies for passing knee-point information to RUL prediction are compared. Under a cell-wise six-fold cross-validation repeated with three seeds, support-vector regression gives the lowest mean absolute errors, 57 cycles for CTK and 61 cycles for RUL. The deep models give 62–66 cycles, close to tree ensembles, whereas linear models are no better than a cycle-number-only baseline for CTK. Mapping the knee point linearly to the end of life gives the largest RUL errors. Two further analyses qualify these results. Resolved by prediction stage, the errors at cycle 50 and cycle 100 are no lower than those of the cycle-number-only baseline, and the relaxation voltage becomes useful only from about 20% to 30% of the life of a cell onward, so the method does not support early prediction. Comparing the six-sample input with reduced inputs shows that the voltage drop and the slope, which discard the absolute level, carry almost no information, and that two samples, at 5 s and at 30 s, reproduce the accuracy of the full sequence. The framework can therefore be transferred to LFP cells and to a one-minute rest during charging, although with errors about three to four times larger than those reported for NCA cells, and the deep networks tested here, whose settings were fixed in advance rather than tuned, did not outperform support-vector regression on this six-sample input. The study is a proof of concept on one laboratory dataset; validation under other temperatures, rest durations and cell types is still required.",
+    "authors": [
+      "Cheng-Hao Yu",
+      "Bo-Hong Li",
+      "Yan-Bo You",
+      "Cheng-Chien Kuo"
+    ],
+    "source": "Crossref",
+    "venue": "Applied Sciences",
+    "date": "2026-12-27",
+    "doi": "10.3390/app0004287933",
+    "url": "https://doi.org/10.3390/app0004287933",
+    "source_id": "",
+    "score": 120.0,
+    "level": "B",
+    "title_zh": "Application of Relaxation Voltage in Lithium Iron Phosphate Battery Life Prediction",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 120.0，推荐等级 B。"
+  },
+  {
+    "title": "A Validated Regression Framework for Electric-Vehicle Battery Cell-Imbalance Prediction",
+    "abstract": "This study presents a regression framework for estimating a Cell Imbalance Index (CII), defined as the equal-weight mean of the absolute standardized deviations of State of Charge (SOC), State of Health (SOH), and temperature from their pack means. The data comprise 1,000 records from a public EV charging dataset, in two constructed Pack_ID groups. Three wavelet transforms (DWT, SWT, DyDWT) were evaluated as preprocessing methods but reduced accuracy and were not retained. Three regression approaches were compared: multilevel (mixed-effects) regression, Particle Swarm Optimization (PSO)-tuned sinusoidal-basis regression, and polynomial ridge regression. Under a leakage-free protocol, polynomial ridge regression achieved the best held-out performance, with an R² of 0.979, RMSE of 0.047, and MAE of 0.038, and a mean R² of 0.971 ± 0.006 across 10 random 70/30 splits. PSO-tuned sinusoidal regression achieved an R² of 0.961, while multilevel regression achieved an R² of −0.007. Because CII is computed from SOC, SOH, and temperature, this accuracy reflects estimation of the defined index rather than independent prediction of physical imbalance. Accordingly, a model using only the two non-index inputs, cabin temperature and humidity, achieved an R² of −0.013. A separate leave-one-battery-out assessment using 34 NASA PCoE battery units for SOH estimation gave R² values of 0.70 for polynomial regression and −35.5 for multilevel regression. Nonlinear regression therefore estimates the defined CII effectively. However, further validation using additional battery packs and actual cell-level measurements is necessary to establish its applicability to physical cell-to-cell imbalance assessment.",
+    "authors": [
+      "Neeraja T",
+      "Kalpalatha Reddy T"
+    ],
+    "source": "Crossref",
+    "venue": "International Journal of Electronics and Communication Engineering",
+    "date": "2026-12-29",
+    "doi": "10.14445/23488549/ijece-v13i12p101",
+    "url": "https://doi.org/10.14445/23488549/ijece-v13i12p101",
+    "source_id": "",
+    "score": 102.0,
+    "level": "B",
+    "title_zh": "A Validated Regression Framework for Electric-Vehicle Battery Cell-Imbalance Prediction",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 102.0，推荐等级 B。"
+  },
+  {
+    "title": "Validation of a Prescribed-Fire FDS Model Based on a Full-Scale Battery Electric Vehicle Thermal Runaway Test and Assessment of Thermal Exposure at Parking-Bay Boundaries",
+    "abstract": "This study performed a full-scale free-burn test of a battery electric passenger car, evaluated a fire dynamics simulator (FDS) model against measured temperatures, and used the model to assess thermal exposure at parking bay boundaries. A vehicle with a 70 kWh-class battery pack at a state of charge of at least 90% was ignited by locally heating a single cell, and the heat release rate (HRR) and temperatures at 46 locations in the battery pack, cabin, and surroundings were measured. The first thermal runaway occurred 28 min after heating began and propagated through the pack for more than 35 min, whereas the HRR remained below 70 kW. The HRR then increased to 6.52 MW within approximately 5 min and peaked at 6.86 MW at 71 min. The total heat release was 8.89 GJ. In the FDS model, the measured HRR was prescribed for the battery pack and cabin burners, with the cabin share increasing during cabin involvement. The glazing was removed at cabin ignition. Because the time alignments of the HRR, glazing removal, and cabin-burner share were set with reference to the measured temperatures, the peak temperatures from the model were evaluated. The mean absolute error (MAE) in peak cabin temperature, expressed relative to the measured values, was 13.5%, with 11 of 12 locations within ± 30%. By contrast, the peak exterior temperatures were overpredicted on the left side by 26% and underpredicted above, in front of, and behind the vehicle by 51-64%. Across the three fire-source configurations, the exterior MAE varied by no more than 1.1 percentage points, and the location-dependent error pattern persisted. The radiative heat flux 0.25 m from the vehicle sides reached 107-118 kW/m2 and exceeded 20 kW/m2 for approximately 12 min, indicating high thermal exposure near the parking bay boundaries under the modeled conditions.",
+    "authors": [
+      "Byongyoun Hwang",
+      "Jaewhan Ko",
+      "Seungun Chae",
+      "Mintaek Yoo"
+    ],
+    "source": "OpenAlex",
+    "venue": "Korean Society of Hazard Mitigation",
+    "date": "2026-12-28",
+    "doi": "10.9798/kosham.2026.26.6.363",
+    "url": "https://doi.org/10.9798/kosham.2026.26.6.363",
+    "source_id": "",
+    "score": 86.0,
+    "level": "B",
+    "title_zh": "Validation of a Prescribed-Fire FDS Model Based on a Full-Scale Battery Electric Vehicle Thermal Runaway Test and Assessment of Thermal Exposure at Parking-Bay Boundaries",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 86.0，推荐等级 B。"
+  },
+  {
+    "title": "Attention mechanism-based transformer model for remaining useful life prediction of turbofan engines using the C-MAPSS dataset",
+    "abstract": "Abstract Remaining useful life (RUL) prediction of turbofan engines is a central task in prognostics and health management, directly influencing maintenance scheduling and flight safety. Recurrent architectures such as long short-term memory (LSTM) networks have been widely applied for this purpose, yet they process sensor sequences serially and can struggle with long-range temporal dependencies. This paper presents an attention mechanism-based Transformer model designed to predict the RUL of turbofan engines from multivariate sensor data. The model combines a one-dimensional convolutional neural network (1D CNN) front-end for local feature extraction with sinusoidal positional encoding and a two-block Transformer encoder that leverages multi-head self-attention to capture both short- and long-range dependencies in parallel. Global average pooling followed by a dense regression head produces a scalar RUL estimate. Experiments are conducted on the FD002 subset of NASA’s Commercial Modular Aero-Propulsion System Simulation (C-MAPSS) dataset, which contains six operating conditions and 260 training engines. The proposed Transformer model achieves a root mean square error (RMSE) of 18.64, a mean absolute error (MAE) of 13.96 and a PHM08 score of 2597.57, the lowest RMSE and MAE among the LSTM and 1D CNN+LSTM baselines evaluated on the same dataset. An ablation over the number of encoder blocks and attention heads (16 configurations, three random seeds each) shows that accuracy is largely insensitive to both hyperparameters within a stable range of one to three blocks. A zero-shot cross-dataset evaluation shows that the FD002-trained model transfers to FD001 (RMSE 20.53), which shares its fault mode, but not to FD003 and FD004, which contain an additional fan fault mode absent from the training data. These results demonstrate that the self-attention mechanism offers an effective alternative to recurrence-based architectures for engine degradation modelling.",
+    "authors": [
+      "Furkan İşbilen",
+      "Mehmet Konar",
+      "Oguz Bektas"
+    ],
+    "source": "Crossref",
+    "venue": "The Aeronautical Journal",
+    "date": "2026-12-29",
+    "doi": "10.1017/aer.2026.10300",
+    "url": "https://doi.org/10.1017/aer.2026.10300",
+    "source_id": "",
+    "score": 72.0,
+    "level": "B",
+    "title_zh": "Attention mechanism-based transformer model for remaining useful life prediction of turbofan engines using the C-MAPSS dataset",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 72.0，推荐等级 B。"
+  },
+  {
+    "title": "Driver‐Adaptive Energy Consumption Modeling for Battery Electric Vehicles via Structured Behavioral Uncertainty",
+    "abstract": "ABSTRACT This paper presents a driver‐adaptive energy consumption (EC) prediction framework for battery electric vehicles based on structured behavioral uncertainty. A physics‐based baseline model is first developed using segment‐level driving statistics, and then driver‐induced variability is modeled as a multiplicative correction to the baseline EC. A Gaussian mixture model is used to construct a probabilistic latent representation of driving style, whereas a Quantile‐Regression model maps the behavioral information to an energy correction factor. The proposed framework is evaluated using real‐world fleet data collected from 19 drivers under highway and urban driving conditions. Compared to the baseline model, the proposed method reduces validation mean absolute error (MAE) and root mean square error by 18%–19% and 17%–37%, respectively, with percentage MAE improving by 1.2–1.9 percentage points across the highway and urban conditions. Relative to extreme gradient boosting, the proposed method achieves comparable accuracy while retaining full interpretability because each predicted deviation can be directly traced to a specific driving style component. An ablation study further confirms that both the Gaussian mixture representation and the correction structure are necessary for the prediction accuracy. These results demonstrate that driver behavior can be modeled as a structured and interpretable deviation from a physics‐based baseline, offering a transparent alternative to black‐box learning methods.",
+    "authors": [
+      "Syed Adil Ahmed",
+      "Kyoung Hyun Kwak",
+      "Youngki Kim",
+      "Heeseong Kim",
+      "Justin Holmer",
+      "Brian Link",
+      "Peter J. Richmond",
+      "Dokyung Yim"
+    ],
+    "source": "Crossref",
+    "venue": "ASME Letters in Dynamic Systems and Control",
+    "date": "2026-12-27",
+    "doi": "10.1002/alds.70004",
+    "url": "https://doi.org/10.1002/alds.70004",
+    "source_id": "",
+    "score": 60.0,
+    "level": "B",
+    "title_zh": "Driver‐Adaptive Energy Consumption Modeling for Battery Electric Vehicles via Structured Behavioral Uncertainty",
+    "one_sentence": "关注 pack 或车队级电池管理问题。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 60.0，推荐等级 B。"
+  },
+  {
+    "title": "Synthetic Data, Synthetic Personas, Digital Twins, Social Digital Twins and Digital Human Twins Through a Disability Studies and Ability Studies Lens: A Scoping Review",
+    "abstract": "Synthetic data, which is artificially generated data that mimics real-world data, is increasingly used across many applications. These include synthetic personas (digital characters that simulate real human beings), digital twins (virtual representations of physical systems), digital human twins (virtual representations of human beings), and social digital twinning (which uses social data). Disabled people already face problems with who generates data about them and what data is generated. Synthetic data, personas, and digital twins can increase or decrease the data problems disabled people face. The objective of our scoping review was to analyze the extent to which, and the ways in which, the academic literature on synthetic data and personas, and digital twins (including social digital twins) covered disabled people. We particularly investigated whether the literature engaged with the social problems these technologies might pose for disabled people. We searched the abstracts in Scopus, Web of Science, Compendex, and the 80 databases of EBSCO-HOST. Of the 166,201 abstracts obtained with various terms linked to synthetic data and synthetic personas, eight contained the terms “disabled people” or “people with disabilities”. Using a variety of disability- and impairment-related terms generated 355 sources, of which 188 were false positives, 116 reflected a medical focus, and 51 focused on disabled people outside of a medical angle. Four of these 51 sources mentioned some social problems. None focused on the social problems the synthetics technologies could create for disabled people. For digital twin-related terms, the starting number of abstracts was 127,444. Fourteen abstracts contained the terms “disabled people” or “people with disabilities”, and 314 abstracts the whole set of disability and impairment terms. Of the 314 sources, 139 were false positives, 104 reflected a medical focus, and 71 focused on disabled people outside of a medical angle. Of these 71, two sources focused on the social problems the technology might pose for disabled people, and five mentioned some social problems without social problems being the focus. No source covering “social digital twins” mentioned our disability or impairment terms. Within the full text of the sources addressing social problems, many different social problems were noted. Within the 51 abstracts, the main themes were goal-driven and application-driven, and within the 71 abstracts, the top two themes were accessibility and application use. In general, the tone of coverage was techno-optimistic, as indicated by the low level of sources addressing potential and already-present social problems that the technologies might pose for disabled people. Concepts central to the critical analysis of the social reality of disabled people, such as ableism and ableist, were rarely present, and disablism, disableist, disability justice, and ability justice were absent.",
+    "authors": [
+      "Gregor Wolbring",
+      "Manel Djebrouni",
+      "Svetlana Yanushkevich"
+    ],
+    "source": "Crossref",
+    "venue": "Societies",
+    "date": "2026-12-29",
+    "doi": "10.3390/soc0004680074",
+    "url": "https://doi.org/10.3390/soc0004680074",
+    "source_id": "",
+    "score": 52.0,
+    "level": "B",
+    "title_zh": "Synthetic Data, Synthetic Personas, Digital Twins, Social Digital Twins and Digital Human Twins Through a Disability Studies and Ability Studies Lens: A Scoping Review",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 52.0，推荐等级 B。"
+  },
+  {
+    "title": "Battery electric vehicle production in the European Union: A sustainable supply chain engineering approach",
+    "abstract": "Electric vehicles (EVs) are a key means of reducing greenhouse gas emissions from transport. Their production relies heavily on the manufacture of individual components, particularly for battery electric vehicles (BEVs) because of their specific battery packs, electric motors, and electronics. China is a leading producer of BEVs for various domestic and foreign brands and is therefore a major supplier to the EU market. Current supply chains rely on finished vehicle logistics (FVL), with completed vehicles delivered by RO-RO (roll-on/roll-off) transport. These chains are energy-intensive, generate a high carbon footprint, and present greater transport safety challenges than separate deliveries of batteries in containers. The study adopts a multi-scenario approach to the production of Chinese BEVs in the EU, considering different levels of BEV value added in the EU and various possible production locations. It focuses on the environmental assessment of transport-related emissions and energy consumption rather than on the entire BEV life cycle. The proposed research framework enables an understanding of the impact of foreign trade policy on the engineering of BEV supply chains and, consequently, on their sustainable operation. The study fills a gap in this area of research, presenting results from the scenario in which 50 % of BEV value is created in the EU. The results highlight the significance of partial production in the EU in reducing the carbon footprint of supply chains several times compared with existing dominant RO-RO transport from China to the EU. The findings also highlight the importance of foreign trade decisions regarding lowering the EU value-added threshold for sustainable supply chains. The study contributes to the field of BEV supply chain engineering, which has been insufficiently explored due to its rapid development. Bilateral foreign trade agreements are evolving, with manufacturers intensively adapting their supply chains. The study was conducted as part of the project \"A sustainable and digital framework for safety and security in ports,\" funded by the Slovenian Research and Innovation Agency.",
+    "authors": [
+      "B. Beskovnik"
+    ],
+    "source": "Crossref",
+    "venue": "Advances in Production Engineering & Management",
+    "date": "2026-12-28",
+    "doi": "10.14743/apem2026.4.582",
+    "url": "https://doi.org/10.14743/apem2026.4.582",
+    "source_id": "",
+    "score": 48.0,
+    "level": "B",
+    "title_zh": "Battery electric vehicle production in the European Union: A sustainable supply chain engineering approach",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 48.0，推荐等级 B。"
+  },
+  {
+    "title": "An Adaptive Context-Aware Detection of Selective Forwarding and Energy-Constrained Rerouting in 6G-Oriented Sensor Networks",
+    "abstract": "Losses due to congestion and poor channel conditions may appear similar to selective forwarding attacks on sensor nodes. Incorrectly identifying such losses will result in the exclusion of good relays, and waste battery life at other nodes due to re-routing. The goal of this work is to detect selective forwarding attacks, and avoid wasting the battery life of relays, in 6G-based sensor networks. To this end we propose CARE-6G, which makes context-aware decisions on when and how to reroute. It calculates the level of loss to expect from each relay, based on current link quality, buffer usage, speed and direction of travel, and periods asleep. If actual losses exceed this value, a different set of relays is chosen, all of which are predicted to have at least some residual energy remaining. Data was collected on the proportion of packets successfully forwarded by good and attacking relays, over a range of input rates. We compare CARE-6G with EKD-SOCBA, WIDA, and our earlier Intelligent Routing and Energy Prediction (IREP) mode. Attacks were detected with an accuracy of 94.80%, and a false positive rate of 5.60%. 94.30% of packets met the required maximum latency, and 94.60% were delivered successfully, when under attack. Energy usage was 13.60% of that if all packets were delivered direct to the sink, and network lifetime 93.90% of the maximum possible. The novelty of work is the use of core network parameters to decide if losses are likely to be due to an attack, and of predicted residual energies to choose a new route.",
+    "authors": [
+      "Nasarul Islam K V",
+      "Raja Preethi V"
+    ],
+    "source": "OpenAlex",
+    "venue": "International Journal of Scientific Research in Computer Science, Engineering and Information Technology",
+    "date": "2026-12-27",
+    "doi": "10.32628/cseit2612673",
+    "url": "https://doi.org/10.32628/cseit2612673",
+    "source_id": "",
+    "score": 40.0,
+    "level": "B",
+    "title_zh": "An Adaptive Context-Aware Detection of Selective Forwarding and Energy-Constrained Rerouting in 6G-Oriented Sensor Networks",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 40.0，推荐等级 B。"
+  },
+  {
+    "title": "The N15 Plane in Three Dimensions: The Arranged Lift, the Angle Theorem, and Two Parents as Laws, Not Bodies",
+    "abstract": "First reported findings: The N15 plane — the fifteen-ray two-parent non-Fibonacci plane of the Vieta Family (15 = 3 × 5, containing the Triad five times and F5 three times jointly), filed in two dimensions with 42 results (NF2-15-1–NF2-15-42), 13 open questions and 5 backfit candidates — is lifted into the three-dimensional fabric and run through the full 3D analysis battery. The source study (N15_3D_STUDY.md) files 42 results (NF3-15-1–NF3-15-42), 12 open questions (NFQ3-15-1–NFQ3-15-12), 5 backfit candidates (NFBF3-15-1–NFBF3-15-5, NONE applied) and 1 definition (D15-3D-1). Its collected list files 13 candidate first claims (FC-NF3-15-1–FC-NF3-15-13) and its front summary also states 13, while a recount of the ★ flags in the result headings themselves finds 9 (NF3-15-5, NF3-15-8, NF3-15-26, NF3-15-27, NF3-15-30, NF3-15-34, NF3-15-36, NF3-15-38, NF3-15-41); the remaining four collected claims (NF3-15-2, NF3-15-3, NF3-15-4, NF3-15-18) carry their ★ in the body of their sections, not in their headings. All of these numbers are printed in this paper's count note (Section 14); no number is silently chosen and the study is not edited. Headline results: (1) N15 does not spread — its supported lift is ARRANGED: three N15 planes through one origin plus the spun N15 Sphere shell; no spread is claimed anywhere in this paper. (2) Containment versus lift FAILS AS BODIES for N15 with both parents: a cone host contains Lift(F5) as bodies if and only if cos²θ = 1/5, and Lift(Triad) as bodies if and only if cos²θ = 1/9; 1/5 ≠ 1/9, the angle gap is 7.0938305426°, and NO CONE CARRIES BOTH parents. In the adopted arrangement the coupling exhaustion finds no pair at −1/3 and no pair at ±1/√5. Both parents lift exactly as LAWS: the lifted reading law is 45 readings, 3 free, 42 checks, decomposing as 9 shared + 6 Triad-only + 18 F5-only + 6 native + 3 gluing. (3) The interference census triples in count and holds in share: the native block is 2 of 13 laws in 2D and 6 of 42 checks in the arrangement (15.38% → 14.29%), and a second interference is born — the lift parameter itself is contested by the two parents. (4) The photon does not move: 0.4158233816 E_P, per plane and as the sphere photon, still the programme's cheapest and still unsettleable in whole quanta, its refusal's reach widened to the volume's own light. (5) The Stevie Nikki verdict in 3D is plane-split and the split changes shape: Descartes 3D — Model I, strong lean; Janus 3D — Model III, strong (full verdict); both halves printed at full size, never averaged. (6) The lift needs no field extension: cross-plane couplings live in the plane's own quartic field K15. Every result is stated in both planes, Descartes 3D (placement arithmetic) and Janus 3D (equation arithmetic), side by side. Claims are readings/framework claims under the family's claim rule (Cosmos U6), never claims about the underlying physics.",
+    "authors": [
+      "George Czeiszperger"
+    ],
+    "source": "OpenAlex",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "date": "2026-12-27",
+    "doi": "10.5281/zenodo.25671669",
+    "url": "https://doi.org/10.5281/zenodo.25671669",
+    "source_id": "",
+    "score": 36.0,
+    "level": "B",
+    "title_zh": "The N15 Plane in Three Dimensions: The Arranged Lift, the Angle Theorem, and Two Parents as Laws, Not Bodies",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 36.0，推荐等级 B。"
+  }
+]
