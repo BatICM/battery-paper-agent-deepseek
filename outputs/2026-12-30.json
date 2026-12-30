@@ -1,0 +1,324 @@
+[
+  {
+    "title": "State of charge guided time series aggregation to capture long duration energy storage behaviour in energy system models",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Applied Energy",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0306261926023020?dgcid=rss_sd_all",
+    "source_id": "rss:9:Applied Energy",
+    "score": 100.25,
+    "level": "A",
+    "title_zh": "State of charge guided time series aggregation to capture long duration energy storage behaviour in energy system models",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "高：与 BMS 核心任务直接相关，且来源或潜力较高，建议精读。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 100.25，推荐等级 A；期刊优先级第 8 位。"
+  },
+  {
+    "title": "Weakly supervised traceable risk aggregation for early warning of sudden-death thermal runaway in large-scale real-world electric vehicle fleets",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26061967?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 125.0,
+    "level": "B",
+    "title_zh": "Weakly supervised traceable risk aggregation for early warning of sudden-death thermal runaway in large-scale real-world electric vehicle fleets",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 125.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Weakly supervised traceable risk aggregation for early warning of sudden-death thermal runaway in large-scale real-world electric vehicle fleets",
+    "abstract": "",
+    "authors": [
+      "Zhecheng Fan",
+      "Yifan Shen",
+      "Jiali Chen",
+      "Dongxu Guo",
+      "Xuyang Liu",
+      "Shuoyuan Mao",
+      "Xuebing Han",
+      "Yuejiu Zheng"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-28",
+    "doi": "10.1016/j.est.2026.126532",
+    "url": "https://doi.org/10.1016/j.est.2026.126532",
+    "source_id": "",
+    "score": 107.0,
+    "level": "B",
+    "title_zh": "Weakly supervised traceable risk aggregation for early warning of sudden-death thermal runaway in large-scale real-world electric vehicle fleets",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 107.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Degradation-aware optimal dispatch of heterogeneous second-life battery fleets in renewable microgrids using an adaptive chaotic teaching–learning-based optimization with opposition-based learning",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26060536?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 89.0,
+    "level": "B",
+    "title_zh": "Degradation-aware optimal dispatch of heterogeneous second-life battery fleets in renewable microgrids using an adaptive chaotic teaching–learning-based optimization with opposition-based learning",
+    "one_sentence": "关注 pack 或车队级电池管理问题。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 89.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Research on early warning of disruptions in the new energy vehicle battery supply chain based on complex adaptive systems theory",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26061505?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 79.0,
+    "level": "B",
+    "title_zh": "Research on early warning of disruptions in the new energy vehicle battery supply chain based on complex adaptive systems theory",
+    "one_sentence": "关注电池安全风险识别与热失控早期预警。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 79.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Physics-constrained selective state space networks for joint state of charge and core temperature estimation of lithium-ion batteries",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26061517?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 71.0,
+    "level": "B",
+    "title_zh": "Physics-constrained selective state space networks for joint state of charge and core temperature estimation of lithium-ion batteries",
+    "one_sentence": "围绕电池 SOC 估计及不确定性管理展开。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 71.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Degradation-aware optimal dispatch of heterogeneous second-life battery fleets in renewable microgrids using an adaptive chaotic teaching–learning-based optimization with opposition-based learning",
+    "abstract": "",
+    "authors": [
+      "Mohana Alanazi",
+      "Abdulaziz Mohammed Mukhlef Alanazi",
+      "Mohammed Alruwaili",
+      "Jamal Aldahmashi"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-28",
+    "doi": "10.1016/j.est.2026.126389",
+    "url": "https://doi.org/10.1016/j.est.2026.126389",
+    "source_id": "",
+    "score": 71.0,
+    "level": "B",
+    "title_zh": "Degradation-aware optimal dispatch of heterogeneous second-life battery fleets in renewable microgrids using an adaptive chaotic teaching–learning-based optimization with opposition-based learning",
+    "one_sentence": "关注 pack 或车队级电池管理问题。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 71.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "A critical review on the recycling of supercapacitors - process advancements, challenges, and sustainability assessment",
+    "abstract": "The advancement and increased use of supercapacitors present both an opportunity and a challenge from a sustainability perspective. While their advantages in energy storage applications are well recognized, their end-of-life management remains an evolving and relatively underexplored area. Thus, the present review has attempted to bring together these fragmented insights and position them within a more comprehensive sustainability context. In this study, different supercapacitor recycling strategies are critically reviewed, and the key challenges in their implementation are discussed while evaluating them against battery recycling systems. Further, insights from different sustainability metrics are also provided to make an informed decision regarding the selection of appropriate technology for material recycling from supercapacitors. The study demonstrates the potential of integrating mechanical, physical, thermal, and chemical processes in sequential or coupled flows to improve recovery efficiency compared with individual techniques. Further, the trade-offs and key challenges identified in the study will help in bridging the gap between advancing supercapacitor technologies and their end-of-life management, thereby supporting more sustainable recycling strategies.",
+    "authors": [
+      "Rima Kumari",
+      "Ekaterina Korotenko",
+      "Petra Kameníková",
+      "Michal Šyc"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of Energy Storage",
+    "date": "2026-12-28",
+    "doi": "10.1016/j.est.2026.126513",
+    "url": "https://doi.org/10.1016/j.est.2026.126513",
+    "source_id": "",
+    "score": 55.0,
+    "level": "B",
+    "title_zh": "A critical review on the recycling of supercapacitors - process advancements, challenges, and sustainability assessment",
+    "one_sentence": "与电池管理及智能诊断具有一定相关性。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 55.0，推荐等级 B；期刊优先级第 21 位。"
+  },
+  {
+    "title": "Physics-informed ECM–GBRT framework for cross-battery RUL prediction and anomaly detection of second-life lithium-ion batteries",
+    "abstract": "Second-life lithium-ion batteries are increasingly used in stationary energy storage applications such as renewable energy systems and backup power. However, predicting their remaining useful life (RUL) is still difficult because each battery has a different ageing history and degradation behavior. Many previous studies evaluated their models using data from the same battery, which may lead to overly optimistic results due to temporal leakage and limited battery diversity.This paper presents a physics-informed Prognostics and Health Management (PHM) framework for fault detection and RUL prediction of second-life lithium-ion batteries. The proposed framework combines features extracted from a second-order equivalent circuit model (2RC-ECM) with statistical and temporal degradation features. An unsupervised anomaly detection method is first used to identify abnormal operating conditions, and then a Bayesian-optimized monotonic Gradient Boosted Regression Trees (GBRT) model is applied for RUL prediction. In addition, a percentage-based RUL normalization method is introduced to improve model generalization across different batteries. The framework was evaluated using Leave-One-Battery-Out (LOBO) cross-validation on heterogeneous second-life battery datasets. The proposed method achieved an overall performance of R² = 0.846 ± 0.173 and RMSE = 55.1 ± 53.8 cycles. Although the prediction accuracy varied among different batteries because of battery-to-battery heterogeneity, the results show that the proposed ECM–GBRT framework provides accurate predictions while maintaining physical interpretability, making it a promising approach for second-life battery prognostics.",
+    "authors": [
+      "Houran Saleh",
+      "Ahmet Teke"
+    ],
+    "source": "Crossref",
+    "venue": "Cukurova University Journal of Natural and Applied Sciences",
+    "date": "2026-12-29",
+    "doi": "10.70395/cunas.1996381",
+    "url": "https://doi.org/10.70395/cunas.1996381",
+    "source_id": "",
+    "score": 150.0,
+    "level": "B",
+    "title_zh": "Physics-informed ECM–GBRT framework for cross-battery RUL prediction and anomaly detection of second-life lithium-ion batteries",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 150.0，推荐等级 B。"
+  },
+  {
+    "title": "Comparative Evaluation of Methods for Determining the Technical Condition of a Lithium-Ion Battery in Electric Energy Storage Systems",
+    "abstract": "Introduction. When developing modern battery management systems (BMS) for lithium-ion batteries (LIB), the estimated computational load required to implement a method for assessing the state of health (SOH) of the batteries is usually matched to the parameters of the computing unit. The BMS developer needs to know with sufficient accuracy whether the SOH model will fit into the memory of the computing unit, which information signals will have to be measured for it, and what error it will produce. An analysis of the published data did not answer these questions. The errors reported by the authors on the same NASA dataset differ by an order of magnitude owing to the different validation algorithms used and the diversity of input features, while the computational costs are reported in incomparable metrics. This work aims to compare three main SOH estimation methods for LIB in terms of accuracy and cost under identical conditions, and to formulate rules for selecting a SOH estimation method for a BMS with limited memory. Materials and Methods. The study used open NASA data on the accelerated aging of four 18650 lithium-ion batteries with a lithium cobalt oxide cathode. All methods obtained charging cycle data. The target value was SOH based on the capacity of the next LIB discharge. In the aging-parameter-based method, SOH was estimated using linear regression on 1/M, the reciprocal of the average rate of voltage change in the 3.7–3.9 V charge region. It was enough for it to measure the voltage in this area. A long short-term memory (LSTM) neural network processed sequences of five cycles, each described by the mean values of voltage, current, and temperature over ten-time intervals. In the hybrid method, the value 1/M was additionally fed into the network by a separate fully connected branch. The methods were evaluated using a leave-one-battery-out cross-validation scheme and compared based on the root mean squared error (RMSE), mean absolute error (MAE), coefficient of determination (R 2 ), number of parameters, required flash and RAM capacity (calculated for the float32 format), and training and prediction time. Results. The RMSE averaged over the four splits was 5.20% for the aging-parameter-based method, 4.31% for the LSTM network, and 3.77% for the hybrid method. The most accurate method, however, varied from battery to battery: the hybrid method was the best on two batteries, while the LSTM network and the aging-parameter-based method were each the best on one. The aging-parameter-based method needed 8 bytes of flash memory and 24 bytes of RAM, because M was accumulated as measurements arrive. The LSTM network (19,416 parameters) took about 76 kB of flash memory, and the hybrid model (21,457 parameters) — about 84 kB. Both neural network models required about 63 kB of RAM, of which 61 kB went to the buffer for the charge-cycle profile. Prediction time did not exceed 0.03 ms per cycle for any method. Training the neural network models took 12–16 s on a GPU. Discussion. A charge–discharge cycle lasts hours, therefore, prediction time does not affect the choice of method. The choice depends on the processor memory and on whether the 3.7–3.9 V charging segment is recorded. Switching from the aging-parameter-based method to the hybrid method reduces the average RMSE by 27.5%, while the memory needed for the weights grows by a factor of about 10 4 . The advantage of the hybrid method over the LSTM network holds on average but not for every battery: for B0006, whose SOH fell outside the training data range, the 1/M feature did not reduce the error. Conclusion. If the BMS computing unit can allocate less than 90 kB of flash memory or less than 64 kB of RAM for SOH estimation, then among the methods considered, only the aging-parameter-based method is implementable, with an average RMSE of about 5% (up to 8.85% on an individual battery). It is also sufficient when more memory is available if such an error is acceptable. The same method is also sufficient when more memory is available, provided this error is acceptable. When a lower error is required and sufficient memory is available, and the 3.7–3.9 V region is recorded in every cycle, the hybrid method is preferable. Without this region, for example, under partial charge cycles, the parameter M cannot be calculated and the LSTM network remains. Its accuracy in this mode requires separate verification. These rules were obtained for 18650 batteries with a lithium cobalt oxide cathode charged by the CC–CV protocol.",
+    "authors": [
+      "V. G. Bukreev",
+      "Ph. N. Hoang"
+    ],
+    "source": "Crossref",
+    "venue": "Advanced Engineering Research (Rostov-on-Don)",
+    "date": "2026-12-29",
+    "doi": "10.23947/2687-1653-2026-26-4-2708",
+    "url": "https://doi.org/10.23947/2687-1653-2026-26-4-2708",
+    "source_id": "",
+    "score": 138.0,
+    "level": "B",
+    "title_zh": "Comparative Evaluation of Methods for Determining the Technical Condition of a Lithium-Ion Battery in Electric Energy Storage Systems",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 138.0，推荐等级 B。"
+  },
+  {
+    "title": "MOSAIC-Infra: A Multimodal Physics-Informed and Uncertainty-Aware Hybrid Artificial Intelligence Framework for Sustainable Infrastructure Health Assessment and Remaining Useful Life Prediction",
+    "abstract": "Structural health monitoring frameworks must incorporate diverse sensor data, structural mechanics, uncertainty quantification, and degradation prognostics for sustainable infrastructure Research has advanced multimodal damage detection, physics-informed learning, probabilistic deterioration modelling, and cross-asset adaptation, but these capabilities are often studied separately, limiting their integration into a unified infrastructure assessment and prognostic process. An integrated artificial intelligence framework that links structural condition assessment with uncertainty-aware service-life prediction under different environmental and operational scenarios is needed to address this fragmentation. This paper offers MOSAIC-Infra (Multimodal Observation, Structural-mechanics-informed Analytics and Intelligent Carbon-aware Infrastructure Management) to overcome this restriction. The first, Multimodal Physics-Informed Infrastructure Assessment (MPIA), integrates Sensor Multimodal Harmonization (SMH), Physics Feature Encoding (PFE), Spatiotemporal Graph Diagnosis (STGD) and Engineering Knowledge Assimilation (EKA) for physics-informed damage characterization. The second, Uncertainty-Aware Deterioration and Prognostic Intelligence (UADPI), combines Probabilistic Deterioration Understanding (PDU), Uncertainty Estimation and Propagation (UEP), Cross-Asset Representation and Domain Adaptation (CRDA) and Remaining Useful Life Forecasting (RULF) to model deterioration and predict structural service life. Experimental evaluation reports 96.2% damage detection accuracy, representing a 4.8-percentage-point improvement over the 91.4% baseline, alongside an 8.9% improvement in cross-asset generalization, a 22.3% reduction in RUL prediction error and a 22.0% reduction in uncertainty calibration error.",
+    "authors": [
+      "Resala Abdulla AlAdraj",
+      "Mohammed Hasan Al-Dulaimi",
+      "Qasem M. Kharma",
+      "Taher Mohamed Ghazal",
+      "Amer Ibrahim"
+    ],
+    "source": "OpenAlex+Crossref",
+    "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
+    "date": "2026-12-30",
+    "doi": "10.58346/jowua.2026.i4.363",
+    "url": "https://doi.org/10.58346/jowua.2026.i4.363",
+    "source_id": "",
+    "score": 106.0,
+    "level": "B",
+    "title_zh": "MOSAIC-Infra: A Multimodal Physics-Informed and Uncertainty-Aware Hybrid Artificial Intelligence Framework for Sustainable Infrastructure Health Assessment and Remaining Useful Life Prediction",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 106.0，推荐等级 B。"
+  },
+  {
+    "title": "A Validated Regression Framework for Electric-Vehicle Battery Cell-Imbalance Prediction",
+    "abstract": "This study presents a regression framework for estimating a Cell Imbalance Index (CII), defined as the equal-weight mean of the absolute standardized deviations of State of Charge (SOC), State of Health (SOH), and temperature from their pack means. The data comprise 1,000 records from a public EV charging dataset, in two constructed Pack_ID groups. Three wavelet transforms (DWT, SWT, DyDWT) were evaluated as preprocessing methods but reduced accuracy and were not retained. Three regression approaches were compared: multilevel (mixed-effects) regression, Particle Swarm Optimization (PSO)-tuned sinusoidal-basis regression, and polynomial ridge regression. Under a leakage-free protocol, polynomial ridge regression achieved the best held-out performance, with an R² of 0.979, RMSE of 0.047, and MAE of 0.038, and a mean R² of 0.971 ± 0.006 across 10 random 70/30 splits. PSO-tuned sinusoidal regression achieved an R² of 0.961, while multilevel regression achieved an R² of −0.007. Because CII is computed from SOC, SOH, and temperature, this accuracy reflects estimation of the defined index rather than independent prediction of physical imbalance. Accordingly, a model using only the two non-index inputs, cabin temperature and humidity, achieved an R² of −0.013. A separate leave-one-battery-out assessment using 34 NASA PCoE battery units for SOH estimation gave R² values of 0.70 for polynomial regression and −35.5 for multilevel regression. Nonlinear regression therefore estimates the defined CII effectively. However, further validation using additional battery packs and actual cell-level measurements is necessary to establish its applicability to physical cell-to-cell imbalance assessment.",
+    "authors": [
+      "Neeraja T",
+      "Kalpalatha Reddy T"
+    ],
+    "source": "Crossref",
+    "venue": "International Journal of Electronics and Communication Engineering",
+    "date": "2026-12-29",
+    "doi": "10.14445/23488549/ijece-v13i12p101",
+    "url": "https://doi.org/10.14445/23488549/ijece-v13i12p101",
+    "source_id": "",
+    "score": 102.0,
+    "level": "B",
+    "title_zh": "A Validated Regression Framework for Electric-Vehicle Battery Cell-Imbalance Prediction",
+    "one_sentence": "面向电池健康状态估计与寿命预测。",
+    "problem": "围绕电池健康、安全、状态估计、寿命预测或系统级电池管理问题展开。",
+    "contributions": [
+      "提出或评估电池状态估计、健康预测或安全预警方法。",
+      "关注真实工况、pack/系统级应用或模型泛化能力。",
+      "对 BMS 算法部署、云端分析或储能运维具有参考价值。"
+    ],
+    "bms_relevance": "中高：与 BMS 或储能管理相关，建议浏览。",
+    "insight_for_group": "可结合课题组在 SOH/RUL、pack inconsistency、field data 和 physics-informed learning 方面的工作进一步比较。",
+    "reason": "规则评分 102.0，推荐等级 B。"
+  }
+]
