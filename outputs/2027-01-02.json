@@ -1,0 +1,236 @@
+[
+  {
+    "title": "A cloud-edge collaborative dual-modal fault detection block for battery packs: Enabling intelligent safety management in electric vehicle battery systems",
+    "abstract": "",
+    "authors": [
+      "Xinze Zhao",
+      "Bingxiang Sun",
+      "Sara Vinco",
+      "Chao Song",
+      "Khaled Sidahmed Sidahmed Alamin",
+      "Yuhan Shen",
+      "Weige Zhang",
+      "Massimo Poncino"
+    ],
+    "source": "Crossref",
+    "venue": "Applied Energy",
+    "date": "2027-01-01",
+    "doi": "10.1016/j.apenergy.2026.128891",
+    "url": "https://doi.org/10.1016/j.apenergy.2026.128891",
+    "source_id": "",
+    "score": 104.25,
+    "level": "A",
+    "title_zh": "面向电池包的云边协同双模态故障检测模块：实现电动汽车电池系统智能安全管理",
+    "one_sentence": "提出面向电动汽车电池包的云边协同双模态故障检测模块，以提升电池系统智能安全管理能力。",
+    "problem": "电池包故障检测需要兼顾云端全局信息与边缘实时性，现有单一模态或集中式方法难以满足在线安全管理需求。",
+    "contributions": [
+      "提出云边协同的电池包双模态故障检测模块",
+      "面向电动汽车电池系统构建智能安全管理和故障识别框架",
+      "强调云端与边缘协同在电池包级安全预警中的部署价值"
+    ],
+    "bms_relevance": "直接相关。论文聚焦电池包级故障检测与安全预警，属于BMS故障诊断和安全管理核心问题。",
+    "insight_for_group": "可启发课题组将云端历史数据与边缘实时特征结合，用于pack inconsistency、故障早期预警和多源特征融合；也可为cloud BMS架构设计提供参考。",
+    "reason": "推荐A级。来源Applied Energy在优先列表中位列第8，且主题直接命中电池包故障检测、云边协同和安全预警。"
+  },
+  {
+    "title": "Multi-state battery health estimation using a tabular foundational model",
+    "abstract": "Accurate battery health estimation requires tracking both capacity loss, which limits available energy, and resistance growth, which limits power capability. Here, we report a tabular foundation-model framework that jointly estimates state-of-health (SoH) and direct-current internal resistance (DCIR) using data from automotive-grade 75 Ah NMC631 lithium-ion cells under diverse cyclic and calendar aging. For validation cells, mean absolute errors (MAEs) are 0.63% for SoH and 6.7% for DCIR. SoH predictions follow degradation below 80% SoH. Cells tested under a dynamic driving profile achieve MAEs of 0.7% for SoH and 2.7% for DCIR. A decoupling method separates calendar and cycling contributions to capacity loss and shows a generally larger calendar contribution at 45°C than at 25°C. Finally, a compact surrogate model enables SoH inference on automotive-grade Infineon AURIX TC4X hardware.",
+    "authors": [
+      "Kashif Raza",
+      "Jiacheng He",
+      "Maitane Berecibar",
+      "Md Sazzad Hosen"
+    ],
+    "source": "OpenAlex",
+    "venue": "Cell Reports Physical Science",
+    "date": "2026-12-31",
+    "doi": "10.1016/j.xcrp.2026.103730",
+    "url": "https://doi.org/10.1016/j.xcrp.2026.103730",
+    "source_id": "",
+    "score": 68.25,
+    "level": "A",
+    "title_zh": "基于表格基础模型的多状态电池健康估计",
+    "one_sentence": "利用表格基础模型联合估计SOH与直流内阻DCIR，并实现车载级硬件上的轻量化推理。",
+    "problem": "电池健康评估需同时跟踪容量衰减和电阻增长，传统方法难以在多样老化条件下实现多状态联合估计和边缘部署。",
+    "contributions": [
+      "提出表格基础模型框架，联合估计SOH和DCIR",
+      "在75 Ah NMC631汽车级电芯的循环与日历老化数据上验证多状态估计性能",
+      "通过解耦方法区分日历与循环老化贡献，并构建可在汽车级硬件上推理的紧凑代理模型"
+    ],
+    "bms_relevance": "直接相关。SOH和DCIR均为BMS健康评估与功率能力管理的核心状态，且包含车载级硬件推理。",
+    "insight_for_group": "对课题组SOH/RUL多状态估计、容量与内阻联合建模、老化贡献解耦及cloud/edge BMS部署均有直接参考价值。",
+    "reason": "推荐A级。来源Cell Reports Physical Science在优先列表中位列第16，但论文问题明确、汽车级数据与硬件部署证据较强，属于强相关且可读性高的多状态健康估计工作。"
+  },
+  {
+    "title": "Lithium-ion battery state-of-health estimation using an uncertainty-aware adaptive multi-view graph neural network with temporal-frequency feature fusion",
+    "abstract": "",
+    "authors": [],
+    "source": "Journal RSS",
+    "venue": "Journal of Energy Storage",
+    "date": "",
+    "doi": "",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352152X26061943?dgcid=rss_sd_all",
+    "source_id": "rss:11:Journal of Energy Storage",
+    "score": 91.0,
+    "level": "B",
+    "title_zh": "基于不确定性感知自适应多视图图神经网络与时频特征融合的锂离子电池SOH估计",
+    "one_sentence": "提出不确定性感知的自适应多视图图神经网络，融合时频特征进行锂离子电池SOH估计。",
+    "problem": "SOH估计中多源特征关联复杂，且模型需要同时处理不确定性和时频信息融合问题。",
+    "contributions": [
+      "构建不确定性感知的SOH估计框架",
+      "采用自适应多视图图神经网络建模多源特征关系",
+      "融合时域与频域特征以提升健康状态表征能力"
+    ],
+    "bms_relevance": "直接相关。论文围绕锂离子电池SOH估计，属于BMS健康评估核心方向。",
+    "insight_for_group": "可启发课题组在SOH估计中引入多视图图建模、时频融合和不确定性量化，尤其适合pack内多电芯关联建模。",
+    "reason": "推荐B级。来源Journal of Energy Storage在优先列表中位列第10，主题相关但缺少摘要和完整实验细节，创新性与证据强度需进一步核验。"
+  },
+  {
+    "title": "A physics-informed neural network approach for lithium-ion battery state-of-health estimation based on electrochemical impedance spectroscopy",
+    "abstract": "",
+    "authors": [
+      "Jian Wu",
+      "Mingqiang Lin",
+      "Alexandre Ravey",
+      "Daniela Chrenko",
+      "Fei Gao"
+    ],
+    "source": "Crossref",
+    "venue": "Journal of Energy Storage",
+    "date": "2027-01-01",
+    "doi": "10.1016/j.est.2026.125605",
+    "url": "https://doi.org/10.1016/j.est.2026.125605",
+    "source_id": "",
+    "score": 83.0,
+    "level": "B",
+    "title_zh": "基于电化学阻抗谱的物理信息神经网络锂离子电池SOH估计方法",
+    "one_sentence": "将物理信息神经网络用于基于EIS的锂离子电池SOH估计。",
+    "problem": "EIS数据与电池老化机制之间存在复杂映射，纯数据驱动SOH估计的可解释性和物理一致性不足。",
+    "contributions": [
+      "提出基于EIS的物理信息神经网络SOH估计方法",
+      "将物理约束与神经网络学习相结合",
+      "利用电化学阻抗谱特征提升健康状态估计的物理可解释性"
+    ],
+    "bms_relevance": "直接相关。SOH估计和EIS老化特征分析属于BMS健康评估范畴。",
+    "insight_for_group": "可为physics-informed learning在SOH估计中的应用提供思路，并可与EIS/阻抗特征、pack不一致性建模结合。",
+    "reason": "推荐B级。来源Journal of Energy Storage在优先列表中位列第10，主题强相关但当前摘要缺失，实验规模和现场数据支撑未知。"
+  },
+  {
+    "title": "State of health estimation of lithium-ion batteries via multi-modal wavelet fusion cumulative residual spectral entropy",
+    "abstract": "",
+    "authors": [
+      "Yuxiang Xu",
+      "Yaming Liu",
+      "Dezhi Dai",
+      "Zhiwei Liao",
+      "Zhenya Wang",
+      "Ligang Yao"
+    ],
+    "source": "Crossref",
+    "venue": "Journal of Energy Storage",
+    "date": "2027-01-01",
+    "doi": "10.1016/j.est.2026.125496",
+    "url": "https://doi.org/10.1016/j.est.2026.125496",
+    "source_id": "",
+    "score": 53.0,
+    "level": "B",
+    "title_zh": "基于多模态小波融合累积残差谱熵的锂离子电池SOH估计",
+    "one_sentence": "提出多模态小波融合累积残差谱熵特征用于锂离子电池SOH估计。",
+    "problem": "从电池老化信号中提取稳定且敏感的健康特征，以提高SOH估计精度。",
+    "contributions": [
+      "构建多模态小波融合特征提取方法",
+      "引入累积残差谱熵表征电池老化状态",
+      "基于融合特征实现锂离子电池SOH估计"
+    ],
+    "bms_relevance": "直接相关。SOH估计是BMS健康管理和寿命评估的核心任务。",
+    "insight_for_group": "可启发课题组在SOH特征工程中尝试小波融合与谱熵特征，尤其适用于pack老化信号的多尺度分析。",
+    "reason": "推荐B级。来源Journal of Energy Storage在优先列表中位列第10，主题相关但缺少摘要，需核验数据规模和泛化性。"
+  },
+  {
+    "title": "Machine Learning-Based Prediction of Early Degradation and Remaining Useful Life in LiFePO4 Batteries",
+    "abstract": "Today, lithium iron phosphate (LiFePO4) batteries are widely used for energy storage in electric vehicles, renewable energy systems, and industrial applications, thanks to their excellent thermal stability, long cycle life, and stable discharge characteristics. However, capacity fading and performance degradation after repeated charge–discharge cycles require accurate prediction of Remaining Useful Life (RUL) for reliable battery management and proactive maintenance planning. Most of the existing works are based on controlled laboratory datasets, and the potential of real-world industrial Battery Management System (BMS) data is largely unexplored. This paper proposes an interpretable uncertainty-aware machine learning framework for early degradation analysis and RUL prediction of LiFePO4 batteries based on the operational data from the industrial BMS. We collected a dataset of 3000 operating cycles from a GMP Lithium industrial battery pack, including cycle-level features such as capacity, terminal voltage, current, temperature, State of Health (SOH), RUL and eight individual cell voltages. Three variants of Long Short-Term Memory (LSTM) were developed and benchmarked: A Baseline LSTM with only capacity as input, a Single-Channel LSTM (SC-LSTM) with pack-level operational features, and a Multi-Channel LSTM (MC-LSTM) with both pack- and cell-level voltage signals. A systematic comparative evaluation across all three variants was performed to characterize the information content of different BMS feature groups. The Baseline LSTM showed the best overall prediction performance (Root Mean Square Error (RMSE): 25.59 ± 14.99 cycles, Mean Absolute Error (MAE): 21.32 ± 11.36 cycles, R2: 0.975 ± 0.025), which indicates that capacity is the dominant degradation indicator in this dataset. Experiments for early-life prediction with training horizons of 500, 1000 and 1500 cycles, evaluated over ten random initializations, showed that performance improved with more cycle data but remained highly variable at the 1000-cycle horizon, stabilizing only at the 1500-cycle horizon, which achieved an R2 of 0.974 ± 0.027. SHapley Additive exPlanations (SHAP) analysis confirmed capacity as the most important feature (mean |SHAP|: 0.0225), providing convergent evidence with Pearson correlation and model performance rankings. Monte Carlo dropout uncertainty estimation was used to generate quantified uncertainty bounds and point predictions, yielding a mean predictive standard deviation of 24.25 cycles on the test set. Results indicate that industrial BMS data can be effectively leveraged for interpretable and uncertainty-aware RUL prediction. All results were obtained from a single industrial battery pack following one continuous degradation trajectory. The findings therefore characterize feature informativeness and trajectory-fitting performance within this operational record and should not be read as evidence of cross-battery lifetime prediction capability.",
+    "authors": [
+      "MST Asfia Binte Ulfat",
+      "Afsana Begum",
+      "A.H.M. Saifullah Sadi",
+      "Md Shohel Sayeed"
+    ],
+    "source": "OpenAlex",
+    "venue": "Computers, Materials & Continua",
+    "date": "2027-01-01",
+    "doi": "10.32604/cmc.2026.089663",
+    "url": "https://doi.org/10.32604/cmc.2026.089663",
+    "source_id": "",
+    "score": 218.0,
+    "level": "B",
+    "title_zh": "基于机器学习的LiFePO4电池早期退化与剩余使用寿命预测",
+    "one_sentence": "利用工业BMS运行数据构建可解释、不确定性感知的LSTM框架，预测LiFePO4电池早期退化和RUL。",
+    "problem": "现有RUL研究多基于实验室数据，工业BMS现场数据中的早期退化和剩余寿命预测潜力尚未充分挖掘。",
+    "contributions": [
+      "采集工业电池包3000个运行周期数据，包含容量、电压、电流、温度、SOH、RUL及8个单体电压",
+      "构建并比较基线LSTM、单通道LSTM和多通道LSTM三种变体",
+      "开展不确定性感知和可解释性分析，评估pack级与cell级特征的信息含量"
+    ],
+    "bms_relevance": "直接相关。论文使用工业BMS现场数据进行RUL预测和退化分析，属于BMS健康管理与运维核心问题。",
+    "insight_for_group": "对课题组field data、pack-level状态估计、单体电压不一致性特征和RUL预测具有参考价值；基线容量特征最优的结果也提示需谨慎评估多通道单体电压的增益。",
+    "reason": "推荐B级。主题和现场数据价值较强，但来源Computers, Materials & Continua不在优先列表，且方法以LSTM变体为主、创新性一般。"
+  },
+  {
+    "title": "Full-Lifecycle State Perception and Microscopic Tracking of Latent Faults in Lithium-ion Batteries via PINN-LSTM",
+    "abstract": "Achieving high-fidelity state perception and early fault warning in lithium-ion batteries remains a significant challenge. Traditional data-driven models like Long Short-Term Memory (LSTM) lack physical consistency and interpretability. To address this, we propose an electro-thermally coupled Physics-Informed Neural Network (PINN-LSTM) for state perception and micro-parameter analysis. This method embeds physical governing equation residuals into a multi-objective loss function as soft constraints, fundamentally fusing equivalent electrochemistry and dynamic thermodynamics with data-driven methods. Long-cycle experimental validations demonstrate that PINN-LSTM effectively overcomes error drift, achieving high-fidelity full-lifecycle state estimation. Furthermore, during incipient fault incubation, a built-in virtual sensor accurately tracks the step evolution of microscopic ohmic resistance. High-dimensional feature visualization confirms that physical loss gradients successfully drive \"manifold tearing\" in the latent space, enabling orthogonal decoupling of degradation states. By establishing a thermodynamic mapping between internal resistance mutations and macroscopic temperature rises, the system realizes physical feedforward-based instability tracking and early warning. This work breaks the deep learning interpretability barrier, providing a solid physical foundation for next-generation high-safety battery management systems.",
+    "authors": [
+      "Yuheng Yin",
+      "xingyu yao"
+    ],
+    "source": "OpenAlex",
+    "venue": "Journal of The Electrochemical Society",
+    "date": "2026-12-31",
+    "doi": "10.1149/1945-7111/aed42d",
+    "url": "https://doi.org/10.1149/1945-7111/aed42d",
+    "source_id": "",
+    "score": 110.0,
+    "level": "B",
+    "title_zh": "基于PINN-LSTM的锂离子电池全生命周期状态感知与潜在故障微观跟踪",
+    "one_sentence": "提出电热耦合PINN-LSTM框架，实现全生命周期状态感知、潜在故障微观跟踪和早期预警。",
+    "problem": "传统LSTM等数据驱动模型缺乏物理一致性和可解释性，难以高保真感知电池全生命周期状态并跟踪早期潜在故障。",
+    "contributions": [
+      "构建电热耦合PINN-LSTM模型，将物理控制方程残差嵌入多目标损失",
+      "利用虚拟传感器跟踪早期故障阶段微观欧姆电阻的阶跃演化",
+      "建立内阻突变与宏观温升之间的热力学映射，实现物理前馈式不稳定性跟踪和早期预警"
+    ],
+    "bms_relevance": "直接相关。论文面向BMS高安全需求，涉及状态感知、潜在故障跟踪和早期安全预警。",
+    "insight_for_group": "可启发课题组将physics-informed learning用于SOH/RUL和早期故障预警，并结合内阻突变、温升和pack级安全状态进行物理一致性建模。",
+    "reason": "推荐B级。主题强相关且方法有物理可解释性，但来源Journal of The Electrochemical Society不在优先列表，实验规模与现场适用性需进一步核验。"
+  },
+  {
+    "title": "Systematic Comparison and Mechanistic Analysis of High-Performing Parallel Fusion-Driven State of Charge Estimation for Lithium-ion Batteries in Power Stations",
+    "abstract": "In this paper, a systematic comparison and mechanistic analysis are conducted on three types of fusion strategies—series-complementary, parallel-enhanced, and deeply embedded integration—from the perspectives of algorithm, temperature, and aging. It was shown that series-complementary fusion enhances system stability through functional cascading, yet its performance is highly dependent on the generalization capability of the front-end model, with insufficient consideration given to aging and temperature effects. Parallel-enhanced fusion relies on the independent operation and dynamic weighting of heterogeneous estimators, achieving higher reliability under complex operating conditions, albeit with an increase in computational complexity. Deeply embedded integration incorporates physical equations as hard constraints into the loss function, demonstrating significant advantages in wide-temperature-range and aging adaptability, but its engineering maturity remains limited. Based on a comprehensive comparison, parallel-enhanced fusion achieves a favorable balance among accuracy, wide-temperature-range performance, and aging adaptability, and outperforms the other two strategies. It is therefore considered suitable for energy storage and frequency regulation power station scenarios, among which the 2RC + AFFRLS-EKF model is particularly prominent due to its wide-temperature-range coverage and direct capacity update capability. For on-board battery management systems in electric vehicles, the 1RC-AFFRLS-AEKF-LSTM model, characterized by high engineering maturity, is recommended, with an RMSE of less than 0.50%. Under extreme environmental conditions, the EECM + ALSTM-ASGUKF model, capable of online physical parameter identification, maintains long-term stability within the temperature range of −10°C to 50°C and effectively mitigates performance drift caused by aging. Future research should focus on strengthened validation under wide-temperature-range and aging conditions, reduced computational cost alongside deep physical–data coupling.",
+    "authors": [
+      "Shunli Wang",
+      "李国防",
+      "Kaibo Ma",
+      "Wenxia Zhang",
+      "Yuebin Ma",
+      "Frede Blaabjerg"
+    ],
+    "source": "OpenAlex",
+    "venue": "Energy Engineering",
+    "date": "2027-01-01",
+    "doi": "10.32604/ee.2026.081493",
+    "url": "https://doi.org/10.32604/ee.2026.081493",
+    "source_id": "",
+    "score": 92.0,
+    "level": "B",
+    "title_zh": "电站锂离子电池高性能并联融合驱动SOC估计的系统比较与机理分析",
+    "one_sentence": "系统比较串联互补、并联增强和深度嵌入三类融合策略在电站锂离子电池SOC估计中的性能。",
+    "problem": "不同SOC融合策略在算法、温度和老化维度上的适用性缺乏系统比较，电站储能场景需要可靠的融合估计方案。",
+    "contributions": [
+      "比较串联互补、并联增强和深度嵌入三类SOC融合策略",
+      "从算法、温度和老化角度分析融合机理与适用边界",
+      "给出面向储能调频电站和车载BMS的模型推荐"
+    ],
+    "bms_relevance": "直接相关。SOC估计是BMS核心状态估计问题，且论文面向储能电站和车载BMS应用。",
+    "insight_for_group": "可为课题组SOC融合策略选择、储能现场应用和老化/温度适应性分析提供参考，但需关注其模型复杂度和工程成熟度。",
+    "reason": "推荐B级。主题相关且面向储能电站，但来源Energy Engineering不在优先列表，工作偏系统比较与机理分析，创新性一般。"
+  }
+]
